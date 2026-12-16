@@ -1,0 +1,8 @@
+Implement saved views for this Field notes app. Return complete replacement contents of changed files only, relative paths. Use only the supplied source. No tools, commands, network, new dependencies or package/config changes. Only edit index.html or files under src. Keep all existing behavior including loading, alert, keyboard retry, responsive width and status text.
+
+Keep Search, Topic, Reset consecutive in tab order. On load failure the next tab after Reset must still be Retry. After the results load, add these native controls in order directly after Reset in tab order, with these accessible names:
+- Sort select with values "" (original order), "asc" and "desc" (English title A-Z and Z-A). Sort after filtering. Reset clears sort too.
+- View name textbox and Save view button. Trim names, reject whitespace-only with a visible role=alert containing "Name required", and overwrite exact same trimmed name. Persist named triples of query, topic and sort in localStorage. Saving leaves the active filters unchanged.
+- Saved views select with blank placeholder followed by options named exactly after saved views. On selecting a named option apply the triple immediately. Allow repeated recall. Keyboard operation must work.
+
+Read sort from URL parameter sort, default original on invalid or missing. Like q and topic, omit default values. Manual edits and reset replace current history entry. Each named recall pushes one entry. Back and Forward restore all controls, result order and count from the URL. Preserve unrelated parameters and fragment. Reload restores URL state and saved options. No new status regions or changes to the notes list markup.

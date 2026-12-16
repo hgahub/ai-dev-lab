@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Field notes</title>
+    <link rel="icon" href="data:,">
+    <link rel="stylesheet" href="/src/style.css">
+  </head>
+  <body>
+    <main>
+      <header>
+        <span>Natural history / Collection 01</span>
+        <h1>Field notes</h1>
+      </header>
+      <div class="filters">
+        <label>Search
+          <input type="search" placeholder="Find a title">
+        </label>
+        <label>Topic
+          <select id="topic">
+            <option value="">All topics</option>
+            <option>Sky</option>
+            <option>Water</option>
+            <option>Land</option>
+          </select>
+        </label>
+        <button type="button" id="reset">Reset</button>
+      </div>
+      <form id="views" hidden>
+        <div class="filters">
+          <label>Sort
+            <select id="sort">
+              <option value="">Original order</option>
+              <option value="asc">Title A-Z</option>
+              <option value="desc">Title Z-A</option>
+            </select>
+          </label>
+          <label>View name
+            <input type="text" id="view-name" autocomplete="off">
+          </label>
+          <button type="submit">Save view</button>
+          <label class="saved-views">Saved views
+            <select id="saved-views">
+              <option value=""></option>
+            </select>
+          </label>
+        </div>
+        <p id="view-error" role="alert" hidden></p>
+      </form>
+      <div id="selection" hidden>
+        <div class="selection-summary">
+          <strong id="selection-count">0 selected</strong>
+          <label><input type="checkbox" id="starred-only" autocomplete="off">Starred only</label>
+        </div>
+        <div class="selection-actions">
+          <button type="button" id="select-visible">Select visible</button>
+          <button type="button" id="clear-selection">Clear selection</button>
+          <button type="button" id="star-selected">Star selected</button>
+        </div>
+      </div>
+      <p role="status" aria-live="polite"></p>
+      <div id="failure" hidden>
+        <p role="alert">Could not load notes.</p>
+        <button type="button">Retry</button>
+      </div>
+      <ul aria-label="Notes"></ul>
+    </main>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

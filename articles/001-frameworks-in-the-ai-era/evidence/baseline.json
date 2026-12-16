@@ -1,0 +1,306 @@
+{
+  "phase": "baseline",
+  "started": "2026-12-16T13:18:06.316Z",
+  "env": {
+    "os": [
+      "win32",
+      "10.0.26300",
+      "x64"
+    ],
+    "cpu": "AMD Ryzen AI 9 HX PRO 470 w/ Radeon 890M       ",
+    "logicalCpus": 24,
+    "memoryGiB": 31.3,
+    "node": "v26.13.1",
+    "npm": "npm/11.20.0",
+    "zlib": "1.3.2.1-motley-456ae73",
+    "playwrightCore": "1.66.0",
+    "chrome": "158.0.8127.89"
+  },
+  "hashes": {
+    "protocol.md": "5e3f91f1a7d9d8f5f69610a4e769fd6f462dc45e1b3164eeb8d6aed4d9de57e5",
+    "lab/measure.mjs": "a3884e48c63bb7e8fd138e6122fee367980b49a684b09ed1e7e1a8d5ef3be220",
+    "lab/browser.mjs": "fc77e7f57ce008aff3ea7859afdc6924ca4a12c2433c8c873f799ef54e539de0",
+    "lab/package.json": "793ae871a3ce8718c1849c6bda6982d4253303dc80229e77947efe4d76e4bcd3",
+    "lab/package-lock.json": "884b34f0bc1127348aec10ccd218d73e8064451899e261a1dfea15ba5dadfe12"
+  },
+  "commands": [
+    "npm ci --ignore-scripts --no-audit --no-fund",
+    "npm run typecheck",
+    "npm run build",
+    "npm run measure -- baseline"
+  ],
+  "agentCost": null,
+  "projects": {
+    "vanilla-typescript": {
+      "sha256": {
+        "index.html": "b5f99cb39faf5f03d4544a15657bccbd7e6d3de3e32374dc9c772c540434d602",
+        "package.json": "1f5b80063742886ccb1baed30686353b04242d0359607dfc18e68d4a0c8974a3",
+        "package-lock.json": "e9976e3acad863e1e2e8e7bdf17d4e3f143cd77e1674930fcde7a2fb6429560f",
+        "tsconfig.json": "28e77915a846c671612a9583430974f8be1858eb19f86e42c3361b2af7ba56b6",
+        "README.md": "febbf0dde012533439c3a819b50a31d67d2678c540bfc3a289754ee6a3f32ccd",
+        "src/catalog.json": "f81d58eef32812cc674ba03607d27aed509f6929eb43f59e073605863648033e",
+        "src/main.ts": "5711afee727fa1ea321136ac54741067be9fa42094a4c26f81fad18b8a4544dd",
+        "src/model.ts": "b146a8d5c02833101a8f6632441922f506d970ff1d59764e7023a041c51bf2c3",
+        "src/style.css": "ca173999665700a4948a34e139e4c55067fa10d29a5a8ae8f46771f7e231f929"
+      },
+      "dependencies": {
+        "runtimeDirect": [],
+        "runtimeTransitive": [],
+        "devDirect": [
+          "typescript@7.0.2",
+          "vite@8.4.4"
+        ],
+        "devTransitive": [
+          "@oxc-project/types@0.163.0",
+          "@rolldown/binding-win32-x64-msvc@1.5.1",
+          "@rolldown/pluginutils@1.1.2",
+          "@typescript/typescript-win32-x64@7.0.2",
+          "detect-libc@2.1.2",
+          "fdir@6.5.0",
+          "lightningcss@1.33.0",
+          "lightningcss-win32-x64-msvc@1.33.0",
+          "nanoid@3.3.20",
+          "napi-windows-process-start-time@0.1.0",
+          "picocolors@1.1.1",
+          "picomatch@4.0.7",
+          "postcss@8.5.35",
+          "rolldown@1.5.1",
+          "source-map-js@1.3.0",
+          "tinyglobby@0.2.17"
+        ]
+      },
+      "counts": {
+        "runtimeDirect": 0,
+        "runtimeTransitive": 0,
+        "devDirect": 2,
+        "devTransitive": 16
+      },
+      "lines": {
+        "application": {
+          "index.html": 35,
+          "src/main.ts": 26,
+          "src/model.ts": 10,
+          "src/style.css": 68
+        },
+        "configuration": {
+          "package.json": 15,
+          "tsconfig.json": 18
+        }
+      },
+      "lineCounts": {
+        "application": 139,
+        "configuration": 33
+      },
+      "typecheck": {
+        "exit": 0,
+        "ms": 885.6
+      },
+      "builds": [
+        {
+          "exit": 0,
+          "ms": 557.3
+        },
+        {
+          "exit": 0,
+          "ms": 430.4
+        },
+        {
+          "exit": 0,
+          "ms": 416.4
+        },
+        {
+          "exit": 0,
+          "ms": 434.6
+        },
+        {
+          "exit": 0,
+          "ms": 465
+        },
+        {
+          "exit": 0,
+          "ms": 410.1
+        }
+      ],
+      "warmup": {
+        "exit": 0,
+        "ms": 996.1
+      },
+      "medianMs": 432.5,
+      "browser": {
+        "checks": [
+          "heading, labels, options, polite count, nine ordered records",
+          "trimmed case-insensitive search",
+          "keyboard selection and AND",
+          "keyboard reset and focus",
+          "topic alone",
+          "empty state",
+          "360px width",
+          "no page exceptions"
+        ],
+        "scripts": [
+          {
+            "path": "/assets/index-DR33VJFF.js",
+            "encodedBodySize": 780,
+            "decodedBodySize": 1681,
+            "transferSize": 1080
+          }
+        ],
+        "sent": [
+          {
+            "path": "/assets/index-DR33VJFF.js",
+            "gzip": 780,
+            "raw": 1681
+          }
+        ],
+        "gzipBytes": 780
+      }
+    },
+    "react-typescript": {
+      "sha256": {
+        "index.html": "6bdfa27c0c4d79e65d580ac6bf5988377014c64969a1114b84f8696a4c5ae7bf",
+        "package.json": "ef2fcbb9ff667eb73d7c5689f39bba743d27db05d0d16d1c40c09b2a9067a2e2",
+        "package-lock.json": "d14a761510c22ccb52c7cdeb0ec5d46240165b215cb5c20be65f182c422eac5a",
+        "tsconfig.json": "4a45331392232b52d1609a3691d4a889c55e18a092248c15f6ba5a7a50ea18bf",
+        "README.md": "4fcf16e5b9f7f18882f3994096c10ed3bac46efb24f8364b0a449a0edebe787f",
+        "src/catalog.json": "f81d58eef32812cc674ba03607d27aed509f6929eb43f59e073605863648033e",
+        "src/main.tsx": "9d3ded8e7ff3fcde7a61b36313529394395df0ceb29ca7d762716d9d0c7568eb",
+        "src/model.ts": "b146a8d5c02833101a8f6632441922f506d970ff1d59764e7023a041c51bf2c3",
+        "src/style.css": "ca173999665700a4948a34e139e4c55067fa10d29a5a8ae8f46771f7e231f929"
+      },
+      "dependencies": {
+        "runtimeDirect": [
+          "react@19.3.1",
+          "react-dom@19.3.1"
+        ],
+        "runtimeTransitive": [
+          "scheduler@0.28.0"
+        ],
+        "devDirect": [
+          "@types/react@19.3.4",
+          "@types/react-dom@19.3.0",
+          "typescript@7.0.2",
+          "vite@8.4.4"
+        ],
+        "devTransitive": [
+          "@oxc-project/types@0.163.0",
+          "@rolldown/binding-win32-x64-msvc@1.5.1",
+          "@rolldown/pluginutils@1.1.2",
+          "@typescript/typescript-win32-x64@7.0.2",
+          "csstype@3.2.4",
+          "detect-libc@2.1.2",
+          "fdir@6.5.0",
+          "lightningcss@1.33.0",
+          "lightningcss-win32-x64-msvc@1.33.0",
+          "nanoid@3.3.20",
+          "napi-windows-process-start-time@0.1.0",
+          "picocolors@1.1.1",
+          "picomatch@4.0.7",
+          "postcss@8.5.35",
+          "rolldown@1.5.1",
+          "source-map-js@1.3.0",
+          "tinyglobby@0.2.17"
+        ]
+      },
+      "counts": {
+        "runtimeDirect": 2,
+        "runtimeTransitive": 1,
+        "devDirect": 4,
+        "devTransitive": 17
+      },
+      "lines": {
+        "application": {
+          "index.html": 20,
+          "src/main.tsx": 41,
+          "src/model.ts": 10,
+          "src/style.css": 68
+        },
+        "configuration": {
+          "package.json": 21,
+          "tsconfig.json": 19
+        }
+      },
+      "lineCounts": {
+        "application": 139,
+        "configuration": 40
+      },
+      "typecheck": {
+        "exit": 0,
+        "ms": 1168.2
+      },
+      "builds": [
+        {
+          "exit": 0,
+          "ms": 515.4
+        },
+        {
+          "exit": 0,
+          "ms": 581.9
+        },
+        {
+          "exit": 0,
+          "ms": 446.1
+        },
+        {
+          "exit": 0,
+          "ms": 561.5
+        },
+        {
+          "exit": 0,
+          "ms": 483.1
+        },
+        {
+          "exit": 0,
+          "ms": 459.8
+        }
+      ],
+      "warmup": {
+        "exit": 0,
+        "ms": 926.8
+      },
+      "medianMs": 499.25,
+      "browser": {
+        "checks": [
+          "heading, labels, options, polite count, nine ordered records",
+          "trimmed case-insensitive search",
+          "keyboard selection and AND",
+          "keyboard reset and focus",
+          "topic alone",
+          "empty state",
+          "360px width",
+          "no page exceptions"
+        ],
+        "scripts": [
+          {
+            "path": "/assets/index-un0iZFHa.js",
+            "encodedBodySize": 67982,
+            "decodedBodySize": 219927,
+            "transferSize": 68282
+          }
+        ],
+        "sent": [
+          {
+            "path": "/assets/index-un0iZFHa.js",
+            "gzip": 67982,
+            "raw": 219927
+          }
+        ],
+        "gzipBytes": 67982
+      }
+    }
+  },
+  "order": [
+    "vanilla-typescript",
+    "react-typescript",
+    "react-typescript",
+    "vanilla-typescript",
+    "vanilla-typescript",
+    "react-typescript",
+    "react-typescript",
+    "vanilla-typescript",
+    "vanilla-typescript",
+    "react-typescript",
+    "react-typescript",
+    "vanilla-typescript"
+  ],
+  "finished": "2026-12-16T13:18:18.281Z"
+}

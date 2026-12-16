@@ -1,0 +1,38 @@
+{
+  "command": "npm run preview -- --host 127.0.0.1 --port 4173 --strictPort",
+  "chrome": "158.0.8127.89",
+  "runs": [
+    {
+      "phase": "baseline",
+      "name": "vanilla-typescript",
+      "path": "/",
+      "status": 200,
+      "count": 9,
+      "afterReset": 9
+    },
+    {
+      "phase": "baseline",
+      "name": "react-typescript",
+      "path": "/",
+      "status": 200,
+      "count": 9,
+      "afterReset": 9
+    },
+    {
+      "phase": "demos",
+      "name": "vanilla-typescript",
+      "path": "/?q=night&topic=Water",
+      "status": 200,
+      "count": 1,
+      "afterReset": 9
+    },
+    {
+      "phase": "demos",
+      "name": "react-typescript",
+      "path": "/?q=night&topic=Water",
+      "status": 200,
+      "count": 1,
+      "afterReset": 9
+    }
+  ]
+}

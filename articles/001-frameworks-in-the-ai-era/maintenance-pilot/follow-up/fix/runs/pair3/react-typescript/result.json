@@ -1,0 +1,25 @@
+{
+  "arm": "react-typescript",
+  "pair": "pair3",
+  "usage": {
+    "input_tokens": 18790,
+    "cached_input_tokens": 0,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 844,
+    "reasoning_output_tokens": 0
+  },
+  "status": "returned",
+  "model": "gpt-6.3-astra",
+  "effort": "medium",
+  "seconds": 20.909,
+  "exit": 0,
+  "itemTypes": [
+    "agent_message"
+  ],
+  "diff": {
+    "src/io.ts": {
+      "added": 1,
+      "removed": 1
+    }
+  }
+}

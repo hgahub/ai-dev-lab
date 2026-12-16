@@ -1,0 +1,62 @@
+{
+  "phase": "fix",
+  "id": "before",
+  "project": "react-typescript",
+  "chrome": "158.0.8127.89",
+  "manifest": "2588bcd2389dbc420bc4bd2baf6d461e53e2c3613b80c053dd6c1ab2e8fff022",
+  "pass": false,
+  "typecheck": 0,
+  "build": 0,
+  "B": {
+    "checks": [
+      "heading, labels, options, polite count, nine ordered records",
+      "trimmed case-insensitive search",
+      "keyboard selection and AND",
+      "keyboard reset and focus",
+      "topic alone",
+      "empty state",
+      "360px width",
+      "direct URL",
+      "reserved characters, reload, no new history entries",
+      "reset preserves unrelated URL state",
+      "unknown topic",
+      "held request, loading, HTTP 503 alert",
+      "keyboard retry, real response, preserved filters and focus",
+      "no page exceptions"
+    ],
+    "pass": true
+  },
+  "C": {
+    "checks": [
+      "controls",
+      "invalid name",
+      "keyboard save and ascending"
+    ],
+    "pass": false,
+    "reason": "Expected values to be strictly deep-equal:"
+  },
+  "D": {
+    "checks": [
+      "keyboard and hidden union",
+      "bulk stars including hidden and count",
+      "identity across reset recall and back",
+      "clear and volatile state"
+    ],
+    "pass": true
+  },
+  "E": {
+    "checks": [
+      "single selection focus cancel",
+      "empty and duplicate",
+      "write failure keyboard retry",
+      "sort stars search and undo",
+      "persist reversal and new edit"
+    ],
+    "pass": true
+  },
+  "fix": {
+    "checks": [],
+    "pass": false,
+    "reason": "lost descending after reload"
+  }
+}

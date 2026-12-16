@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Field notes</title>
+    <link rel="icon" href="data:,">
+    <link rel="stylesheet" href="/src/style.css">
+  </head>
+  <body>
+    <main>
+      <header>
+        <span>Natural history / Collection 01</span>
+        <h1>Field notes</h1>
+      </header>
+      <div class="filters">
+        <label>Search
+          <input type="search" placeholder="Find a title">
+        </label>
+        <label>Topic
+          <select>
+            <option value="">All topics</option>
+            <option>Sky</option>
+            <option>Water</option>
+            <option>Land</option>
+          </select>
+        </label>
+        <button type="button">Reset</button>
+      </div>
+      <p role="status" aria-live="polite"></p>
+      <ul aria-label="Notes"></ul>
+    </main>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

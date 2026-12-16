@@ -1,0 +1,74 @@
+{
+  "phase": "E",
+  "id": "pair3",
+  "project": "react-typescript",
+  "chrome": "158.0.8127.89",
+  "manifest": "fdb6e91335cd37405e43c5b73304a2d7bfb89e76ce803592561768c199627fa5",
+  "pass": true,
+  "overlay": {
+    "E/runs/pair3/react-typescript/files/src/main.tsx": "c7020d742fad2f2dede016f129eb77224c05f969e064df08be311b12cf87af23",
+    "E/runs/pair3/react-typescript/files/src/model.ts": "c2d107abacfef0997a9bcc3ec73d605bfd3136e2d86bf382f385e1fea66c5c0f",
+    "E/runs/pair3/react-typescript/files/src/style.css": "43ff4b4b69795ed820c65435d0a6a1c655197e67fc2c9a934882347b0f473619",
+    "E/runs/pair3/react-typescript/files/src/titles.ts": "31219589ab9238fa4828f580714dd14778cf30b178c10a98e17dd744fc5257ee"
+  },
+  "typecheck": 0,
+  "build": 0,
+  "B": {
+    "checks": [
+      "heading, labels, options, polite count, nine ordered records",
+      "trimmed case-insensitive search",
+      "keyboard selection and AND",
+      "keyboard reset and focus",
+      "topic alone",
+      "empty state",
+      "360px width",
+      "direct URL",
+      "reserved characters, reload, no new history entries",
+      "reset preserves unrelated URL state",
+      "unknown topic",
+      "held request, loading, HTTP 503 alert",
+      "keyboard retry, real response, preserved filters and focus",
+      "no page exceptions"
+    ],
+    "pass": true
+  },
+  "C": {
+    "checks": [
+      "controls",
+      "invalid name",
+      "keyboard save and ascending",
+      "reload reset descending",
+      "keyboard recall and URL push",
+      "back forward reload",
+      "overwrite and multiple names"
+    ],
+    "pass": true
+  },
+  "D": {
+    "checks": [
+      "keyboard and hidden union",
+      "bulk stars including hidden and count",
+      "identity across reset recall and back",
+      "clear and volatile state"
+    ],
+    "pass": true
+  },
+  "E": {
+    "checks": [
+      "single selection focus cancel",
+      "empty and duplicate",
+      "write failure keyboard retry",
+      "sort stars search and undo",
+      "persist reversal and new edit"
+    ],
+    "pass": true
+  },
+  "fix": {
+    "checks": [
+      "descending reload",
+      "ascending direct",
+      "history and unrelated URL state"
+    ],
+    "pass": true
+  }
+}

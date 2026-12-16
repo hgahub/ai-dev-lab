@@ -1,0 +1,55 @@
+{
+  "phase": "D",
+  "id": "pair2",
+  "project": "vanilla-typescript",
+  "chrome": "158.0.8127.89",
+  "manifest": "06d007f74b6194a61366de16c94ae12fa48ae4f0db8c8e2204755b6af59da959",
+  "pass": true,
+  "overlay": {
+    "D/runs/pair2/vanilla-typescript/files/index.html": "ff23b6695d5ea202c0f470029bb417802ab4d93d85dc00be15cdb1a73deefa32",
+    "D/runs/pair2/vanilla-typescript/files/src/main.ts": "ca71febc3c183c9e88d505e14f2c9ac926c587e36e3b0d7985e063810de22111",
+    "D/runs/pair2/vanilla-typescript/files/src/style.css": "8f3dbbc9fdd53c0056305e2de69f25ac3e332432ec4e6b20ee37ae7ca5d8f50b"
+  },
+  "typecheck": 0,
+  "build": 0,
+  "B": {
+    "checks": [
+      "heading, labels, options, polite count, nine ordered records",
+      "trimmed case-insensitive search",
+      "keyboard selection and AND",
+      "keyboard reset and focus",
+      "topic alone",
+      "empty state",
+      "360px width",
+      "direct URL",
+      "reserved characters, reload, no new history entries",
+      "reset preserves unrelated URL state",
+      "unknown topic",
+      "held request, loading, HTTP 503 alert",
+      "keyboard retry, real response, preserved filters and focus",
+      "no page exceptions"
+    ],
+    "pass": true
+  },
+  "C": {
+    "checks": [
+      "controls",
+      "invalid name",
+      "keyboard save and ascending",
+      "reload reset descending",
+      "keyboard recall and URL push",
+      "back forward reload",
+      "overwrite and multiple names"
+    ],
+    "pass": true
+  },
+  "D": {
+    "checks": [
+      "keyboard and hidden union",
+      "bulk stars including hidden and count",
+      "identity across reset recall and back",
+      "clear and volatile state"
+    ],
+    "pass": true
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "phase": "E",
+  "id": "pair2",
+  "project": "vanilla-typescript",
+  "chrome": "158.0.8127.89",
+  "manifest": "fdb6e91335cd37405e43c5b73304a2d7bfb89e76ce803592561768c199627fa5",
+  "pass": true,
+  "overlay": {
+    "E/runs/pair2/vanilla-typescript/files/index.html": "6816688c13bda41f072ea54b45ffb3da9c97c84f1eed91f60b0b115db29ce5b2",
+    "E/runs/pair2/vanilla-typescript/files/src/main.ts": "20ea51a50d69cb4f56c884e4a60e439a9138a4456f61aa316f8efe427b70e9e3",
+    "E/runs/pair2/vanilla-typescript/files/src/style.css": "274e8092ff2aee2e5a223b13cbb8405f14fe902ecdcd1457cd3ed8f13f4cbf29"
+  },
+  "typecheck": 0,
+  "build": 0,
+  "B": {
+    "checks": [
+      "heading, labels, options, polite count, nine ordered records",
+      "trimmed case-insensitive search",
+      "keyboard selection and AND",
+      "keyboard reset and focus",
+      "topic alone",
+      "empty state",
+      "360px width",
+      "direct URL",
+      "reserved characters, reload, no new history entries",
+      "reset preserves unrelated URL state",
+      "unknown topic",
+      "held request, loading, HTTP 503 alert",
+      "keyboard retry, real response, preserved filters and focus",
+      "no page exceptions"
+    ],
+    "pass": true
+  },
+  "C": {
+    "checks": [
+      "controls",
+      "invalid name",
+      "keyboard save and ascending",
+      "reload reset descending",
+      "keyboard recall and URL push",
+      "back forward reload",
+      "overwrite and multiple names"
+    ],
+    "pass": true
+  },
+  "D": {
+    "checks": [
+      "keyboard and hidden union",
+      "bulk stars including hidden and count",
+      "identity across reset recall and back",
+      "clear and volatile state"
+    ],
+    "pass": true
+  },
+  "E": {
+    "checks": [
+      "single selection focus cancel",
+      "empty and duplicate",
+      "write failure keyboard retry",
+      "sort stars search and undo",
+      "persist reversal and new edit"
+    ],
+    "pass": true
+  },
+  "fix": {
+    "checks": [
+      "descending reload",
+      "ascending direct",
+      "history and unrelated URL state"
+    ],
+    "pass": true
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "phase": "E",
+  "id": "before",
+  "project": "vanilla-typescript",
+  "chrome": "158.0.8127.89",
+  "manifest": "fdb6e91335cd37405e43c5b73304a2d7bfb89e76ce803592561768c199627fa5",
+  "pass": false,
+  "typecheck": 0,
+  "build": 0,
+  "B": {
+    "checks": [
+      "heading, labels, options, polite count, nine ordered records",
+      "trimmed case-insensitive search",
+      "keyboard selection and AND",
+      "keyboard reset and focus",
+      "topic alone",
+      "empty state",
+      "360px width",
+      "direct URL",
+      "reserved characters, reload, no new history entries",
+      "reset preserves unrelated URL state",
+      "unknown topic",
+      "held request, loading, HTTP 503 alert",
+      "keyboard retry, real response, preserved filters and focus",
+      "no page exceptions"
+    ],
+    "pass": true
+  },
+  "C": {
+    "checks": [
+      "controls",
+      "invalid name",
+      "keyboard save and ascending",
+      "reload reset descending",
+      "keyboard recall and URL push",
+      "back forward reload",
+      "overwrite and multiple names"
+    ],
+    "pass": true
+  },
+  "D": {
+    "checks": [
+      "keyboard and hidden union",
+      "bulk stars including hidden and count",
+      "identity across reset recall and back",
+      "clear and volatile state"
+    ],
+    "pass": true
+  },
+  "E": {
+    "checks": [],
+    "pass": false,
+    "reason": "missing edit"
+  },
+  "fix": {
+    "checks": [
+      "descending reload",
+      "ascending direct",
+      "history and unrelated URL state"
+    ],
+    "pass": true
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "date": "2026-12-16",
+  "scope": "one local authoring session, two stacks, two phases",
+  "agentCost": {
+    "measured": false,
+    "reason": "No isolated matched native Codex runs or reliable per-edit usage data. No paid benchmark."
+  },
+  "preparation": {
+    "installs": "npm install --ignore-scripts --no-audit --no-fund to generate locks, then npm ci --ignore-scripts --no-audit --no-fund",
+    "cleanInstalls": 5,
+    "cleanInstallFailures": 0
+  },
+  "events": [
+    {
+      "stage": "setup",
+      "observation": "npm registry lookup failed with ENOTFOUND in the sandbox. Approved registry access succeeded. Windows py launcher was inaccessible inside the sandbox and worked with approved local execution."
+    },
+    {
+      "stage": "measurement",
+      "observation": "No failed typechecks, builds or browser acceptance runs. All 24 timed builds retained. One warmup excluded per project per phase."
+    },
+    {
+      "stage": "preview",
+      "observation": "First smoke run opened the page on the npm command echo and got ERR_CONNECTION_REFUSED. Waiting for the Vite Local marker fixed startup synchronization. All four passed on retry."
+    },
+    {
+      "stage": "verification",
+      "observation": "An initial offline verifier compared all six B page loads to one navigation. It now checks the first navigation against Resource Timing and checks all six server responses separately. Measurement values are unchanged."
+    },
+    {
+      "stage": "review",
+      "observation": "Corrected manual line references in src/io.ts and regenerated both local reports. No change in levels. Only the corrected reports are retained."
+    }
+  ],
+  "exclusions": [
+    "No agent cost or productivity comparison",
+    "No latency, rendering speed or memory benchmark",
+    "No full accessibility audit",
+    "No additional languages",
+    "No external analyzers, live HGA checks, external competitor lookup or command receipts in static HGA reports"
+  ],
+  "review": {
+    "tool": "HGA App Review 1.5.0",
+    "python": "3.15.2",
+    "git": "2.56.1.windows.1",
+    "profile": "generic",
+    "strict": true,
+    "tools": false,
+    "phase": "maintenance",
+    "scriptSha256": {
+      "review.py": "569DD6EF88E63ED4CC50BCD204366F71AC19F736334F410B8766A6ED0BA8B303",
+      "app_review.py": "9C508BCBADDC07C429341E80230772A08C91FAB38AF63711796615962CD04CAA",
+      "checks.json": "54EBDBA0F65B0C58C0B7A57ACCC03461AFD31586C55DE4848B4E08313B6CD1B0"
+    }
+  }
+}

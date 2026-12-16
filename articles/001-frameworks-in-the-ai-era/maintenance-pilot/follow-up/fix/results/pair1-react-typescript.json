@@ -1,0 +1,71 @@
+{
+  "phase": "fix",
+  "id": "pair1",
+  "project": "react-typescript",
+  "chrome": "158.0.8127.89",
+  "manifest": "2588bcd2389dbc420bc4bd2baf6d461e53e2c3613b80c053dd6c1ab2e8fff022",
+  "pass": true,
+  "overlay": {
+    "fix/runs/pair1/react-typescript/files/src/io.ts": "55ea1f0c848ee005e9b01093c2d59bcca6183a1ad364c9f4d88384db34de848c"
+  },
+  "typecheck": 0,
+  "build": 0,
+  "B": {
+    "checks": [
+      "heading, labels, options, polite count, nine ordered records",
+      "trimmed case-insensitive search",
+      "keyboard selection and AND",
+      "keyboard reset and focus",
+      "topic alone",
+      "empty state",
+      "360px width",
+      "direct URL",
+      "reserved characters, reload, no new history entries",
+      "reset preserves unrelated URL state",
+      "unknown topic",
+      "held request, loading, HTTP 503 alert",
+      "keyboard retry, real response, preserved filters and focus",
+      "no page exceptions"
+    ],
+    "pass": true
+  },
+  "C": {
+    "checks": [
+      "controls",
+      "invalid name",
+      "keyboard save and ascending",
+      "reload reset descending",
+      "keyboard recall and URL push",
+      "back forward reload",
+      "overwrite and multiple names"
+    ],
+    "pass": true
+  },
+  "D": {
+    "checks": [
+      "keyboard and hidden union",
+      "bulk stars including hidden and count",
+      "identity across reset recall and back",
+      "clear and volatile state"
+    ],
+    "pass": true
+  },
+  "E": {
+    "checks": [
+      "single selection focus cancel",
+      "empty and duplicate",
+      "write failure keyboard retry",
+      "sort stars search and undo",
+      "persist reversal and new edit"
+    ],
+    "pass": true
+  },
+  "fix": {
+    "checks": [
+      "descending reload",
+      "ascending direct",
+      "history and unrelated URL state"
+    ],
+    "pass": true
+  }
+}

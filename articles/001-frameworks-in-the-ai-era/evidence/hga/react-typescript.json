@@ -1,0 +1,793 @@
+{
+  "schema": 1,
+  "skill_version": "1.5.0",
+  "commit": "83aafdd31447ac9f07afe94b2d5eb3b9548fa1fa",
+  "date": "2026-12-16T14:22:45+01:00",
+  "repository": "react-typescript",
+  "language": "en",
+  "checkout_sha256": "db83c8ae5e7e70d4fc44fee120a6f2ff648c6d5f258e56e2c61caa90becf8c6e",
+  "checks": [
+    {
+      "dimension": "architecture",
+      "check_id": "architecture.dependency_manifest",
+      "title": "The dependencies are declared in a manifest",
+      "severity": "medium",
+      "status": "ok",
+      "evidence_type": "code",
+      "evidence": [
+        {
+          "kind": "file",
+          "path": "package.json",
+          "line": 1
+        }
+      ],
+      "confidence": "high",
+      "summary": "1 dependency manifest(s): package.json"
+    },
+    {
+      "dimension": "architecture",
+      "check_id": "architecture.lockfile",
+      "title": "The dependency versions are locked",
+      "severity": "medium",
+      "status": "ok",
+      "evidence_type": "code",
+      "evidence": [
+        {
+          "kind": "file",
+          "path": "package.json",
+          "line": 1
+        }
+      ],
+      "confidence": "high",
+      "summary": "Every one of the 1 manifest(s) has a lockfile."
+    },
+    {
+      "dimension": "architecture",
+      "check_id": "architecture.layers_separated",
+      "title": "User interface, domain logic and storage live in separate modules",
+      "severity": "medium",
+      "status": "ok",
+      "evidence_type": "code",
+      "evidence": [
+        {
+          "kind": "file",
+          "path": "src/main.tsx",
+          "line": 3
+        },
+        {
+          "kind": "file",
+          "path": "src/model.ts",
+          "line": 3
+        },
+        {
+          "kind": "file",
+          "path": "src/io.ts",
+          "line": 21
+        }
+      ],
+      "confidence": "high",
+      "summary": "UI imports the filter model and the browser I/O adapter."
+    },
+    {
+      "dimension": "architecture",
+      "check_id": "architecture.components_inventory",
+      "title": "The components can be inventoried (SBOM)",
+      "severity": "low",
+      "status": "not_assessed",
+      "evidence_type": "code",
+      "evidence": [],
+      "confidence": "high",
+      "reason": "Skipped by --no-tools. Installed analyzers were not checked."
+    },
+    {
+      "dimension": "security",
+      "check_id": "security.secrets_in_code",
+      "title": "No credential is committed to the repository (secret scanner)",
+      "severity": "critical",
+      "status": "not_assessed",
+      "evidence_type": "code",
+      "evidence": [],
+      "confidence": "high",
+      "reason": "Skipped by --no-tools. Installed analyzers were not checked."
+    },
+    {
+      "dimension": "security",
+      "check_id": "security.credential_patterns",
+      "title": "No string in the tracked files has the shape of a known credential",
+      "severity": "critical",
+      "status": "ok",
+      "evidence_type": "code",
+      "evidence": [
+        {
+          "kind": "command",
+          "command": "git ls-files",
+          "exit_code": 0,
+          "duration_s": 0,
+          "output": "10 text files scanned for credential patterns"
+        }
+      ],
+      "confidence": "high",
+      "summary": "10 tracked text file(s) checked; no embedded credential detected."
+    },
+    {
+      "dimension": "security",
+      "check_id": "security.dependency_vulnerabilities",
+      "title": "No dependency has a known vulnerability",
+      "severity": "high",
+      "status": "not_assessed",
+      "evidence_type": "code",
+      "evidence": [],
+      "confidence": "high",
+      "reason": "Skipped by --no-tools. Installed analyzers were not checked."
+    },
+    {
+      "dimension": "security",
+      "check_id": "security.instructions_to_agents",
+      "title": "No file tries to instruct an AI reviewer or agent to change its results",
+      "severity": "high",
+      "status": "ok",
+      "evidence_type": "code",
+      "evidence": [
+        {
+          "kind": "command",
+          "command": "git ls-files",
+          "exit_code": 0,
+          "duration_s": 0,
+          "output": "10 text files scanned for instructions to agents"
+        }
+      ],
+      "confidence": "high",
+      "summary": "10 tracked text file(s) checked; no text that tries to steer an agent."
+    },
+    {
+      "dimension": "security",
+      "check_id": "security.sensitive_files_tracked",
+      "title": "No environment or key file is tracked",
+      "severity": "high",
+      "status": "ok",
+      "evidence_type": "code",
+      "evidence": [
+        {
+          "kind": "command",
+          "command": "git ls-files",
+          "exit_code": 0,
+          "duration_s": 0,
+          "output": "10 tracked files; no .env, key or keystore file"
+        }
+      ],
+      "confidence": "high",
+      "summary": "No .env, key or keystore file is tracked."
+    },
+    {
+      "dimension": "security",
+      "check_id": "security.security_policy",
+      "title": "There is a way to report a vulnerability",
+      "severity": "low",
+      "status": "failed",
+      "evidence_type": "code",
+      "evidence": [
+        {
+          "kind": "command",
+          "command": "git ls-files",
+          "exit_code": 0,
+          "duration_s": 0,
+          "output": "10 tracked files; no security policy"
+        }
+      ],
+      "confidence": "high",
+      "summary": "No security policy is tracked.",
+      "fix": "Add a SECURITY.md that says how to report a vulnerability privately and what the reporter can expect."
+    },
+    {
+      "dimension": "functionality",
+      "check_id": "functionality.tests_exist",
+      "title": "The repository has automated tests",
+      "severity": "medium",
+      "status": "failed",
+      "evidence_type": "code",
+      "evidence": [
+        {
+          "kind": "command",
+          "command": "git ls-files",
+          "exit_code": 0,
+          "duration_s": 0,
+          "output": "3 source files; no test file"
+        }
+      ],
+      "confidence": "high",
+      "summary": "No test file is tracked.",
+      "fix": "Add automated tests for the main use cases, starting with the ones that would cost the most if they broke."
+    },
+    {
+      "dimension": "functionality",
+      "check_id": "functionality.tests_pass",
+      "title": "The repository's own test suite passes",
+      "severity": "high",
+      "status": "not_assessed",
+      "evidence_type": "run",
+      "evidence": [],
+      "confidence": "medium",
+      "reason": "The repository's commands were not run in this review (not approved, or no such command)."
+    },
+    {
+      "dimension": "functionality",
+      "check_id": "functionality.build_succeeds",
+      "title": "The repository's own build succeeds",
+      "severity": "high",
+      "status": "not_assessed",
+      "evidence_type": "run",
+      "evidence": [],
+      "confidence": "medium",
+      "reason": "The repository's commands were not run in this review (not approved, or no such command)."
+    },
+    {
+      "dimension": "functionality",
+      "check_id": "functionality.usage_documented",
+      "title": "The README says what the app does and how to install (or that nothing needs installing) and run it",
+      "severity": "low",
+      "status": "ok",
+      "evidence_type": "code",
+      "evidence": [
+        {
+          "kind": "file",
+          "path": "README.md",
+          "line": 3
+        },
+        {
+          "kind": "file",
+          "path": "README.md",
+          "line": 9
+        }
+      ],
+      "confidence": "high",
+      "summary": "The README covers purpose, installation and preview."
+    },
+    {
+      "dimension": "hidden_functions",
+      "check_id": "hidden_functions.tracking_sdk",
+      "title": "No advertising, analytics or tracking SDK among the dependencies",
+      "severity": "high",
+      "status": "ok",
+      "evidence_type": "code",
+      "evidence": [
+        {
+          "kind": "file",
+          "path": "package.json",
+          "line": 1
+        }
+      ],
+      "confidence": "high",
+      "summary": "1 manifest(s) checked; no known tracking package."
+    },
+    {
+      "dimension": "hidden_functions",
+      "check_id": "hidden_functions.committed_binaries",
+      "title": "No executable binary is committed to the source",
+      "severity": "medium",
+      "status": "ok",
+      "evidence_type": "code",
+      "evidence": [
+        {
+          "kind": "command",
+          "command": "git ls-files",
+          "exit_code": 0,
+          "duration_s": 0,
+          "output": "10 tracked files; no executable or library binary"
+        }
+      ],
+      "confidence": "high",
+      "summary": "No executable or library binary is tracked."
+    },
+    {
+      "dimension": "hidden_functions",
+      "check_id": "hidden_functions.outbound_endpoints",
+      "title": "Every outbound network call goes to a documented endpoint",
+      "severity": "medium",
+      "status": "ok",
+      "evidence_type": "code",
+      "evidence": [
+        {
+          "kind": "file",
+          "path": "src/io.ts",
+          "line": 22
+        },
+        {
+          "kind": "file",
+          "path": "README.md",
+          "line": 22
+        }
+      ],
+      "confidence": "high",
+      "summary": "Only the documented same-origin catalog is fetched."
+    },
+    {
+      "dimension": "hidden_functions",
+      "check_id": "hidden_functions.undocumented_switches",
+      "title": "No hidden switch, backdoor or undocumented privileged route",
+      "severity": "high",
+      "status": "ok",
+      "evidence_type": "code",
+      "evidence": [
+        {
+          "kind": "file",
+          "path": "src/io.ts",
+          "line": 3
+        },
+        {
+          "kind": "file",
+          "path": "src/main.tsx",
+          "line": 1
+        }
+      ],
+      "confidence": "high",
+      "summary": "Only query and topic affect the view. No privileged route."
+    },
+    {
+      "dimension": "competitors",
+      "check_id": "competitors.alternatives",
+      "title": "Comparable alternatives (unranked)",
+      "severity": "info",
+      "status": "not_assessed",
+      "evidence_type": "web",
+      "evidence": [],
+      "confidence": "medium",
+      "reason": "No web search in this review (the search phrase was not approved, or the host has no web search)."
+    },
+    {
+      "dimension": "competitors",
+      "check_id": "competitors.pricing_models",
+      "title": "The alternatives' licence or pricing models (unranked)",
+      "severity": "info",
+      "status": "not_assessed",
+      "evidence_type": "web",
+      "evidence": [],
+      "confidence": "medium",
+      "reason": "No web search in this review (the search phrase was not approved, or the host has no web search)."
+    },
+    {
+      "dimension": "competitors",
+      "check_id": "competitors.positioning",
+      "title": "The documentation says who the app is for and what sets it apart",
+      "severity": "low",
+      "status": "ok",
+      "evidence_type": "code",
+      "evidence": [
+        {
+          "kind": "file",
+          "path": "README.md",
+          "line": 3
+        },
+        {
+          "kind": "file",
+          "path": "README.md",
+          "line": 24
+        }
+      ],
+      "confidence": "high",
+      "summary": "A teaching example for developers comparing a change with a baseline."
+    },
+    {
+      "dimension": "performance",
+      "check_id": "performance.benchmarks_exist",
+      "title": "The repository has benchmarks",
+      "severity": "low",
+      "status": "failed",
+      "evidence_type": "code",
+      "evidence": [
+        {
+          "kind": "command",
+          "command": "git ls-files",
+          "exit_code": 0,
+          "duration_s": 0,
+          "output": "3 source files; no benchmark"
+        }
+      ],
+      "confidence": "high",
+      "summary": "No benchmark is tracked.",
+      "fix": "Add a benchmark for the main path (request, query or computation) and run it before releases."
+    },
+    {
+      "dimension": "performance",
+      "check_id": "performance.benchmarks_run",
+      "title": "The repository's own benchmarks run",
+      "severity": "low",
+      "status": "not_assessed",
+      "evidence_type": "run",
+      "evidence": [],
+      "confidence": "medium",
+      "reason": "The repository's commands were not run in this review (not approved, or no such command)."
+    },
+    {
+      "dimension": "performance",
+      "check_id": "performance.tests_duration",
+      "title": "The test suite finishes within 10 minutes",
+      "severity": "low",
+      "status": "not_assessed",
+      "evidence_type": "run",
+      "evidence": [],
+      "confidence": "medium",
+      "reason": "The repository's commands were not run in this review (not approved, or no such command)."
+    },
+    {
+      "dimension": "performance",
+      "check_id": "performance.hot_paths",
+      "title": "No obvious quadratic loop or unbounded query on a main path",
+      "severity": "medium",
+      "status": "ok",
+      "evidence_type": "code",
+      "evidence": [
+        {
+          "kind": "file",
+          "path": "src/model.ts",
+          "line": 5
+        },
+        {
+          "kind": "file",
+          "path": "public/catalog.json",
+          "line": 1
+        }
+      ],
+      "confidence": "high",
+      "summary": "One linear filter over a fixed nine-record fixture."
+    },
+    {
+      "dimension": "reliability",
+      "check_id": "reliability.ci_configured",
+      "title": "Continuous integration is configured",
+      "severity": "medium",
+      "status": "failed",
+      "evidence_type": "code",
+      "evidence": [
+        {
+          "kind": "command",
+          "command": "git ls-files",
+          "exit_code": 0,
+          "duration_s": 0,
+          "output": "10 tracked files; no CI configuration"
+        }
+      ],
+      "confidence": "high",
+      "summary": "No CI configuration is tracked.",
+      "fix": "Add a CI workflow that installs from the lockfile, builds and runs the tests on every change."
+    },
+    {
+      "dimension": "reliability",
+      "check_id": "reliability.runtime_pinned",
+      "title": "The runtime version is pinned",
+      "severity": "low",
+      "status": "failed",
+      "evidence_type": "code",
+      "evidence": [
+        {
+          "kind": "command",
+          "command": "git ls-files",
+          "exit_code": 0,
+          "duration_s": 0,
+          "output": "no runtime version file and no runtime field in the manifests"
+        }
+      ],
+      "confidence": "high",
+      "summary": "A manifest is tracked but no runtime version is pinned.",
+      "fix": "Pin the supported runtime version where the ecosystem's tools read it, and test it in CI."
+    },
+    {
+      "dimension": "reliability",
+      "check_id": "reliability.error_handling",
+      "title": "Errors at the input/output boundaries are handled, not swallowed",
+      "severity": "medium",
+      "status": "ok",
+      "evidence_type": "code",
+      "evidence": [
+        {
+          "kind": "file",
+          "path": "src/io.ts",
+          "line": 23
+        },
+        {
+          "kind": "file",
+          "path": "src/main.tsx",
+          "line": 17
+        }
+      ],
+      "confidence": "high",
+      "summary": "HTTP errors throw. A failed fetch exposes an alert and retry action."
+    },
+    {
+      "dimension": "privacy",
+      "check_id": "privacy.personal_data_files",
+      "title": "No data file with personal data is committed",
+      "severity": "medium",
+      "status": "ok",
+      "evidence_type": "code",
+      "evidence": [
+        {
+          "kind": "command",
+          "command": "git ls-files",
+          "exit_code": 0,
+          "duration_s": 0,
+          "output": "data files checked for e-mail addresses"
+        }
+      ],
+      "confidence": "high",
+      "summary": "No tracked data file holds more than five distinct e-mail addresses."
+    },
+    {
+      "dimension": "privacy",
+      "check_id": "privacy.personal_data_in_logs",
+      "title": "No personal data is written to logs",
+      "severity": "high",
+      "status": "ok",
+      "evidence_type": "code",
+      "evidence": [
+        {
+          "kind": "file",
+          "path": "src/io.ts",
+          "line": 12
+        },
+        {
+          "kind": "file",
+          "path": "README.md",
+          "line": 20
+        },
+        {
+          "kind": "file",
+          "path": "src/main.tsx",
+          "line": 1
+        }
+      ],
+      "confidence": "high",
+      "summary": "No application log calls. Query text is visible in the URL."
+    },
+    {
+      "dimension": "privacy",
+      "check_id": "privacy.telemetry_opt_in",
+      "title": "Telemetry is off by default or opt-in, and documented",
+      "severity": "high",
+      "status": "ok",
+      "evidence_type": "code",
+      "evidence": [
+        {
+          "kind": "file",
+          "path": "src/io.ts",
+          "line": 22
+        },
+        {
+          "kind": "file",
+          "path": "package.json",
+          "line": 5
+        }
+      ],
+      "confidence": "high",
+      "summary": "No application telemetry. The only fetch reads static JSON."
+    },
+    {
+      "dimension": "support",
+      "check_id": "support.recent_activity",
+      "title": "The reviewed commit is less than 12 months old",
+      "severity": "medium",
+      "status": "ok",
+      "evidence_type": "hosting_metadata",
+      "evidence": [
+        {
+          "kind": "command",
+          "command": "git log -1 --format=%ct HEAD",
+          "exit_code": 0,
+          "duration_s": 0,
+          "output": "reviewed commit date 2026-12-16; review date 2026-12-16"
+        }
+      ],
+      "confidence": "high",
+      "summary": "The reviewed commit (2026-12-16) is less than 12 months old."
+    },
+    {
+      "dimension": "support",
+      "check_id": "support.bus_factor",
+      "title": "More than one person committed in the 12 months before the reviewed commit",
+      "severity": "medium",
+      "status": "failed",
+      "evidence_type": "hosting_metadata",
+      "evidence": [
+        {
+          "kind": "command",
+          "command": "git log --since=<reviewed commit - 365 days> --format=%ae HEAD",
+          "exit_code": 0,
+          "duration_s": 0,
+          "output": "1 distinct author(s) in the 365 days before the reviewed commit (bots excluded)"
+        }
+      ],
+      "confidence": "high",
+      "summary": "1 author in the year before the reviewed commit.",
+      "fix": "Document the build and release steps, and give a second maintainer access and practice."
+    },
+    {
+      "dimension": "support",
+      "check_id": "support.contributing_guide",
+      "title": "There is a contributing or support guide",
+      "severity": "low",
+      "status": "failed",
+      "evidence_type": "code",
+      "evidence": [
+        {
+          "kind": "command",
+          "command": "git ls-files",
+          "exit_code": 0,
+          "duration_s": 0,
+          "output": "10 tracked files; no contributing or support guide"
+        }
+      ],
+      "confidence": "high",
+      "summary": "No contributing or support guide is tracked.",
+      "fix": "Add a CONTRIBUTING.md (or SUPPORT.md) that says where to ask, how to report a bug and what a change needs."
+    },
+    {
+      "dimension": "support",
+      "check_id": "support.changelog",
+      "title": "Changes are recorded in a changelog or release notes",
+      "severity": "low",
+      "status": "failed",
+      "evidence_type": "code",
+      "evidence": [
+        {
+          "kind": "command",
+          "command": "git ls-files",
+          "exit_code": 0,
+          "duration_s": 0,
+          "output": "10 tracked files; no changelog or release notes"
+        }
+      ],
+      "confidence": "high",
+      "summary": "No changelog or release notes is tracked.",
+      "fix": "Keep a CHANGELOG.md (or generated release notes) that names the user-visible changes per version."
+    },
+    {
+      "dimension": "support",
+      "check_id": "support.agent_instructions",
+      "title": "The repository tells a coding agent how to work in it",
+      "severity": "low",
+      "status": "failed",
+      "evidence_type": "code",
+      "evidence": [
+        {
+          "kind": "command",
+          "command": "git ls-files",
+          "exit_code": 0,
+          "duration_s": 0,
+          "output": "10 tracked files; none of AGENTS.md, CLAUDE.md, .claude/CLAUDE.md, .github/copilot-instructions.md with content"
+        }
+      ],
+      "confidence": "high",
+      "summary": "No agent instructions: none of AGENTS.md, CLAUDE.md, .claude/CLAUDE.md, .github/copilot-instructions.md is tracked with content (package folders not searched).",
+      "fix": "Add an AGENTS.md with the exact setup, build, lint and test commands, how the code is laid out, and the rules that matter here."
+    },
+    {
+      "dimension": "support",
+      "check_id": "support.agent_commands",
+      "title": "The agent instructions name the repository's real test, build and lint commands",
+      "severity": "low",
+      "status": "not_assessed",
+      "evidence_type": "code",
+      "evidence": [],
+      "confidence": "medium",
+      "reason": "No agent instruction file in either standalone snapshot."
+    },
+    {
+      "dimension": "hidden_costs",
+      "check_id": "hidden_costs.copyleft_dependencies",
+      "title": "No installed dependency carries a strong copyleft licence the project's own licence does not match",
+      "severity": "medium",
+      "status": "not_assessed",
+      "evidence_type": "code",
+      "evidence": [],
+      "confidence": "high",
+      "reason": "No dependency is installed inside the checkout (node_modules, .venv): the licences are read from the installed packages' manifests, without a separate tool."
+    },
+    {
+      "dimension": "hidden_costs",
+      "check_id": "hidden_costs.paid_services",
+      "title": "The paid external services the app needs are documented",
+      "severity": "medium",
+      "status": "ok",
+      "evidence_type": "code",
+      "evidence": [
+        {
+          "kind": "file",
+          "path": "src/io.ts",
+          "line": 22
+        },
+        {
+          "kind": "file",
+          "path": "README.md",
+          "line": 4
+        }
+      ],
+      "confidence": "high",
+      "summary": "No service key or paid service is required."
+    },
+    {
+      "dimension": "hidden_costs",
+      "check_id": "hidden_costs.hosting_requirements",
+      "title": "The infrastructure the app needs is documented",
+      "severity": "low",
+      "status": "ok",
+      "evidence_type": "code",
+      "evidence": [
+        {
+          "kind": "file",
+          "path": "README.md",
+          "line": 6
+        },
+        {
+          "kind": "file",
+          "path": "README.md",
+          "line": 16
+        }
+      ],
+      "confidence": "high",
+      "summary": "The README gives the local runtime and serving steps."
+    },
+    {
+      "dimension": "exit",
+      "check_id": "exit.license_present",
+      "title": "The project has a licence",
+      "severity": "high",
+      "status": "failed",
+      "evidence_type": "code",
+      "evidence": [
+        {
+          "kind": "command",
+          "command": "git ls-files",
+          "exit_code": 0,
+          "duration_s": 0,
+          "output": "10 tracked files; no LICENSE, LICENCE, COPYING or UNLICENSE"
+        }
+      ],
+      "confidence": "high",
+      "summary": "No licence file and no licence field in the manifest.",
+      "fix": "Choose a licence and add it as a LICENSE file (and in the manifest)."
+    },
+    {
+      "dimension": "exit",
+      "check_id": "exit.data_export",
+      "title": "Users can export their data in an open format",
+      "severity": "medium",
+      "status": "ok",
+      "evidence_type": "code",
+      "evidence": [
+        {
+          "kind": "file",
+          "path": "public/catalog.json",
+          "line": 1
+        },
+        {
+          "kind": "file",
+          "path": "src/io.ts",
+          "line": 12
+        }
+      ],
+      "confidence": "high",
+      "summary": "The records are plain JSON and filters are carried in a URL."
+    },
+    {
+      "dimension": "exit",
+      "check_id": "exit.vendor_lock_in",
+      "title": "The core logic does not depend on one vendor's proprietary platform",
+      "severity": "medium",
+      "status": "ok",
+      "evidence_type": "code",
+      "evidence": [
+        {
+          "kind": "file",
+          "path": "src/io.ts",
+          "line": 22
+        },
+        {
+          "kind": "file",
+          "path": "src/model.ts",
+          "line": 3
+        }
+      ],
+      "confidence": "high",
+      "summary": "Standard browser APIs and plain TypeScript implement data access and filtering."
+    }
+  ]
+}

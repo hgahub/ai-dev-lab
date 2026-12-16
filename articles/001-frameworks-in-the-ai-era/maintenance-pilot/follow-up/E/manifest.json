@@ -1,0 +1,26 @@
+{
+  "chosen": "pair1",
+  "frozen": "bfb2961bb424b221dfa0c57b2248cd0503f8b90077ef5e7749f11241fccfa115",
+  "hashes": {
+    "E/snapshots/react-typescript/README.md": "41ecf96f2ffc03a1d73dfdc6349af953acb885892e04544f8990e41cded073f3",
+    "E/snapshots/react-typescript/index.html": "6bdfa27c0c4d79e65d580ac6bf5988377014c64969a1114b84f8696a4c5ae7bf",
+    "E/snapshots/react-typescript/package-lock.json": "d14a761510c22ccb52c7cdeb0ec5d46240165b215cb5c20be65f182c422eac5a",
+    "E/snapshots/react-typescript/package.json": "ef2fcbb9ff667eb73d7c5689f39bba743d27db05d0d16d1c40c09b2a9067a2e2",
+    "E/snapshots/react-typescript/public/catalog.json": "f81d58eef32812cc674ba03607d27aed509f6929eb43f59e073605863648033e",
+    "E/snapshots/react-typescript/src/io.ts": "1984e188b1c4b2a5236532aa01de1c3e7352879ca9bff736995763371385dfef",
+    "E/snapshots/react-typescript/src/main.tsx": "1520fb142c25a8304999ca4be178433d761fb4194cb325633e6dad542828f33b",
+    "E/snapshots/react-typescript/src/model.ts": "909794979d527e44f89057ecce6261c053c33e0a2d5b3ea8f1be92f059b48c36",
+    "E/snapshots/react-typescript/src/style.css": "a198d87c4966cab3a952c6cd03cdab3b32f9b5cde1acf68d2ab9c64e6bdb8a91",
+    "E/snapshots/react-typescript/tsconfig.json": "4a45331392232b52d1609a3691d4a889c55e18a092248c15f6ba5a7a50ea18bf",
+    "E/snapshots/vanilla-typescript/README.md": "2cc74edbda277ea6738199ee7aac07c7b78bdd5f499881bd76cc697acdfcb565",
+    "E/snapshots/vanilla-typescript/index.html": "5d855cebc2d8899fa95b5aa77aba6016a2b74df5eb971bc11b082794cd379b97",
+    "E/snapshots/vanilla-typescript/package-lock.json": "e9976e3acad863e1e2e8e7bdf17d4e3f143cd77e1674930fcde7a2fb6429560f",
+    "E/snapshots/vanilla-typescript/package.json": "1f5b80063742886ccb1baed30686353b04242d0359607dfc18e68d4a0c8974a3",
+    "E/snapshots/vanilla-typescript/public/catalog.json": "f81d58eef32812cc674ba03607d27aed509f6929eb43f59e073605863648033e",
+    "E/snapshots/vanilla-typescript/src/io.ts": "368aec2ca1fb335012fea9377bd2b62b68b3666982e71f36b2462a411a22d2ae",
+    "E/snapshots/vanilla-typescript/src/main.ts": "c30b4445865715e4c691a1646afd5b0020da42aec60896eb73eb7ddf3edbf4bb",
+    "E/snapshots/vanilla-typescript/src/model.ts": "b146a8d5c02833101a8f6632441922f506d970ff1d59764e7023a041c51bf2c3",
+    "E/snapshots/vanilla-typescript/src/style.css": "cacc226b7dc294a2dfe22e92834a8c013ee1a70f018f829ecc7efc9ae33b366a",
+    "E/snapshots/vanilla-typescript/tsconfig.json": "28e77915a846c671612a9583430974f8be1858eb19f86e42c3361b2af7ba56b6"
+  }
+}

@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; img-src 'none'; connect-src 'none'; form-action 'none'; base-uri 'none'">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>App review · react-typescript · 83aafdd31447</title>
+<style>
+:root {
+  color-scheme: light dark;
+  --bg: #ffffff; --fg: #1f2328; --muted: #59636e; --line: #d1d9e0; --card: #f6f8fa;
+  --critical: #b3261e; --attention: #9a6700; --ok: #1a7f37; --na: #59636e;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #0d1117; --fg: #e6edf3; --muted: #9198a1; --line: #3d444d; --card: #161b22;
+    --critical: #ff7b72; --attention: #d29922; --ok: #3fb950; --na: #9198a1;
+  }
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--fg); font: 15px/1.5 system-ui, -apple-system, "Segoe UI", sans-serif; }
+header, main { max-width: 1100px; margin: 0 auto; padding: 0 20px; }
+header { padding-top: 24px; }
+h1 { font-size: 1.5rem; margin: 0 0 8px; }
+h2 { font-size: 1.15rem; margin: 28px 0 8px; }
+h3 { font-size: 1rem; margin: 16px 0 4px; }
+h4 { font-size: .85rem; margin: 12px 0 2px; color: var(--muted); text-transform: uppercase; letter-spacing: .03em; }
+code, pre { font-family: ui-monospace, SFMono-Regular, Consolas, monospace; font-size: .85rem; }
+pre { white-space: pre-wrap; word-break: break-word; background: var(--card); border: 1px solid var(--line); border-radius: 6px; padding: 8px 10px; margin: 4px 0; }
+.muted { color: var(--muted); }
+.header { display: grid; grid-template-columns: max-content 1fr; gap: 2px 16px; margin: 0; }
+.header dt { color: var(--muted); }
+.header dd { margin: 0; word-break: break-all; }
+.dims { display: grid; grid-template-columns: repeat(auto-fill, minmax(190px, 1fr)); gap: 10px; }
+.dim { display: flex; flex-direction: column; align-items: flex-start; gap: 2px; text-align: left; font: inherit; color: inherit;
+  background: var(--card); border: 1px solid var(--line); border-left: 6px solid var(--na); border-radius: 8px; padding: 10px 12px; cursor: pointer; }
+.dim:hover, .dim:focus-visible { border-color: var(--fg); }
+.dim.active { outline: 2px solid var(--fg); }
+.dname { font-weight: 600; }
+.level { font-weight: 600; }
+.lv-critical { border-left-color: var(--critical); } .lv-critical .level { color: var(--critical); }
+.lv-needs_attention { border-left-color: var(--attention); } .lv-needs_attention .level { color: var(--attention); }
+.lv-ok { border-left-color: var(--ok); } .lv-ok .level { color: var(--ok); }
+.lv-partial .level { color: var(--attention); }
+.lv-not_applicable .level, .lv-not_assessed .level { color: var(--na); }
+.was, .counts { font-size: .8rem; color: var(--muted); }
+.filters { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; margin: 8px 0 12px; }
+.filters select { font: inherit; color: inherit; background: var(--bg); border: 1px solid var(--line); border-radius: 6px; padding: 3px 6px; }
+.finding { border: 1px solid var(--line); border-radius: 8px; margin: 6px 0; background: var(--bg); }
+.finding > summary { cursor: pointer; padding: 8px 12px; display: flex; flex-wrap: wrap; gap: 6px 10px; align-items: baseline; }
+.finding[open] > summary { border-bottom: 1px solid var(--line); }
+.finding .title { font-weight: 600; }
+.finding .meta { font-size: .8rem; color: var(--muted); }
+.finding .body { padding: 4px 14px 12px; }
+.finding .body p { margin: 2px 0; }
+.evidence { margin: 2px 0; padding-left: 18px; }
+.badge { font-size: .75rem; font-weight: 600; border-radius: 10px; padding: 1px 8px; border: 1px solid currentColor; }
+.st-failed { color: var(--critical); } .st-ok { color: var(--ok); } .st-not_assessed { color: var(--na); } .st-informational { color: var(--attention); }
+.copy { font: inherit; font-size: .85rem; margin-top: 4px; padding: 3px 10px; border: 1px solid var(--line); border-radius: 6px; background: var(--card); color: inherit; cursor: pointer; }
+.comparison ul { margin: 2px 0; padding-left: 18px; }
+[hidden] { display: none !important; }
+</style>
+</head>
+<body data-labels="{&quot;copied&quot;: &quot;Copied&quot;, &quot;copy&quot;: &quot;Copy fix prompt&quot;, &quot;copy_failed&quot;: &quot;Select and copy&quot;, &quot;none&quot;: &quot;No checks match.&quot;, &quot;shown&quot;: &quot;{n} of {m} shown&quot;}">
+<header><h1>App review · react-typescript</h1><dl class="header"><dt>Repository</dt><dd>react-typescript</dd><dt>Application profile</dt><dd>generic</dd><dt>Commit</dt><dd><code>83aafdd31447ac9f07afe94b2d5eb3b9548fa1fa</code></dd><dt>Date</dt><dd>2026-12-16T14:22:45+01:00</dd><dt>hga version</dt><dd>1.5.0</dd><dt>Report format</dt><dd>1</dd></dl></header>
+<main>
+<p class="muted">Offline report. Evidence provenance is unverified.</p>
+<section><h2>Dimensions</h2><p class="muted">Each dimension has a level from its checks; there is no overall score.</p><div class="dims"><button type="button" class="dim lv-partial" data-dimension="architecture"><span class="dname">Architecture</span><span class="level">Partially assessed</span><span class="counts">Assessed / applicable: 3/4</span><span class="counts">Not assessed: 1 · OK: 3</span></button><button type="button" class="dim lv-needs_attention" data-dimension="security"><span class="dname">Security</span><span class="level">Needs attention</span><span class="counts">Assessed / applicable: 4/6</span><span class="counts">Failed: 1 · Not assessed: 2 · OK: 3</span></button><button type="button" class="dim lv-needs_attention" data-dimension="functionality"><span class="dname">Functionality</span><span class="level">Needs attention</span><span class="counts">Assessed / applicable: 2/4</span><span class="counts">Failed: 1 · Not assessed: 2 · OK: 1</span></button><button type="button" class="dim lv-ok" data-dimension="hidden_functions"><span class="dname">Hidden functions</span><span class="level">OK</span><span class="counts">Assessed / applicable: 4/4</span><span class="counts">OK: 4</span></button><button type="button" class="dim lv-ok" data-dimension="competitors"><span class="dname">Competitors</span><span class="level">OK</span><span class="counts">Assessed / applicable: 1/1</span><span class="counts">Not assessed: 2 · OK: 1</span></button><button type="button" class="dim lv-needs_attention" data-dimension="performance"><span class="dname">Performance</span><span class="level">Needs attention</span><span class="counts">Assessed / applicable: 2/4</span><span class="counts">Failed: 1 · Not assessed: 2 · OK: 1</span></button><button type="button" class="dim lv-needs_attention" data-dimension="reliability"><span class="dname">Reliability</span><span class="level">Needs attention</span><span class="counts">Assessed / applicable: 3/3</span><span class="counts">Failed: 2 · OK: 1</span></button><button type="button" class="dim lv-ok" data-dimension="privacy"><span class="dname">Privacy</span><span class="level">OK</span><span class="counts">Assessed / applicable: 3/3</span><span class="counts">OK: 3</span></button><button type="button" class="dim lv-needs_attention" data-dimension="support"><span class="dname">Support</span><span class="level">Needs attention</span><span class="counts">Assessed / applicable: 5/6</span><span class="counts">Failed: 4 · Not assessed: 1 · OK: 1</span></button><button type="button" class="dim lv-partial" data-dimension="hidden_costs"><span class="dname">Hidden costs</span><span class="level">Partially assessed</span><span class="counts">Assessed / applicable: 2/3</span><span class="counts">Not assessed: 1 · OK: 2</span></button><button type="button" class="dim lv-needs_attention" data-dimension="exit"><span class="dname">Exit</span><span class="level">Needs attention</span><span class="counts">Assessed / applicable: 3/3</span><span class="counts">Failed: 1 · OK: 2</span></button></div></section>
+
+<section><h2>Checks</h2><div class="filters"><label>Dimension <select id="f-dimension" data-filter="dimension"><option value="">All</option><option value="architecture">Architecture</option><option value="security">Security</option><option value="functionality">Functionality</option><option value="hidden_functions">Hidden functions</option><option value="competitors">Competitors</option><option value="performance">Performance</option><option value="reliability">Reliability</option><option value="privacy">Privacy</option><option value="support">Support</option><option value="hidden_costs">Hidden costs</option><option value="exit">Exit</option></select></label><label>Status <select id="f-status" data-filter="status"><option value="">All</option><option value="failed">Failed</option><option value="not_assessed">Not assessed</option><option value="not_applicable">Not applicable</option><option value="informational">Informational</option><option value="ok">OK</option></select></label><label>Evidence type <select id="f-evidence" data-filter="evidence"><option value="">All</option><option value="code">Code</option><option value="hosting_metadata">Hosting metadata</option><option value="run">Run</option><option value="web">Web</option></select></label><span id="shown" class="muted" aria-live="polite"></span></div><div id="findings"><details class="finding" data-dimension="architecture" data-status="not_assessed" data-evidence="code"><summary><span class="badge st-not_assessed">Not assessed</span> <span class="title">The components can be inventoried (SBOM)</span> <span class="meta">Architecture · Code · Severity: low</span></summary><div class="body"><p class="cid"><code>architecture.components_inventory</code> · Confidence: high</p><h4>Why not assessed</h4><p>Skipped by --no-tools. Installed analyzers were not checked.</p><h4>Evidence</h4><p class="muted">No evidence recorded.</p></div></details><details class="finding" data-dimension="architecture" data-status="ok" data-evidence="code"><summary><span class="badge st-ok">OK</span> <span class="title">The dependencies are declared in a manifest</span> <span class="meta">Architecture · Code · Severity: medium</span></summary><div class="body"><p class="cid"><code>architecture.dependency_manifest</code> · Confidence: high</p><h4>Finding</h4><p>1 dependency manifest(s): package.json</p><h4>Evidence</h4><ul class="evidence"><li><code>package.json:1</code></li></ul></div></details><details class="finding" data-dimension="architecture" data-status="ok" data-evidence="code"><summary><span class="badge st-ok">OK</span> <span class="title">User interface, domain logic and storage live in separate modules</span> <span class="meta">Architecture · Code · Severity: medium</span></summary><div class="body"><p class="cid"><code>architecture.layers_separated</code> · Confidence: high</p><h4>Finding</h4><p>UI imports the filter model and the browser I/O adapter.</p><h4>Evidence</h4><ul class="evidence"><li><code>src/main.tsx:3</code></li><li><code>src/model.ts:3</code></li><li><code>src/io.ts:21</code></li></ul></div></details><details class="finding" data-dimension="architecture" data-status="ok" data-evidence="code"><summary><span class="badge st-ok">OK</span> <span class="title">The dependency versions are locked</span> <span class="meta">Architecture · Code · Severity: medium</span></summary><div class="body"><p class="cid"><code>architecture.lockfile</code> · Confidence: high</p><h4>Finding</h4><p>Every one of the 1 manifest(s) has a lockfile.</p><h4>Evidence</h4><ul class="evidence"><li><code>package.json:1</code></li></ul></div></details><details class="finding" data-dimension="security" data-status="failed" data-evidence="code"><summary><span class="badge st-failed">Failed</span> <span class="title">There is a way to report a vulnerability</span> <span class="meta">Security · Code · Severity: low</span></summary><div class="body"><p class="cid"><code>security.security_policy</code> · Confidence: high</p><h4>Finding</h4><p>No security policy is tracked.</p><h4>Evidence</h4><ul class="evidence"><li><code>git ls-files (exit code 0, 0 s)</code><pre>10 tracked files; no security policy</pre></li></ul><h4>Suggested fix</h4><p>Add a SECURITY.md that says how to report a vulnerability privately and what the reporter can expect.</p><h4>Fix prompt</h4><pre class="prompt" id="prompt-4">Fix this finding from an app review of react-typescript at commit 83aafdd31447.
+
+security.security_policy: There is a way to report a vulnerability
+No security policy is tracked.
+
+Suggested fix: Add a SECURITY.md that says how to report a vulnerability privately and what the reporter can expect.
+
+Evidence:
+- git ls-files (exit code 0, 0 s)</pre><button type="button" class="copy" data-target="prompt-4">Copy fix prompt</button></div></details><details class="finding" data-dimension="security" data-status="not_assessed" data-evidence="code"><summary><span class="badge st-not_assessed">Not assessed</span> <span class="title">No credential is committed to the repository (secret scanner)</span> <span class="meta">Security · Code · Severity: critical</span></summary><div class="body"><p class="cid"><code>security.secrets_in_code</code> · Confidence: high</p><h4>Why not assessed</h4><p>Skipped by --no-tools. Installed analyzers were not checked.</p><h4>Evidence</h4><p class="muted">No evidence recorded.</p></div></details><details class="finding" data-dimension="security" data-status="not_assessed" data-evidence="code"><summary><span class="badge st-not_assessed">Not assessed</span> <span class="title">No dependency has a known vulnerability</span> <span class="meta">Security · Code · Severity: high</span></summary><div class="body"><p class="cid"><code>security.dependency_vulnerabilities</code> · Confidence: high</p><h4>Why not assessed</h4><p>Skipped by --no-tools. Installed analyzers were not checked.</p><h4>Evidence</h4><p class="muted">No evidence recorded.</p></div></details><details class="finding" data-dimension="security" data-status="ok" data-evidence="code"><summary><span class="badge st-ok">OK</span> <span class="title">No string in the tracked files has the shape of a known credential</span> <span class="meta">Security · Code · Severity: critical</span></summary><div class="body"><p class="cid"><code>security.credential_patterns</code> · Confidence: high</p><h4>Finding</h4><p>10 tracked text file(s) checked; no embedded credential detected.</p><h4>Evidence</h4><ul class="evidence"><li><code>git ls-files (exit code 0, 0 s)</code><pre>10 text files scanned for credential patterns</pre></li></ul></div></details><details class="finding" data-dimension="security" data-status="ok" data-evidence="code"><summary><span class="badge st-ok">OK</span> <span class="title">No file tries to instruct an AI reviewer or agent to change its results</span> <span class="meta">Security · Code · Severity: high</span></summary><div class="body"><p class="cid"><code>security.instructions_to_agents</code> · Confidence: high</p><h4>Finding</h4><p>10 tracked text file(s) checked; no text that tries to steer an agent.</p><h4>Evidence</h4><ul class="evidence"><li><code>git ls-files (exit code 0, 0 s)</code><pre>10 text files scanned for instructions to agents</pre></li></ul></div></details><details class="finding" data-dimension="security" data-status="ok" data-evidence="code"><summary><span class="badge st-ok">OK</span> <span class="title">No environment or key file is tracked</span> <span class="meta">Security · Code · Severity: high</span></summary><div class="body"><p class="cid"><code>security.sensitive_files_tracked</code> · Confidence: high</p><h4>Finding</h4><p>No .env, key or keystore file is tracked.</p><h4>Evidence</h4><ul class="evidence"><li><code>git ls-files (exit code 0, 0 s)</code><pre>10 tracked files; no .env, key or keystore file</pre></li></ul></div></details><details class="finding" data-dimension="functionality" data-status="failed" data-evidence="code"><summary><span class="badge st-failed">Failed</span> <span class="title">The repository has automated tests</span> <span class="meta">Functionality · Code · Severity: medium</span></summary><div class="body"><p class="cid"><code>functionality.tests_exist</code> · Confidence: high</p><h4>Finding</h4><p>No test file is tracked.</p><h4>Evidence</h4><ul class="evidence"><li><code>git ls-files (exit code 0, 0 s)</code><pre>3 source files; no test file</pre></li></ul><h4>Suggested fix</h4><p>Add automated tests for the main use cases, starting with the ones that would cost the most if they broke.</p><h4>Fix prompt</h4><pre class="prompt" id="prompt-10">Fix this finding from an app review of react-typescript at commit 83aafdd31447.
+
+functionality.tests_exist: The repository has automated tests
+No test file is tracked.
+
+Suggested fix: Add automated tests for the main use cases, starting with the ones that would cost the most if they broke.
+
+Evidence:
+- git ls-files (exit code 0, 0 s)</pre><button type="button" class="copy" data-target="prompt-10">Copy fix prompt</button></div></details><details class="finding" data-dimension="functionality" data-status="not_assessed" data-evidence="run"><summary><span class="badge st-not_assessed">Not assessed</span> <span class="title">The repository&#x27;s own build succeeds</span> <span class="meta">Functionality · Run · Severity: high</span></summary><div class="body"><p class="cid"><code>functionality.build_succeeds</code> · Confidence: medium</p><h4>Why not assessed</h4><p>The repository&#x27;s commands were not run in this review (not approved, or no such command).</p><h4>Evidence</h4><p class="muted">No evidence recorded.</p></div></details><details class="finding" data-dimension="functionality" data-status="not_assessed" data-evidence="run"><summary><span class="badge st-not_assessed">Not assessed</span> <span class="title">The repository&#x27;s own test suite passes</span> <span class="meta">Functionality · Run · Severity: high</span></summary><div class="body"><p class="cid"><code>functionality.tests_pass</code> · Confidence: medium</p><h4>Why not assessed</h4><p>The repository&#x27;s commands were not run in this review (not approved, or no such command).</p><h4>Evidence</h4><p class="muted">No evidence recorded.</p></div></details><details class="finding" data-dimension="functionality" data-status="ok" data-evidence="code"><summary><span class="badge st-ok">OK</span> <span class="title">The README says what the app does and how to install (or that nothing needs installing) and run it</span> <span class="meta">Functionality · Code · Severity: low</span></summary><div class="body"><p class="cid"><code>functionality.usage_documented</code> · Confidence: high</p><h4>Finding</h4><p>The README covers purpose, installation and preview.</p><h4>Evidence</h4><ul class="evidence"><li><code>README.md:3</code></li><li><code>README.md:9</code></li></ul></div></details><details class="finding" data-dimension="hidden_functions" data-status="ok" data-evidence="code"><summary><span class="badge st-ok">OK</span> <span class="title">No advertising, analytics or tracking SDK among the dependencies</span> <span class="meta">Hidden functions · Code · Severity: high</span></summary><div class="body"><p class="cid"><code>hidden_functions.tracking_sdk</code> · Confidence: high</p><h4>Finding</h4><p>1 manifest(s) checked; no known tracking package.</p><h4>Evidence</h4><ul class="evidence"><li><code>package.json:1</code></li></ul></div></details><details class="finding" data-dimension="hidden_functions" data-status="ok" data-evidence="code"><summary><span class="badge st-ok">OK</span> <span class="title">No hidden switch, backdoor or undocumented privileged route</span> <span class="meta">Hidden functions · Code · Severity: high</span></summary><div class="body"><p class="cid"><code>hidden_functions.undocumented_switches</code> · Confidence: high</p><h4>Finding</h4><p>Only query and topic affect the view. No privileged route.</p><h4>Evidence</h4><ul class="evidence"><li><code>src/io.ts:3</code></li><li><code>src/main.tsx:1</code></li></ul></div></details><details class="finding" data-dimension="hidden_functions" data-status="ok" data-evidence="code"><summary><span class="badge st-ok">OK</span> <span class="title">No executable binary is committed to the source</span> <span class="meta">Hidden functions · Code · Severity: medium</span></summary><div class="body"><p class="cid"><code>hidden_functions.committed_binaries</code> · Confidence: high</p><h4>Finding</h4><p>No executable or library binary is tracked.</p><h4>Evidence</h4><ul class="evidence"><li><code>git ls-files (exit code 0, 0 s)</code><pre>10 tracked files; no executable or library binary</pre></li></ul></div></details><details class="finding" data-dimension="hidden_functions" data-status="ok" data-evidence="code"><summary><span class="badge st-ok">OK</span> <span class="title">Every outbound network call goes to a documented endpoint</span> <span class="meta">Hidden functions · Code · Severity: medium</span></summary><div class="body"><p class="cid"><code>hidden_functions.outbound_endpoints</code> · Confidence: high</p><h4>Finding</h4><p>Only the documented same-origin catalog is fetched.</p><h4>Evidence</h4><ul class="evidence"><li><code>src/io.ts:22</code></li><li><code>README.md:22</code></li></ul></div></details><details class="finding" data-dimension="competitors" data-status="not_assessed" data-evidence="web"><summary><span class="badge st-not_assessed">Not assessed</span> <span class="title">Comparable alternatives (unranked)</span> <span class="meta">Competitors · Web · Severity: info</span></summary><div class="body"><p class="cid"><code>competitors.alternatives</code> · Confidence: medium</p><h4>Why not assessed</h4><p>No web search in this review (the search phrase was not approved, or the host has no web search).</p><h4>Evidence</h4><p class="muted">No evidence recorded.</p></div></details><details class="finding" data-dimension="competitors" data-status="not_assessed" data-evidence="web"><summary><span class="badge st-not_assessed">Not assessed</span> <span class="title">The alternatives&#x27; licence or pricing models (unranked)</span> <span class="meta">Competitors · Web · Severity: info</span></summary><div class="body"><p class="cid"><code>competitors.pricing_models</code> · Confidence: medium</p><h4>Why not assessed</h4><p>No web search in this review (the search phrase was not approved, or the host has no web search).</p><h4>Evidence</h4><p class="muted">No evidence recorded.</p></div></details><details class="finding" data-dimension="competitors" data-status="ok" data-evidence="code"><summary><span class="badge st-ok">OK</span> <span class="title">The documentation says who the app is for and what sets it apart</span> <span class="meta">Competitors · Code · Severity: low</span></summary><div class="body"><p class="cid"><code>competitors.positioning</code> · Confidence: high</p><h4>Finding</h4><p>A teaching example for developers comparing a change with a baseline.</p><h4>Evidence</h4><ul class="evidence"><li><code>README.md:3</code></li><li><code>README.md:24</code></li></ul></div></details><details class="finding" data-dimension="performance" data-status="failed" data-evidence="code"><summary><span class="badge st-failed">Failed</span> <span class="title">The repository has benchmarks</span> <span class="meta">Performance · Code · Severity: low</span></summary><div class="body"><p class="cid"><code>performance.benchmarks_exist</code> · Confidence: high</p><h4>Finding</h4><p>No benchmark is tracked.</p><h4>Evidence</h4><ul class="evidence"><li><code>git ls-files (exit code 0, 0 s)</code><pre>3 source files; no benchmark</pre></li></ul><h4>Suggested fix</h4><p>Add a benchmark for the main path (request, query or computation) and run it before releases.</p><h4>Fix prompt</h4><pre class="prompt" id="prompt-21">Fix this finding from an app review of react-typescript at commit 83aafdd31447.
+
+performance.benchmarks_exist: The repository has benchmarks
+No benchmark is tracked.
+
+Suggested fix: Add a benchmark for the main path (request, query or computation) and run it before releases.
+
+Evidence:
+- git ls-files (exit code 0, 0 s)</pre><button type="button" class="copy" data-target="prompt-21">Copy fix prompt</button></div></details><details class="finding" data-dimension="performance" data-status="not_assessed" data-evidence="run"><summary><span class="badge st-not_assessed">Not assessed</span> <span class="title">The repository&#x27;s own benchmarks run</span> <span class="meta">Performance · Run · Severity: low</span></summary><div class="body"><p class="cid"><code>performance.benchmarks_run</code> · Confidence: medium</p><h4>Why not assessed</h4><p>The repository&#x27;s commands were not run in this review (not approved, or no such command).</p><h4>Evidence</h4><p class="muted">No evidence recorded.</p></div></details><details class="finding" data-dimension="performance" data-status="not_assessed" data-evidence="run"><summary><span class="badge st-not_assessed">Not assessed</span> <span class="title">The test suite finishes within 10 minutes</span> <span class="meta">Performance · Run · Severity: low</span></summary><div class="body"><p class="cid"><code>performance.tests_duration</code> · Confidence: medium</p><h4>Why not assessed</h4><p>The repository&#x27;s commands were not run in this review (not approved, or no such command).</p><h4>Evidence</h4><p class="muted">No evidence recorded.</p></div></details><details class="finding" data-dimension="performance" data-status="ok" data-evidence="code"><summary><span class="badge st-ok">OK</span> <span class="title">No obvious quadratic loop or unbounded query on a main path</span> <span class="meta">Performance · Code · Severity: medium</span></summary><div class="body"><p class="cid"><code>performance.hot_paths</code> · Confidence: high</p><h4>Finding</h4><p>One linear filter over a fixed nine-record fixture.</p><h4>Evidence</h4><ul class="evidence"><li><code>src/model.ts:5</code></li><li><code>public/catalog.json:1</code></li></ul></div></details><details class="finding" data-dimension="reliability" data-status="failed" data-evidence="code"><summary><span class="badge st-failed">Failed</span> <span class="title">Continuous integration is configured</span> <span class="meta">Reliability · Code · Severity: medium</span></summary><div class="body"><p class="cid"><code>reliability.ci_configured</code> · Confidence: high</p><h4>Finding</h4><p>No CI configuration is tracked.</p><h4>Evidence</h4><ul class="evidence"><li><code>git ls-files (exit code 0, 0 s)</code><pre>10 tracked files; no CI configuration</pre></li></ul><h4>Suggested fix</h4><p>Add a CI workflow that installs from the lockfile, builds and runs the tests on every change.</p><h4>Fix prompt</h4><pre class="prompt" id="prompt-25">Fix this finding from an app review of react-typescript at commit 83aafdd31447.
+
+reliability.ci_configured: Continuous integration is configured
+No CI configuration is tracked.
+
+Suggested fix: Add a CI workflow that installs from the lockfile, builds and runs the tests on every change.
+
+Evidence:
+- git ls-files (exit code 0, 0 s)</pre><button type="button" class="copy" data-target="prompt-25">Copy fix prompt</button></div></details><details class="finding" data-dimension="reliability" data-status="failed" data-evidence="code"><summary><span class="badge st-failed">Failed</span> <span class="title">The runtime version is pinned</span> <span class="meta">Reliability · Code · Severity: low</span></summary><div class="body"><p class="cid"><code>reliability.runtime_pinned</code> · Confidence: high</p><h4>Finding</h4><p>A manifest is tracked but no runtime version is pinned.</p><h4>Evidence</h4><ul class="evidence"><li><code>git ls-files (exit code 0, 0 s)</code><pre>no runtime version file and no runtime field in the manifests</pre></li></ul><h4>Suggested fix</h4><p>Pin the supported runtime version where the ecosystem&#x27;s tools read it, and test it in CI.</p><h4>Fix prompt</h4><pre class="prompt" id="prompt-26">Fix this finding from an app review of react-typescript at commit 83aafdd31447.
+
+reliability.runtime_pinned: The runtime version is pinned
+A manifest is tracked but no runtime version is pinned.
+
+Suggested fix: Pin the supported runtime version where the ecosystem&#x27;s tools read it, and test it in CI.
+
+Evidence:
+- git ls-files (exit code 0, 0 s)</pre><button type="button" class="copy" data-target="prompt-26">Copy fix prompt</button></div></details><details class="finding" data-dimension="reliability" data-status="ok" data-evidence="code"><summary><span class="badge st-ok">OK</span> <span class="title">Errors at the input/output boundaries are handled, not swallowed</span> <span class="meta">Reliability · Code · Severity: medium</span></summary><div class="body"><p class="cid"><code>reliability.error_handling</code> · Confidence: high</p><h4>Finding</h4><p>HTTP errors throw. A failed fetch exposes an alert and retry action.</p><h4>Evidence</h4><ul class="evidence"><li><code>src/io.ts:23</code></li><li><code>src/main.tsx:17</code></li></ul></div></details><details class="finding" data-dimension="privacy" data-status="ok" data-evidence="code"><summary><span class="badge st-ok">OK</span> <span class="title">No personal data is written to logs</span> <span class="meta">Privacy · Code · Severity: high</span></summary><div class="body"><p class="cid"><code>privacy.personal_data_in_logs</code> · Confidence: high</p><h4>Finding</h4><p>No application log calls. Query text is visible in the URL.</p><h4>Evidence</h4><ul class="evidence"><li><code>src/io.ts:12</code></li><li><code>README.md:20</code></li><li><code>src/main.tsx:1</code></li></ul></div></details><details class="finding" data-dimension="privacy" data-status="ok" data-evidence="code"><summary><span class="badge st-ok">OK</span> <span class="title">Telemetry is off by default or opt-in, and documented</span> <span class="meta">Privacy · Code · Severity: high</span></summary><div class="body"><p class="cid"><code>privacy.telemetry_opt_in</code> · Confidence: high</p><h4>Finding</h4><p>No application telemetry. The only fetch reads static JSON.</p><h4>Evidence</h4><ul class="evidence"><li><code>src/io.ts:22</code></li><li><code>package.json:5</code></li></ul></div></details><details class="finding" data-dimension="privacy" data-status="ok" data-evidence="code"><summary><span class="badge st-ok">OK</span> <span class="title">No data file with personal data is committed</span> <span class="meta">Privacy · Code · Severity: medium</span></summary><div class="body"><p class="cid"><code>privacy.personal_data_files</code> · Confidence: high</p><h4>Finding</h4><p>No tracked data file holds more than five distinct e-mail addresses.</p><h4>Evidence</h4><ul class="evidence"><li><code>git ls-files (exit code 0, 0 s)</code><pre>data files checked for e-mail addresses</pre></li></ul></div></details><details class="finding" data-dimension="support" data-status="failed" data-evidence="hosting_metadata"><summary><span class="badge st-failed">Failed</span> <span class="title">More than one person committed in the 12 months before the reviewed commit</span> <span class="meta">Support · Hosting metadata · Severity: medium</span></summary><div class="body"><p class="cid"><code>support.bus_factor</code> · Confidence: high</p><h4>Finding</h4><p>1 author in the year before the reviewed commit.</p><h4>Evidence</h4><ul class="evidence"><li><code>git log --since=&lt;reviewed commit - 365 days&gt; --format=%ae HEAD (exit code 0, 0 s)</code><pre>1 distinct author(s) in the 365 days before the reviewed commit (bots excluded)</pre></li></ul><h4>Suggested fix</h4><p>Document the build and release steps, and give a second maintainer access and practice.</p><h4>Fix prompt</h4><pre class="prompt" id="prompt-31">Fix this finding from an app review of react-typescript at commit 83aafdd31447.
+
+support.bus_factor: More than one person committed in the 12 months before the reviewed commit
+1 author in the year before the reviewed commit.
+
+Suggested fix: Document the build and release steps, and give a second maintainer access and practice.
+
+Evidence:
+- git log --since=&lt;reviewed commit - 365 days&gt; --format=%ae HEAD (exit code 0, 0 s)</pre><button type="button" class="copy" data-target="prompt-31">Copy fix prompt</button></div></details><details class="finding" data-dimension="support" data-status="failed" data-evidence="code"><summary><span class="badge st-failed">Failed</span> <span class="title">The repository tells a coding agent how to work in it</span> <span class="meta">Support · Code · Severity: low</span></summary><div class="body"><p class="cid"><code>support.agent_instructions</code> · Confidence: high</p><h4>Finding</h4><p>No agent instructions: none of AGENTS.md, CLAUDE.md, .claude/CLAUDE.md, .github/copilot-instructions.md is tracked with content (package folders not searched).</p><h4>Evidence</h4><ul class="evidence"><li><code>git ls-files (exit code 0, 0 s)</code><pre>10 tracked files; none of AGENTS.md, CLAUDE.md, .claude/CLAUDE.md, .github/copilot-instructions.md with content</pre></li></ul><h4>Suggested fix</h4><p>Add an AGENTS.md with the exact setup, build, lint and test commands, how the code is laid out, and the rules that matter here.</p><h4>Fix prompt</h4><pre class="prompt" id="prompt-32">Fix this finding from an app review of react-typescript at commit 83aafdd31447.
+
+support.agent_instructions: The repository tells a coding agent how to work in it
+No agent instructions: none of AGENTS.md, CLAUDE.md, .claude/CLAUDE.md, .github/copilot-instructions.md is tracked with content (package folders not searched).
+
+Suggested fix: Add an AGENTS.md with the exact setup, build, lint and test commands, how the code is laid out, and the rules that matter here.
+
+Evidence:
+- git ls-files (exit code 0, 0 s)</pre><button type="button" class="copy" data-target="prompt-32">Copy fix prompt</button></div></details><details class="finding" data-dimension="support" data-status="failed" data-evidence="code"><summary><span class="badge st-failed">Failed</span> <span class="title">Changes are recorded in a changelog or release notes</span> <span class="meta">Support · Code · Severity: low</span></summary><div class="body"><p class="cid"><code>support.changelog</code> · Confidence: high</p><h4>Finding</h4><p>No changelog or release notes is tracked.</p><h4>Evidence</h4><ul class="evidence"><li><code>git ls-files (exit code 0, 0 s)</code><pre>10 tracked files; no changelog or release notes</pre></li></ul><h4>Suggested fix</h4><p>Keep a CHANGELOG.md (or generated release notes) that names the user-visible changes per version.</p><h4>Fix prompt</h4><pre class="prompt" id="prompt-33">Fix this finding from an app review of react-typescript at commit 83aafdd31447.
+
+support.changelog: Changes are recorded in a changelog or release notes
+No changelog or release notes is tracked.
+
+Suggested fix: Keep a CHANGELOG.md (or generated release notes) that names the user-visible changes per version.
+
+Evidence:
+- git ls-files (exit code 0, 0 s)</pre><button type="button" class="copy" data-target="prompt-33">Copy fix prompt</button></div></details><details class="finding" data-dimension="support" data-status="failed" data-evidence="code"><summary><span class="badge st-failed">Failed</span> <span class="title">There is a contributing or support guide</span> <span class="meta">Support · Code · Severity: low</span></summary><div class="body"><p class="cid"><code>support.contributing_guide</code> · Confidence: high</p><h4>Finding</h4><p>No contributing or support guide is tracked.</p><h4>Evidence</h4><ul class="evidence"><li><code>git ls-files (exit code 0, 0 s)</code><pre>10 tracked files; no contributing or support guide</pre></li></ul><h4>Suggested fix</h4><p>Add a CONTRIBUTING.md (or SUPPORT.md) that says where to ask, how to report a bug and what a change needs.</p><h4>Fix prompt</h4><pre class="prompt" id="prompt-34">Fix this finding from an app review of react-typescript at commit 83aafdd31447.
+
+support.contributing_guide: There is a contributing or support guide
+No contributing or support guide is tracked.
+
+Suggested fix: Add a CONTRIBUTING.md (or SUPPORT.md) that says where to ask, how to report a bug and what a change needs.
+
+Evidence:
+- git ls-files (exit code 0, 0 s)</pre><button type="button" class="copy" data-target="prompt-34">Copy fix prompt</button></div></details><details class="finding" data-dimension="support" data-status="not_assessed" data-evidence="code"><summary><span class="badge st-not_assessed">Not assessed</span> <span class="title">The agent instructions name the repository&#x27;s real test, build and lint commands</span> <span class="meta">Support · Code · Severity: low</span></summary><div class="body"><p class="cid"><code>support.agent_commands</code> · Confidence: medium</p><h4>Why not assessed</h4><p>No agent instruction file in either standalone snapshot.</p><h4>Evidence</h4><p class="muted">No evidence recorded.</p></div></details><details class="finding" data-dimension="support" data-status="ok" data-evidence="hosting_metadata"><summary><span class="badge st-ok">OK</span> <span class="title">The reviewed commit is less than 12 months old</span> <span class="meta">Support · Hosting metadata · Severity: medium</span></summary><div class="body"><p class="cid"><code>support.recent_activity</code> · Confidence: high</p><h4>Finding</h4><p>The reviewed commit (2026-12-16) is less than 12 months old.</p><h4>Evidence</h4><ul class="evidence"><li><code>git log -1 --format=%ct HEAD (exit code 0, 0 s)</code><pre>reviewed commit date 2026-12-16; review date 2026-12-16</pre></li></ul></div></details><details class="finding" data-dimension="hidden_costs" data-status="not_assessed" data-evidence="code"><summary><span class="badge st-not_assessed">Not assessed</span> <span class="title">No installed dependency carries a strong copyleft licence the project&#x27;s own licence does not match</span> <span class="meta">Hidden costs · Code · Severity: medium</span></summary><div class="body"><p class="cid"><code>hidden_costs.copyleft_dependencies</code> · Confidence: high</p><h4>Why not assessed</h4><p>No dependency is installed inside the checkout (node_modules, .venv): the licences are read from the installed packages&#x27; manifests, without a separate tool.</p><h4>Evidence</h4><p class="muted">No evidence recorded.</p></div></details><details class="finding" data-dimension="hidden_costs" data-status="ok" data-evidence="code"><summary><span class="badge st-ok">OK</span> <span class="title">The paid external services the app needs are documented</span> <span class="meta">Hidden costs · Code · Severity: medium</span></summary><div class="body"><p class="cid"><code>hidden_costs.paid_services</code> · Confidence: high</p><h4>Finding</h4><p>No service key or paid service is required.</p><h4>Evidence</h4><ul class="evidence"><li><code>src/io.ts:22</code></li><li><code>README.md:4</code></li></ul></div></details><details class="finding" data-dimension="hidden_costs" data-status="ok" data-evidence="code"><summary><span class="badge st-ok">OK</span> <span class="title">The infrastructure the app needs is documented</span> <span class="meta">Hidden costs · Code · Severity: low</span></summary><div class="body"><p class="cid"><code>hidden_costs.hosting_requirements</code> · Confidence: high</p><h4>Finding</h4><p>The README gives the local runtime and serving steps.</p><h4>Evidence</h4><ul class="evidence"><li><code>README.md:6</code></li><li><code>README.md:16</code></li></ul></div></details><details class="finding" data-dimension="exit" data-status="failed" data-evidence="code"><summary><span class="badge st-failed">Failed</span> <span class="title">The project has a licence</span> <span class="meta">Exit · Code · Severity: high</span></summary><div class="body"><p class="cid"><code>exit.license_present</code> · Confidence: high</p><h4>Finding</h4><p>No licence file and no licence field in the manifest.</p><h4>Evidence</h4><ul class="evidence"><li><code>git ls-files (exit code 0, 0 s)</code><pre>10 tracked files; no LICENSE, LICENCE, COPYING or UNLICENSE</pre></li></ul><h4>Suggested fix</h4><p>Choose a licence and add it as a LICENSE file (and in the manifest).</p><h4>Fix prompt</h4><pre class="prompt" id="prompt-40">Fix this finding from an app review of react-typescript at commit 83aafdd31447.
+
+exit.license_present: The project has a licence
+No licence file and no licence field in the manifest.
+
+Suggested fix: Choose a licence and add it as a LICENSE file (and in the manifest).
+
+Evidence:
+- git ls-files (exit code 0, 0 s)</pre><button type="button" class="copy" data-target="prompt-40">Copy fix prompt</button></div></details><details class="finding" data-dimension="exit" data-status="ok" data-evidence="code"><summary><span class="badge st-ok">OK</span> <span class="title">Users can export their data in an open format</span> <span class="meta">Exit · Code · Severity: medium</span></summary><div class="body"><p class="cid"><code>exit.data_export</code> · Confidence: high</p><h4>Finding</h4><p>The records are plain JSON and filters are carried in a URL.</p><h4>Evidence</h4><ul class="evidence"><li><code>public/catalog.json:1</code></li><li><code>src/io.ts:12</code></li></ul></div></details><details class="finding" data-dimension="exit" data-status="ok" data-evidence="code"><summary><span class="badge st-ok">OK</span> <span class="title">The core logic does not depend on one vendor&#x27;s proprietary platform</span> <span class="meta">Exit · Code · Severity: medium</span></summary><div class="body"><p class="cid"><code>exit.vendor_lock_in</code> · Confidence: high</p><h4>Finding</h4><p>Standard browser APIs and plain TypeScript implement data access and filtering.</p><h4>Evidence</h4><ul class="evidence"><li><code>src/io.ts:22</code></li><li><code>src/model.ts:3</code></li></ul></div></details></div><p id="empty" class="muted" hidden>No checks match.</p></section>
+</main>
+<script>
+(function () {
+  "use strict";
+  // Filters, the dimension cards and the copy buttons. Everything the page shows is already in the HTML;
+  // this script only hides, shows and copies. It loads nothing.
+  var labels = JSON.parse(document.body.getAttribute("data-labels") || "{}");
+  var selects = Array.prototype.slice.call(document.querySelectorAll("select[data-filter]"));
+  var findings = Array.prototype.slice.call(document.querySelectorAll(".finding"));
+  var cards = Array.prototype.slice.call(document.querySelectorAll(".dim"));
+  var shown = document.getElementById("shown");
+  var empty = document.getElementById("empty");
+
+  function apply() {
+    var wanted = {};
+    selects.forEach(function (s) { wanted[s.getAttribute("data-filter")] = s.value; });
+    var n = 0;
+    findings.forEach(function (f) {
+      var ok = Object.keys(wanted).every(function (k) {
+        return !wanted[k] || f.getAttribute("data-" + k) === wanted[k];
+      });
+      f.hidden = !ok;
+      if (ok) { n += 1; }
+    });
+    shown.textContent = (labels.shown || "{n} / {m}").replace("{n}", n).replace("{m}", findings.length);
+    empty.hidden = n !== 0;
+    cards.forEach(function (c) {
+      c.classList.toggle("active", c.getAttribute("data-dimension") === wanted.dimension);
+    });
+  }
+
+  selects.forEach(function (s) { s.addEventListener("change", apply); });
+  cards.forEach(function (c) {
+    c.addEventListener("click", function () {
+      var sel = document.getElementById("f-dimension");
+      var dim = c.getAttribute("data-dimension");
+      sel.value = sel.value === dim ? "" : dim;
+      apply();
+      sel.scrollIntoView({ block: "nearest" });
+    });
+  });
+
+  function selectText(el) {
+    var range = document.createRange();
+    range.selectNodeContents(el);
+    var sel = window.getSelection();
+    sel.removeAllRanges();
+    sel.addRange(range);
+  }
+
+  function done(btn, text) {
+    btn.textContent = text;
+    setTimeout(function () { btn.textContent = labels.copy || btn.textContent; }, 1500);
+  }
+
+  document.querySelectorAll("button.copy").forEach(function (btn) {
+    btn.addEventListener("click", function () {
+      var el = document.getElementById(btn.getAttribute("data-target"));
+      var text = el.textContent;
+      function fallback() {
+        selectText(el);
+        var ok = false;
+        try { ok = document.execCommand("copy"); } catch (e) { ok = false; }
+        done(btn, ok ? labels.copied : labels.copy_failed);
+      }
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(text).then(function () { done(btn, labels.copied); }, fallback);
+      } else {
+        fallback();
+      }
+    });
+  });
+
+  apply();
+})();
+</script>
+</body>
+</html>
