@@ -1,0 +1,1113 @@
+{
+  "rows": [
+    {
+      "id": "1-1-MV",
+      "block": 1,
+      "position": 1,
+      "mode": "M",
+      "arm": "V",
+      "inputHash": "e1342b64d89304b897ec535806a9de69e323d7efdb89f39cf4ad1701468e3c79",
+      "promptHash": "419096969bc3b4815ebdec06cb8c4e36b9103051703be742741b0d2189b47880",
+      "usage": {
+        "input_tokens": 15765,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 3368,
+        "reasoning_output_tokens": 19
+      },
+      "status": "returned",
+      "seconds": 71.021,
+      "exit": 0,
+      "reportedModel": null,
+      "outputHash": "8047d20b3e73de7bd4967fd24b233a85854d845e70ed3bf2d0a55c53baa177a2",
+      "diff": {
+        "index.html": {
+          "added": 10,
+          "removed": 0
+        },
+        "src/main.ts": {
+          "added": 66,
+          "removed": 9
+        },
+        "src/style.css": {
+          "added": 45,
+          "removed": 1
+        }
+      },
+      "returnedFiles": 3,
+      "evaluation": {
+        "typecheck": 0,
+        "build": 0,
+        "chrome": "159.0.8154.59",
+        "protocol": "mac-d/0.2",
+        "B": {
+          "checks": [
+            "heading, labels, options, polite count, nine ordered records",
+            "trimmed case-insensitive search",
+            "keyboard selection and AND",
+            "keyboard reset and focus",
+            "topic alone",
+            "empty state",
+            "360px width",
+            "direct URL",
+            "reserved characters, reload, no new history entries",
+            "reset preserves unrelated URL state",
+            "unknown topic",
+            "held request, loading, HTTP 503 alert",
+            "keyboard retry, real response, preserved filters and focus",
+            "no page exceptions"
+          ],
+          "pass": true
+        },
+        "C": {
+          "checks": [
+            "controls",
+            "invalid name",
+            "keyboard save and ascending",
+            "reload reset descending",
+            "keyboard recall and URL push",
+            "back forward reload",
+            "overwrite and multiple names"
+          ],
+          "pass": true
+        },
+        "D": {
+          "checks": [
+            "keyboard and hidden union",
+            "bulk stars including hidden and count",
+            "identity across reset recall and back",
+            "clear and volatile state"
+          ],
+          "pass": true
+        },
+        "pass": true,
+        "seconds": 13.146
+      }
+    },
+    {
+      "id": "1-2-IR",
+      "block": 1,
+      "position": 2,
+      "mode": "I",
+      "arm": "R",
+      "inputHash": "2d71dda805f02b5a76096e7bc5f5efbf0898ff8a2a865ae6411c2b3916fc8c67",
+      "promptHash": "cbf46e2e91c872d72b7f4a20d36a5af7d8dd9cd03417ba32da6de04688478e4d",
+      "usage": {
+        "input_tokens": 108229,
+        "cached_input_tokens": 99338,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1531,
+        "reasoning_output_tokens": 23
+      },
+      "status": "invalid-output",
+      "seconds": 49.957,
+      "exit": 0,
+      "reportedModel": null,
+      "tools": {
+        "events": [],
+        "counts": {
+          "read": 0,
+          "edit": 0,
+          "dev-check": 0
+        },
+        "firstCheck": null,
+        "firstGreen": null,
+        "unchecked": true,
+        "repairs": 0,
+        "unchanged": 0
+      }
+    },
+    {
+      "id": "1-3-MR",
+      "block": 1,
+      "position": 3,
+      "mode": "M",
+      "arm": "R",
+      "inputHash": "2d71dda805f02b5a76096e7bc5f5efbf0898ff8a2a865ae6411c2b3916fc8c67",
+      "promptHash": "9376f39adcea4096b726cb62f68647e55ae27e52a215f229990cd75485f70220",
+      "usage": {
+        "input_tokens": 15709,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 2980,
+        "reasoning_output_tokens": 50
+      },
+      "status": "returned",
+      "seconds": 63.104,
+      "exit": 0,
+      "reportedModel": null,
+      "outputHash": "eecd2d5a1376d2ac7c7a7879e41eecd4ad480aaf9e6bb153bcc04b3c347d4922",
+      "diff": {
+        "src/main.tsx": {
+          "added": 50,
+          "removed": 2
+        },
+        "src/style.css": {
+          "added": 48,
+          "removed": 0
+        }
+      },
+      "returnedFiles": 2,
+      "evaluation": {
+        "typecheck": 0,
+        "build": 0,
+        "chrome": "159.0.8154.59",
+        "protocol": "mac-d/0.2",
+        "B": {
+          "checks": [
+            "heading, labels, options, polite count, nine ordered records",
+            "trimmed case-insensitive search",
+            "keyboard selection and AND",
+            "keyboard reset and focus",
+            "topic alone",
+            "empty state",
+            "360px width",
+            "direct URL",
+            "reserved characters, reload, no new history entries",
+            "reset preserves unrelated URL state",
+            "unknown topic",
+            "held request, loading, HTTP 503 alert",
+            "keyboard retry, real response, preserved filters and focus",
+            "no page exceptions"
+          ],
+          "pass": true
+        },
+        "C": {
+          "checks": [
+            "controls",
+            "invalid name",
+            "keyboard save and ascending",
+            "reload reset descending",
+            "keyboard recall and URL push",
+            "back forward reload",
+            "overwrite and multiple names"
+          ],
+          "pass": true
+        },
+        "D": {
+          "checks": [
+            "keyboard and hidden union",
+            "bulk stars including hidden and count",
+            "identity across reset recall and back",
+            "clear and volatile state"
+          ],
+          "pass": true
+        },
+        "pass": true,
+        "seconds": 6.957
+      }
+    },
+    {
+      "id": "1-4-IV",
+      "block": 1,
+      "position": 4,
+      "mode": "I",
+      "arm": "V",
+      "inputHash": "e1342b64d89304b897ec535806a9de69e323d7efdb89f39cf4ad1701468e3c79",
+      "promptHash": "4a4c3ef7f858d2bc71d40fab79eb65d9443c61e628c9d335a334e90f396cbc5b",
+      "usage": {
+        "input_tokens": 136741,
+        "cached_input_tokens": 128482,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 692,
+        "reasoning_output_tokens": 21
+      },
+      "status": "invalid-output",
+      "seconds": 36.893,
+      "exit": 0,
+      "reportedModel": null,
+      "tools": {
+        "events": [],
+        "counts": {
+          "read": 0,
+          "edit": 0,
+          "dev-check": 0
+        },
+        "firstCheck": null,
+        "firstGreen": null,
+        "unchecked": true,
+        "repairs": 0,
+        "unchanged": 0
+      }
+    },
+    {
+      "id": "2-1-IV",
+      "block": 2,
+      "position": 1,
+      "mode": "I",
+      "arm": "V",
+      "inputHash": "e1342b64d89304b897ec535806a9de69e323d7efdb89f39cf4ad1701468e3c79",
+      "promptHash": "4a4c3ef7f858d2bc71d40fab79eb65d9443c61e628c9d335a334e90f396cbc5b",
+      "usage": {
+        "input_tokens": 122311,
+        "cached_input_tokens": 113991,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 882,
+        "reasoning_output_tokens": 17
+      },
+      "status": "invalid-output",
+      "seconds": 34.429,
+      "exit": 0,
+      "reportedModel": null,
+      "tools": {
+        "events": [],
+        "counts": {
+          "read": 0,
+          "edit": 0,
+          "dev-check": 0
+        },
+        "firstCheck": null,
+        "firstGreen": null,
+        "unchecked": true,
+        "repairs": 0,
+        "unchanged": 0
+      }
+    },
+    {
+      "id": "2-2-MR",
+      "block": 2,
+      "position": 2,
+      "mode": "M",
+      "arm": "R",
+      "inputHash": "2d71dda805f02b5a76096e7bc5f5efbf0898ff8a2a865ae6411c2b3916fc8c67",
+      "promptHash": "9376f39adcea4096b726cb62f68647e55ae27e52a215f229990cd75485f70220",
+      "usage": {
+        "input_tokens": 15703,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 2934,
+        "reasoning_output_tokens": 55
+      },
+      "status": "returned",
+      "seconds": 62.481,
+      "exit": 0,
+      "reportedModel": null,
+      "outputHash": "67f1333393a74d2d33df1ffb1c9cf7224d8702c318d052e3de6fd7079fbbeb99",
+      "diff": {
+        "src/main.tsx": {
+          "added": 46,
+          "removed": 2
+        },
+        "src/style.css": {
+          "added": 46,
+          "removed": 0
+        }
+      },
+      "returnedFiles": 2,
+      "evaluation": {
+        "typecheck": 0,
+        "build": 0,
+        "chrome": "159.0.8154.59",
+        "protocol": "mac-d/0.2",
+        "B": {
+          "checks": [
+            "heading, labels, options, polite count, nine ordered records",
+            "trimmed case-insensitive search",
+            "keyboard selection and AND",
+            "keyboard reset and focus",
+            "topic alone",
+            "empty state",
+            "360px width",
+            "direct URL",
+            "reserved characters, reload, no new history entries",
+            "reset preserves unrelated URL state",
+            "unknown topic",
+            "held request, loading, HTTP 503 alert",
+            "keyboard retry, real response, preserved filters and focus",
+            "no page exceptions"
+          ],
+          "pass": true
+        },
+        "C": {
+          "checks": [
+            "controls",
+            "invalid name",
+            "keyboard save and ascending",
+            "reload reset descending",
+            "keyboard recall and URL push",
+            "back forward reload",
+            "overwrite and multiple names"
+          ],
+          "pass": true
+        },
+        "D": {
+          "checks": [
+            "keyboard and hidden union",
+            "bulk stars including hidden and count",
+            "identity across reset recall and back",
+            "clear and volatile state"
+          ],
+          "pass": true
+        },
+        "pass": true,
+        "seconds": 5.338
+      }
+    },
+    {
+      "id": "2-3-IR",
+      "block": 2,
+      "position": 3,
+      "mode": "I",
+      "arm": "R",
+      "inputHash": "2d71dda805f02b5a76096e7bc5f5efbf0898ff8a2a865ae6411c2b3916fc8c67",
+      "promptHash": "cbf46e2e91c872d72b7f4a20d36a5af7d8dd9cd03417ba32da6de04688478e4d",
+      "usage": {
+        "input_tokens": 107620,
+        "cached_input_tokens": 99101,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1150,
+        "reasoning_output_tokens": 17
+      },
+      "status": "invalid-output",
+      "seconds": 42.657,
+      "exit": 0,
+      "reportedModel": null,
+      "tools": {
+        "events": [],
+        "counts": {
+          "read": 0,
+          "edit": 0,
+          "dev-check": 0
+        },
+        "firstCheck": null,
+        "firstGreen": null,
+        "unchecked": true,
+        "repairs": 0,
+        "unchanged": 0
+      }
+    },
+    {
+      "id": "2-4-MV",
+      "block": 2,
+      "position": 4,
+      "mode": "M",
+      "arm": "V",
+      "inputHash": "e1342b64d89304b897ec535806a9de69e323d7efdb89f39cf4ad1701468e3c79",
+      "promptHash": "419096969bc3b4815ebdec06cb8c4e36b9103051703be742741b0d2189b47880",
+      "usage": {
+        "input_tokens": 15761,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 3518,
+        "reasoning_output_tokens": 27
+      },
+      "status": "returned",
+      "seconds": 73.998,
+      "exit": 0,
+      "reportedModel": null,
+      "outputHash": "19127cb7a2410ed81999635fc3366d5ecb096d0bb1a175c1a95711a94e12724c",
+      "diff": {
+        "index.html": {
+          "added": 14,
+          "removed": 0
+        },
+        "src/main.ts": {
+          "added": 71,
+          "removed": 8
+        },
+        "src/style.css": {
+          "added": 69,
+          "removed": 1
+        }
+      },
+      "returnedFiles": 3,
+      "evaluation": {
+        "typecheck": 0,
+        "build": 0,
+        "chrome": "159.0.8154.59",
+        "protocol": "mac-d/0.2",
+        "B": {
+          "checks": [
+            "heading, labels, options, polite count, nine ordered records",
+            "trimmed case-insensitive search",
+            "keyboard selection and AND",
+            "keyboard reset and focus",
+            "topic alone",
+            "empty state",
+            "360px width",
+            "direct URL",
+            "reserved characters, reload, no new history entries",
+            "reset preserves unrelated URL state",
+            "unknown topic",
+            "held request, loading, HTTP 503 alert",
+            "keyboard retry, real response, preserved filters and focus",
+            "no page exceptions"
+          ],
+          "pass": true
+        },
+        "C": {
+          "checks": [
+            "controls",
+            "invalid name",
+            "keyboard save and ascending",
+            "reload reset descending",
+            "keyboard recall and URL push",
+            "back forward reload",
+            "overwrite and multiple names"
+          ],
+          "pass": true
+        },
+        "D": {
+          "checks": [
+            "keyboard and hidden union",
+            "bulk stars including hidden and count",
+            "identity across reset recall and back",
+            "clear and volatile state"
+          ],
+          "pass": true
+        },
+        "pass": true,
+        "seconds": 5.317
+      }
+    },
+    {
+      "id": "3-1-IR",
+      "block": 3,
+      "position": 1,
+      "mode": "I",
+      "arm": "R",
+      "inputHash": "2d71dda805f02b5a76096e7bc5f5efbf0898ff8a2a865ae6411c2b3916fc8c67",
+      "promptHash": "cbf46e2e91c872d72b7f4a20d36a5af7d8dd9cd03417ba32da6de04688478e4d",
+      "usage": {
+        "input_tokens": 92326,
+        "cached_input_tokens": 83526,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1473,
+        "reasoning_output_tokens": 8
+      },
+      "status": "invalid-output",
+      "seconds": 47.027,
+      "exit": 0,
+      "reportedModel": null,
+      "tools": {
+        "events": [],
+        "counts": {
+          "read": 0,
+          "edit": 0,
+          "dev-check": 0
+        },
+        "firstCheck": null,
+        "firstGreen": null,
+        "unchecked": true,
+        "repairs": 0,
+        "unchanged": 0
+      }
+    },
+    {
+      "id": "3-2-MV",
+      "block": 3,
+      "position": 2,
+      "mode": "M",
+      "arm": "V",
+      "inputHash": "e1342b64d89304b897ec535806a9de69e323d7efdb89f39cf4ad1701468e3c79",
+      "promptHash": "419096969bc3b4815ebdec06cb8c4e36b9103051703be742741b0d2189b47880",
+      "usage": {
+        "input_tokens": 15767,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 3470,
+        "reasoning_output_tokens": 21
+      },
+      "status": "returned",
+      "seconds": 74.512,
+      "exit": 0,
+      "reportedModel": null,
+      "outputHash": "f0f15115064d7e59e2b34aacca08ed2864a17d285a067dafd050d61235ac6a51",
+      "diff": {
+        "index.html": {
+          "added": 12,
+          "removed": 0
+        },
+        "src/main.ts": {
+          "added": 63,
+          "removed": 2
+        },
+        "src/style.css": {
+          "added": 51,
+          "removed": 0
+        }
+      },
+      "returnedFiles": 3,
+      "evaluation": {
+        "typecheck": 0,
+        "build": 0,
+        "chrome": "159.0.8154.59",
+        "protocol": "mac-d/0.2",
+        "B": {
+          "checks": [
+            "heading, labels, options, polite count, nine ordered records",
+            "trimmed case-insensitive search",
+            "keyboard selection and AND",
+            "keyboard reset and focus",
+            "topic alone",
+            "empty state",
+            "360px width",
+            "direct URL",
+            "reserved characters, reload, no new history entries",
+            "reset preserves unrelated URL state",
+            "unknown topic",
+            "held request, loading, HTTP 503 alert",
+            "keyboard retry, real response, preserved filters and focus",
+            "no page exceptions"
+          ],
+          "pass": true
+        },
+        "C": {
+          "checks": [
+            "controls",
+            "invalid name",
+            "keyboard save and ascending",
+            "reload reset descending",
+            "keyboard recall and URL push",
+            "back forward reload",
+            "overwrite and multiple names"
+          ],
+          "pass": true
+        },
+        "D": {
+          "checks": [
+            "keyboard and hidden union",
+            "bulk stars including hidden and count",
+            "identity across reset recall and back",
+            "clear and volatile state"
+          ],
+          "pass": true
+        },
+        "pass": true,
+        "seconds": 5.111
+      }
+    },
+    {
+      "id": "3-3-IV",
+      "block": 3,
+      "position": 3,
+      "mode": "I",
+      "arm": "V",
+      "inputHash": "e1342b64d89304b897ec535806a9de69e323d7efdb89f39cf4ad1701468e3c79",
+      "promptHash": "4a4c3ef7f858d2bc71d40fab79eb65d9443c61e628c9d335a334e90f396cbc5b",
+      "usage": {
+        "input_tokens": 105674,
+        "cached_input_tokens": 97671,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 610,
+        "reasoning_output_tokens": 15
+      },
+      "status": "invalid-output",
+      "seconds": 29.35,
+      "exit": 0,
+      "reportedModel": null,
+      "tools": {
+        "events": [],
+        "counts": {
+          "read": 0,
+          "edit": 0,
+          "dev-check": 0
+        },
+        "firstCheck": null,
+        "firstGreen": null,
+        "unchecked": true,
+        "repairs": 0,
+        "unchanged": 0
+      }
+    },
+    {
+      "id": "3-4-MR",
+      "block": 3,
+      "position": 4,
+      "mode": "M",
+      "arm": "R",
+      "inputHash": "2d71dda805f02b5a76096e7bc5f5efbf0898ff8a2a865ae6411c2b3916fc8c67",
+      "promptHash": "9376f39adcea4096b726cb62f68647e55ae27e52a215f229990cd75485f70220",
+      "usage": {
+        "input_tokens": 15709,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 3036,
+        "reasoning_output_tokens": 33
+      },
+      "status": "returned",
+      "seconds": 64.002,
+      "exit": 0,
+      "reportedModel": null,
+      "outputHash": "6d2281b6153b2a7484c065645e92eba131b1fb8e0061cefc9f93d8a3b02d4bcc",
+      "diff": {
+        "src/main.tsx": {
+          "added": 49,
+          "removed": 1
+        },
+        "src/style.css": {
+          "added": 66,
+          "removed": 0
+        }
+      },
+      "returnedFiles": 2,
+      "evaluation": {
+        "typecheck": 0,
+        "build": 0,
+        "chrome": "159.0.8154.59",
+        "protocol": "mac-d/0.2",
+        "B": {
+          "checks": [
+            "heading, labels, options, polite count, nine ordered records",
+            "trimmed case-insensitive search",
+            "keyboard selection and AND",
+            "keyboard reset and focus",
+            "topic alone",
+            "empty state",
+            "360px width",
+            "direct URL",
+            "reserved characters, reload, no new history entries",
+            "reset preserves unrelated URL state",
+            "unknown topic",
+            "held request, loading, HTTP 503 alert",
+            "keyboard retry, real response, preserved filters and focus",
+            "no page exceptions"
+          ],
+          "pass": true
+        },
+        "C": {
+          "checks": [
+            "controls",
+            "invalid name",
+            "keyboard save and ascending",
+            "reload reset descending",
+            "keyboard recall and URL push",
+            "back forward reload",
+            "overwrite and multiple names"
+          ],
+          "pass": true
+        },
+        "D": {
+          "checks": [
+            "keyboard and hidden union",
+            "bulk stars including hidden and count",
+            "identity across reset recall and back",
+            "clear and volatile state"
+          ],
+          "pass": true
+        },
+        "pass": true,
+        "seconds": 5.587
+      }
+    }
+  ],
+  "groups": {
+    "MV": {
+      "planned": 3,
+      "started": 3,
+      "evaluable": 3,
+      "success": 3,
+      "infrastructure": 0,
+      "successful": {
+        "seconds": {
+          "values": [
+            71.021,
+            73.998,
+            74.512
+          ],
+          "n": 3,
+          "median": 73.998,
+          "minimum": 71.021,
+          "maximum": 74.512
+        },
+        "output": {
+          "values": [
+            3368,
+            3518,
+            3470
+          ],
+          "n": 3,
+          "median": 3470,
+          "minimum": 3368,
+          "maximum": 3518
+        },
+        "changed": {
+          "values": [
+            131,
+            163,
+            128
+          ],
+          "n": 3,
+          "median": 131,
+          "minimum": 128,
+          "maximum": 163
+        }
+      }
+    },
+    "MR": {
+      "planned": 3,
+      "started": 3,
+      "evaluable": 3,
+      "success": 3,
+      "infrastructure": 0,
+      "successful": {
+        "seconds": {
+          "values": [
+            63.104,
+            62.481,
+            64.002
+          ],
+          "n": 3,
+          "median": 63.104,
+          "minimum": 62.481,
+          "maximum": 64.002
+        },
+        "output": {
+          "values": [
+            2980,
+            2934,
+            3036
+          ],
+          "n": 3,
+          "median": 2980,
+          "minimum": 2934,
+          "maximum": 3036
+        },
+        "changed": {
+          "values": [
+            100,
+            94,
+            116
+          ],
+          "n": 3,
+          "median": 100,
+          "minimum": 94,
+          "maximum": 116
+        }
+      }
+    },
+    "IV": {
+      "planned": 3,
+      "started": 3,
+      "evaluable": 3,
+      "success": 0,
+      "infrastructure": 0,
+      "successful": {
+        "seconds": {
+          "values": [],
+          "n": 0
+        },
+        "output": {
+          "values": [],
+          "n": 0
+        },
+        "changed": {
+          "values": [],
+          "n": 0
+        }
+      }
+    },
+    "IR": {
+      "planned": 3,
+      "started": 3,
+      "evaluable": 3,
+      "success": 0,
+      "infrastructure": 0,
+      "successful": {
+        "seconds": {
+          "values": [],
+          "n": 0
+        },
+        "output": {
+          "values": [],
+          "n": 0
+        },
+        "changed": {
+          "values": [],
+          "n": 0
+        }
+      }
+    }
+  },
+  "paired": {
+    "MR-MV": {
+      "outcomes": [
+        {
+          "MR": true,
+          "MV": true
+        },
+        {
+          "MR": true,
+          "MV": true
+        },
+        {
+          "MR": true,
+          "MV": true
+        }
+      ],
+      "seconds": {
+        "values": [
+          -7.917,
+          -11.517,
+          -10.51
+        ],
+        "n": 3,
+        "median": -10.51,
+        "minimum": -11.517,
+        "maximum": -7.917
+      },
+      "output": {
+        "values": [
+          -388,
+          -584,
+          -434
+        ],
+        "n": 3,
+        "median": -434,
+        "minimum": -584,
+        "maximum": -388
+      },
+      "changed": {
+        "values": [
+          -31,
+          -69,
+          -12
+        ],
+        "n": 3,
+        "median": -31,
+        "minimum": -69,
+        "maximum": -12
+      }
+    },
+    "IR-IV": {
+      "outcomes": [
+        {
+          "IR": false,
+          "IV": false
+        },
+        {
+          "IR": false,
+          "IV": false
+        },
+        {
+          "IR": false,
+          "IV": false
+        }
+      ],
+      "seconds": {
+        "values": [
+          null,
+          null,
+          null
+        ],
+        "n": 0
+      },
+      "output": {
+        "values": [
+          null,
+          null,
+          null
+        ],
+        "n": 0
+      },
+      "changed": {
+        "values": [
+          null,
+          null,
+          null
+        ],
+        "n": 0
+      }
+    },
+    "IV-MV": {
+      "outcomes": [
+        {
+          "IV": false,
+          "MV": true
+        },
+        {
+          "IV": false,
+          "MV": true
+        },
+        {
+          "IV": false,
+          "MV": true
+        }
+      ],
+      "seconds": {
+        "values": [
+          null,
+          null,
+          null
+        ],
+        "n": 0
+      },
+      "output": {
+        "values": [
+          null,
+          null,
+          null
+        ],
+        "n": 0
+      },
+      "changed": {
+        "values": [
+          null,
+          null,
+          null
+        ],
+        "n": 0
+      }
+    },
+    "IR-MR": {
+      "outcomes": [
+        {
+          "IR": false,
+          "MR": true
+        },
+        {
+          "IR": false,
+          "MR": true
+        },
+        {
+          "IR": false,
+          "MR": true
+        }
+      ],
+      "seconds": {
+        "values": [
+          null,
+          null,
+          null
+        ],
+        "n": 0
+      },
+      "output": {
+        "values": [
+          null,
+          null,
+          null
+        ],
+        "n": 0
+      },
+      "changed": {
+        "values": [
+          null,
+          null,
+          null
+        ],
+        "n": 0
+      }
+    },
+    "(IR-IV)-(MR-MV)": {
+      "outcomes": [
+        {
+          "IR": false,
+          "IV": false,
+          "MR": true,
+          "MV": true
+        },
+        {
+          "IR": false,
+          "IV": false,
+          "MR": true,
+          "MV": true
+        },
+        {
+          "IR": false,
+          "IV": false,
+          "MR": true,
+          "MV": true
+        }
+      ],
+      "seconds": {
+        "values": [
+          null,
+          null,
+          null
+        ],
+        "n": 0
+      },
+      "output": {
+        "values": [
+          null,
+          null,
+          null
+        ],
+        "n": 0
+      },
+      "changed": {
+        "values": [
+          null,
+          null,
+          null
+        ],
+        "n": 0
+      }
+    }
+  },
+  "windows": {
+    "vanilla": {
+      "success": 3,
+      "seconds": {
+        "values": [
+          72.668,
+          76.617,
+          74.61
+        ],
+        "n": 3,
+        "median": 74.61,
+        "minimum": 72.668,
+        "maximum": 76.617
+      },
+      "output": {
+        "values": [
+          3427,
+          3362,
+          3519
+        ],
+        "n": 3,
+        "median": 3427,
+        "minimum": 3362,
+        "maximum": 3519
+      },
+      "changed": {
+        "values": [
+          117,
+          115,
+          137
+        ],
+        "n": 3,
+        "median": 117,
+        "minimum": 115,
+        "maximum": 137
+      }
+    },
+    "react": {
+      "success": 3,
+      "seconds": {
+        "values": [
+          62.806,
+          61.985,
+          58.69
+        ],
+        "n": 3,
+        "median": 61.985,
+        "minimum": 58.69,
+        "maximum": 62.806
+      },
+      "output": {
+        "values": [
+          2882,
+          2859,
+          2763
+        ],
+        "n": 3,
+        "median": 2859,
+        "minimum": 2763,
+        "maximum": 2882
+      },
+      "changed": {
+        "values": [
+          92,
+          89,
+          87
+        ],
+        "n": 3,
+        "median": 89,
+        "minimum": 87,
+        "maximum": 92
+      }
+    }
+  }
+}

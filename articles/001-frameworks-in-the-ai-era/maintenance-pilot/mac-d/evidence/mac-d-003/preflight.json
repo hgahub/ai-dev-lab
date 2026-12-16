@@ -1,0 +1,496 @@
+{
+  "before-R": {
+    "final": {
+      "typecheck": 0,
+      "build": 0,
+      "chrome": "159.0.8154.59",
+      "protocol": "mac-d/0.2",
+      "B": {
+        "checks": [
+          "heading, labels, options, polite count, nine ordered records",
+          "trimmed case-insensitive search",
+          "keyboard selection and AND",
+          "keyboard reset and focus",
+          "topic alone",
+          "empty state",
+          "360px width",
+          "direct URL",
+          "reserved characters, reload, no new history entries",
+          "reset preserves unrelated URL state",
+          "unknown topic",
+          "held request, loading, HTTP 503 alert",
+          "keyboard retry, real response, preserved filters and focus",
+          "no page exceptions"
+        ],
+        "pass": true
+      },
+      "C": {
+        "checks": [
+          "controls",
+          "invalid name",
+          "keyboard save and ascending",
+          "reload reset descending",
+          "keyboard recall and URL push",
+          "back forward reload",
+          "overwrite and multiple names"
+        ],
+        "pass": true
+      },
+      "D": {
+        "checks": [],
+        "pass": false,
+        "reason": "missing selection"
+      },
+      "pass": false,
+      "seconds": 6.795
+    },
+    "dev": {
+      "typecheck": 0,
+      "build": 0,
+      "chrome": "159.0.8154.59",
+      "protocol": "mac-d/0.2",
+      "smoke": {
+        "checks": [],
+        "pass": false,
+        "reason": "missing selection"
+      },
+      "failed": "smoke",
+      "reason": "missing selection",
+      "pass": false,
+      "seconds": 3.624
+    }
+  },
+  "before-V": {
+    "final": {
+      "typecheck": 0,
+      "build": 0,
+      "chrome": "159.0.8154.59",
+      "protocol": "mac-d/0.2",
+      "B": {
+        "checks": [
+          "heading, labels, options, polite count, nine ordered records",
+          "trimmed case-insensitive search",
+          "keyboard selection and AND",
+          "keyboard reset and focus",
+          "topic alone",
+          "empty state",
+          "360px width",
+          "direct URL",
+          "reserved characters, reload, no new history entries",
+          "reset preserves unrelated URL state",
+          "unknown topic",
+          "held request, loading, HTTP 503 alert",
+          "keyboard retry, real response, preserved filters and focus",
+          "no page exceptions"
+        ],
+        "pass": true
+      },
+      "C": {
+        "checks": [
+          "controls",
+          "invalid name",
+          "keyboard save and ascending",
+          "reload reset descending",
+          "keyboard recall and URL push",
+          "back forward reload",
+          "overwrite and multiple names"
+        ],
+        "pass": true
+      },
+      "D": {
+        "checks": [],
+        "pass": false,
+        "reason": "missing selection"
+      },
+      "pass": false,
+      "seconds": 6.063
+    },
+    "dev": {
+      "typecheck": 0,
+      "build": 0,
+      "chrome": "159.0.8154.59",
+      "protocol": "mac-d/0.2",
+      "smoke": {
+        "checks": [],
+        "pass": false,
+        "reason": "missing selection"
+      },
+      "failed": "smoke",
+      "reason": "missing selection",
+      "pass": false,
+      "seconds": 3.453
+    }
+  },
+  "pair1-R": {
+    "final": {
+      "typecheck": 0,
+      "build": 0,
+      "chrome": "159.0.8154.59",
+      "protocol": "mac-d/0.2",
+      "B": {
+        "checks": [
+          "heading, labels, options, polite count, nine ordered records",
+          "trimmed case-insensitive search",
+          "keyboard selection and AND",
+          "keyboard reset and focus",
+          "topic alone",
+          "empty state",
+          "360px width",
+          "direct URL",
+          "reserved characters, reload, no new history entries",
+          "reset preserves unrelated URL state",
+          "unknown topic",
+          "held request, loading, HTTP 503 alert",
+          "keyboard retry, real response, preserved filters and focus",
+          "no page exceptions"
+        ],
+        "pass": true
+      },
+      "C": {
+        "checks": [
+          "controls",
+          "invalid name",
+          "keyboard save and ascending",
+          "reload reset descending",
+          "keyboard recall and URL push",
+          "back forward reload",
+          "overwrite and multiple names"
+        ],
+        "pass": true
+      },
+      "D": {
+        "checks": [
+          "keyboard and hidden union",
+          "bulk stars including hidden and count",
+          "identity across reset recall and back",
+          "clear and volatile state"
+        ],
+        "pass": true
+      },
+      "pass": true,
+      "seconds": 5.403
+    },
+    "dev": {
+      "typecheck": 0,
+      "build": 0,
+      "chrome": "159.0.8154.59",
+      "protocol": "mac-d/0.2",
+      "smoke": {
+        "checks": [],
+        "pass": true
+      },
+      "pass": true,
+      "seconds": 3.707
+    }
+  },
+  "pair1-V": {
+    "final": {
+      "typecheck": 0,
+      "build": 0,
+      "chrome": "159.0.8154.59",
+      "protocol": "mac-d/0.2",
+      "B": {
+        "checks": [
+          "heading, labels, options, polite count, nine ordered records",
+          "trimmed case-insensitive search",
+          "keyboard selection and AND",
+          "keyboard reset and focus",
+          "topic alone",
+          "empty state",
+          "360px width",
+          "direct URL",
+          "reserved characters, reload, no new history entries",
+          "reset preserves unrelated URL state",
+          "unknown topic",
+          "held request, loading, HTTP 503 alert",
+          "keyboard retry, real response, preserved filters and focus",
+          "no page exceptions"
+        ],
+        "pass": true
+      },
+      "C": {
+        "checks": [
+          "controls",
+          "invalid name",
+          "keyboard save and ascending",
+          "reload reset descending",
+          "keyboard recall and URL push",
+          "back forward reload",
+          "overwrite and multiple names"
+        ],
+        "pass": true
+      },
+      "D": {
+        "checks": [
+          "keyboard and hidden union",
+          "bulk stars including hidden and count",
+          "identity across reset recall and back",
+          "clear and volatile state"
+        ],
+        "pass": true
+      },
+      "pass": true,
+      "seconds": 5.203
+    },
+    "dev": {
+      "typecheck": 0,
+      "build": 0,
+      "chrome": "159.0.8154.59",
+      "protocol": "mac-d/0.2",
+      "smoke": {
+        "checks": [],
+        "pass": true
+      },
+      "pass": true,
+      "seconds": 3.621
+    }
+  },
+  "pair2-R": {
+    "final": {
+      "typecheck": 0,
+      "build": 0,
+      "chrome": "159.0.8154.59",
+      "protocol": "mac-d/0.2",
+      "B": {
+        "checks": [
+          "heading, labels, options, polite count, nine ordered records",
+          "trimmed case-insensitive search",
+          "keyboard selection and AND",
+          "keyboard reset and focus",
+          "topic alone",
+          "empty state",
+          "360px width",
+          "direct URL",
+          "reserved characters, reload, no new history entries",
+          "reset preserves unrelated URL state",
+          "unknown topic",
+          "held request, loading, HTTP 503 alert",
+          "keyboard retry, real response, preserved filters and focus",
+          "no page exceptions"
+        ],
+        "pass": true
+      },
+      "C": {
+        "checks": [
+          "controls",
+          "invalid name",
+          "keyboard save and ascending",
+          "reload reset descending",
+          "keyboard recall and URL push",
+          "back forward reload",
+          "overwrite and multiple names"
+        ],
+        "pass": true
+      },
+      "D": {
+        "checks": [
+          "keyboard and hidden union",
+          "bulk stars including hidden and count",
+          "identity across reset recall and back",
+          "clear and volatile state"
+        ],
+        "pass": true
+      },
+      "pass": true,
+      "seconds": 5.366
+    },
+    "dev": {
+      "typecheck": 0,
+      "build": 0,
+      "chrome": "159.0.8154.59",
+      "protocol": "mac-d/0.2",
+      "smoke": {
+        "checks": [],
+        "pass": true
+      },
+      "pass": true,
+      "seconds": 3.937
+    }
+  },
+  "pair2-V": {
+    "final": {
+      "typecheck": 0,
+      "build": 0,
+      "chrome": "159.0.8154.59",
+      "protocol": "mac-d/0.2",
+      "B": {
+        "checks": [
+          "heading, labels, options, polite count, nine ordered records",
+          "trimmed case-insensitive search",
+          "keyboard selection and AND",
+          "keyboard reset and focus",
+          "topic alone",
+          "empty state",
+          "360px width",
+          "direct URL",
+          "reserved characters, reload, no new history entries",
+          "reset preserves unrelated URL state",
+          "unknown topic",
+          "held request, loading, HTTP 503 alert",
+          "keyboard retry, real response, preserved filters and focus",
+          "no page exceptions"
+        ],
+        "pass": true
+      },
+      "C": {
+        "checks": [
+          "controls",
+          "invalid name",
+          "keyboard save and ascending",
+          "reload reset descending",
+          "keyboard recall and URL push",
+          "back forward reload",
+          "overwrite and multiple names"
+        ],
+        "pass": true
+      },
+      "D": {
+        "checks": [
+          "keyboard and hidden union",
+          "bulk stars including hidden and count",
+          "identity across reset recall and back",
+          "clear and volatile state"
+        ],
+        "pass": true
+      },
+      "pass": true,
+      "seconds": 5.319
+    },
+    "dev": {
+      "typecheck": 0,
+      "build": 0,
+      "chrome": "159.0.8154.59",
+      "protocol": "mac-d/0.2",
+      "smoke": {
+        "checks": [],
+        "pass": true
+      },
+      "pass": true,
+      "seconds": 3.59
+    }
+  },
+  "pair3-R": {
+    "final": {
+      "typecheck": 0,
+      "build": 0,
+      "chrome": "159.0.8154.59",
+      "protocol": "mac-d/0.2",
+      "B": {
+        "checks": [
+          "heading, labels, options, polite count, nine ordered records",
+          "trimmed case-insensitive search",
+          "keyboard selection and AND",
+          "keyboard reset and focus",
+          "topic alone",
+          "empty state",
+          "360px width",
+          "direct URL",
+          "reserved characters, reload, no new history entries",
+          "reset preserves unrelated URL state",
+          "unknown topic",
+          "held request, loading, HTTP 503 alert",
+          "keyboard retry, real response, preserved filters and focus",
+          "no page exceptions"
+        ],
+        "pass": true
+      },
+      "C": {
+        "checks": [
+          "controls",
+          "invalid name",
+          "keyboard save and ascending",
+          "reload reset descending",
+          "keyboard recall and URL push",
+          "back forward reload",
+          "overwrite and multiple names"
+        ],
+        "pass": true
+      },
+      "D": {
+        "checks": [
+          "keyboard and hidden union",
+          "bulk stars including hidden and count",
+          "identity across reset recall and back",
+          "clear and volatile state"
+        ],
+        "pass": true
+      },
+      "pass": true,
+      "seconds": 5.363
+    },
+    "dev": {
+      "typecheck": 0,
+      "build": 0,
+      "chrome": "159.0.8154.59",
+      "protocol": "mac-d/0.2",
+      "smoke": {
+        "checks": [],
+        "pass": true
+      },
+      "pass": true,
+      "seconds": 3.817
+    }
+  },
+  "pair3-V": {
+    "final": {
+      "typecheck": 0,
+      "build": 0,
+      "chrome": "159.0.8154.59",
+      "protocol": "mac-d/0.2",
+      "B": {
+        "checks": [
+          "heading, labels, options, polite count, nine ordered records",
+          "trimmed case-insensitive search",
+          "keyboard selection and AND",
+          "keyboard reset and focus",
+          "topic alone",
+          "empty state",
+          "360px width",
+          "direct URL",
+          "reserved characters, reload, no new history entries",
+          "reset preserves unrelated URL state",
+          "unknown topic",
+          "held request, loading, HTTP 503 alert",
+          "keyboard retry, real response, preserved filters and focus",
+          "no page exceptions"
+        ],
+        "pass": true
+      },
+      "C": {
+        "checks": [
+          "controls",
+          "invalid name",
+          "keyboard save and ascending",
+          "reload reset descending",
+          "keyboard recall and URL push",
+          "back forward reload",
+          "overwrite and multiple names"
+        ],
+        "pass": true
+      },
+      "D": {
+        "checks": [
+          "keyboard and hidden union",
+          "bulk stars including hidden and count",
+          "identity across reset recall and back",
+          "clear and volatile state"
+        ],
+        "pass": true
+      },
+      "pass": true,
+      "seconds": 5.209
+    },
+    "dev": {
+      "typecheck": 0,
+      "build": 0,
+      "chrome": "159.0.8154.59",
+      "protocol": "mac-d/0.2",
+      "smoke": {
+        "checks": [],
+        "pass": true
+      },
+      "pass": true,
+      "seconds": 3.421
+    }
+  }
+}

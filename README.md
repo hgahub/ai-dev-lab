@@ -14,3 +14,4 @@ There is no root dependency installation. Start in the experiment directory.
 - [A and B · Baseline and first maintenance change](articles/001-frameworks-in-the-ai-era/SUMMARY.md)
 - [C · Saved views pilot](articles/001-frameworks-in-the-ai-era/maintenance-pilot/SUMMARY.md)
 - [D, E and repair · Bulk actions, editing and a seeded URL regression](articles/001-frameworks-in-the-ai-era/maintenance-pilot/follow-up/SUMMARY.md)
+- [D on Mac · One-shot and iterative runs](articles/001-frameworks-in-the-ai-era/maintenance-pilot/mac-d/evidence/mac-d-004/SUMMARY.md) · [Earlier series](articles/001-frameworks-in-the-ai-era/maintenance-pilot/mac-d/evidence/mac-d-003/SUMMARY.md) · [Runner and verification](articles/001-frameworks-in-the-ai-era/maintenance-pilot/mac-d/README.md)

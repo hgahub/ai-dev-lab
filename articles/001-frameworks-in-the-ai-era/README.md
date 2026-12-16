@@ -21,3 +21,13 @@ cross project boundaries. Use the README in the selected directory for interacti
 From this directory, `node lab/verify.mjs` checks the saved input hashes, recorded
 build exits and medians, JS byte counts and preview results without installing dependencies.
 Use the reproduction commands for a live run.
+
+## Follow-up experiments
+
+- [Saved views](maintenance-pilot/SUMMARY.md) and [Windows maintenance and repair](maintenance-pilot/follow-up/SUMMARY.md)
+- [Mac D results](maintenance-pilot/mac-d/evidence/mac-d-004/SUMMARY.md) and [runner, protocol and offline verification](maintenance-pilot/mac-d/README.md) (Hungarian)
+- [Earlier Mac series](maintenance-pilot/mac-d/evidence/mac-d-003/SUMMARY.md) with six invalid iterative outputs retained separately
+
+All 12 solutions in the corrected Mac series passed 25 check groups each.
+The iterative runs used targeted edits and passed their first development check.
+This comparison cannot isolate the effect of feedback after a failed test.
