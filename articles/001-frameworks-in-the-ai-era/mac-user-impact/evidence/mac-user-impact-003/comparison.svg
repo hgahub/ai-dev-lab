@@ -1,0 +1,119 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="370" viewBox="0 0 1040 370">
+<rect width="100%" height="100%" fill="white"/>
+<g font-family="system-ui" font-size="15" fill="#163a37">
+<text x="20" y="32">E · Páros időeltérés az első helyes találatig (React − natív, ms)</text>
+<text x="700" y="62">Siker V / R</text><text x="840" y="62">Törzsbájt V / R (medián)</text>
+<path d="M390 70V330" stroke="#688"/>
+<text x="20" y="100">EK4 H</text><path d="M115 100h550" stroke="#ccc"/>
+<circle cx="641.458333308498" cy="88" r="3" fill="#00726d" opacity=".65"/>
+<circle cx="630.7638888806105" cy="92" r="3" fill="#00726d" opacity=".65"/>
+<circle cx="653.3333333250549" cy="96" r="3" fill="#00726d" opacity=".65"/>
+<circle cx="645.2777777529425" cy="100" r="3" fill="#00726d" opacity=".65"/>
+<circle cx="661.875" cy="104" r="3" fill="#00726d" opacity=".65"/>
+<circle cx="652.3611110779974" cy="108" r="3" fill="#00726d" opacity=".65"/>
+<circle cx="657.0138888888889" cy="112" r="3" fill="#00726d" opacity=".65"/>
+<circle cx="644.9305555721124" cy="88" r="3" fill="#00726d" opacity=".65"/>
+<circle cx="654.6527777529425" cy="92" r="3" fill="#00726d" opacity=".65"/>
+<circle cx="651.388888872332" cy="96" r="3" fill="#00726d" opacity=".65"/>
+<circle cx="653.7499999668863" cy="100" r="3" fill="#00726d" opacity=".65"/>
+<circle cx="654.3055555721123" cy="104" r="3" fill="#00726d" opacity=".65"/>
+<circle cx="655.2777778191698" cy="108" r="3" fill="#00726d" opacity=".65"/>
+<circle cx="652.0833333167765" cy="112" r="3" fill="#00726d" opacity=".65"/>
+<circle cx="656.5972222056654" cy="88" r="3" fill="#00726d" opacity=".65"/>
+<circle cx="645.5555555555555" cy="92" r="3" fill="#00726d" opacity=".65"/>
+<circle cx="656.1111111028326" cy="96" r="3" fill="#00726d" opacity=".65"/>
+<circle cx="651.6666666749451" cy="100" r="3" fill="#00726d" opacity=".65"/>
+<circle cx="654.0277777694994" cy="104" r="3" fill="#00726d" opacity=".65"/>
+<circle cx="655.0000000165569" cy="108" r="3" fill="#00726d" opacity=".65"/>
+<circle cx="664.5833333581686" cy="112" r="3" fill="#00726d" opacity=".65"/>
+<circle cx="659.2361111442249" cy="88" r="3" fill="#00726d" opacity=".65"/>
+<circle cx="617.4305555969477" cy="92" r="3" fill="#00726d" opacity=".65"/>
+<circle cx="646.25" cy="96" r="3" fill="#00726d" opacity=".65"/>
+<path d="M653.5416666459706 82v36" stroke="#be4717" stroke-width="4"/>
+<text x="700" y="100">24 / 24</text><text x="840" y="100">4683 / 71255</text>
+<text x="20" y="165">EK4 T</text><path d="M115 165h550" stroke="#ccc"/>
+<circle cx="415.27777780261306" cy="153" r="3" fill="#00726d" opacity=".65"/>
+<circle cx="443.0555555389987" cy="157" r="3" fill="#00726d" opacity=".65"/>
+<circle cx="422.84722227189275" cy="161" r="3" fill="#00726d" opacity=".65"/>
+<circle cx="436.73611111938953" cy="165" r="3" fill="#00726d" opacity=".65"/>
+<circle cx="426.111111069719" cy="169" r="3" fill="#00726d" opacity=".65"/>
+<circle cx="422.7083333084981" cy="173" r="3" fill="#00726d" opacity=".65"/>
+<circle cx="430.41666665838824" cy="177" r="3" fill="#00726d" opacity=".65"/>
+<circle cx="437.7083333250549" cy="153" r="3" fill="#00726d" opacity=".65"/>
+<circle cx="465.6250000248353" cy="157" r="3" fill="#00726d" opacity=".65"/>
+<circle cx="463.4027777694994" cy="161" r="3" fill="#00726d" opacity=".65"/>
+<circle cx="451.944444436166" cy="165" r="3" fill="#00726d" opacity=".65"/>
+<circle cx="432.08333326710596" cy="169" r="3" fill="#00726d" opacity=".65"/>
+<circle cx="440.34722222222223" cy="173" r="3" fill="#00726d" opacity=".65"/>
+<circle cx="383.40277777777777" cy="177" r="3" fill="#00726d" opacity=".65"/>
+<circle cx="472.7083333084981" cy="153" r="3" fill="#00726d" opacity=".65"/>
+<circle cx="424.8611111028327" cy="157" r="3" fill="#00726d" opacity=".65"/>
+<circle cx="441.11111108627586" cy="161" r="3" fill="#00726d" opacity=".65"/>
+<circle cx="446.87499998344316" cy="165" r="3" fill="#00726d" opacity=".65"/>
+<circle cx="443.26388888061047" cy="169" r="3" fill="#00726d" opacity=".65"/>
+<circle cx="426.388888872332" cy="173" r="3" fill="#00726d" opacity=".65"/>
+<circle cx="441.944444494115" cy="177" r="3" fill="#00726d" opacity=".65"/>
+<circle cx="465.34722222222223" cy="153" r="3" fill="#00726d" opacity=".65"/>
+<circle cx="469.8611111111111" cy="157" r="3" fill="#00726d" opacity=".65"/>
+<circle cx="438.05555554727715" cy="161" r="3" fill="#00726d" opacity=".65"/>
+<path d="M439.2013888847497 147v36" stroke="#be4717" stroke-width="4"/>
+<text x="700" y="165">24 / 24</text><text x="840" y="165">0 / 0</text>
+<text x="20" y="230">EG1 H</text><path d="M115 230h550" stroke="#ccc"/>
+<circle cx="421.1805555389987" cy="218" r="3" fill="#00726d" opacity=".65"/>
+<circle cx="398.7499999751647" cy="222" r="3" fill="#00726d" opacity=".65"/>
+<circle cx="395.0000000331137" cy="226" r="3" fill="#00726d" opacity=".65"/>
+<circle cx="402.15277777777777" cy="230" r="3" fill="#00726d" opacity=".65"/>
+<circle cx="423.194444494115" cy="234" r="3" fill="#00726d" opacity=".65"/>
+<circle cx="407.1527777694994" cy="238" r="3" fill="#00726d" opacity=".65"/>
+<circle cx="399.23611111938953" cy="242" r="3" fill="#00726d" opacity=".65"/>
+<circle cx="411.5277778191699" cy="218" r="3" fill="#00726d" opacity=".65"/>
+<circle cx="398.12499999172155" cy="222" r="3" fill="#00726d" opacity=".65"/>
+<circle cx="409.7222222470575" cy="226" r="3" fill="#00726d" opacity=".65"/>
+<circle cx="406.24999998344316" cy="230" r="3" fill="#00726d" opacity=".65"/>
+<circle cx="400.4166666666667" cy="234" r="3" fill="#00726d" opacity=".65"/>
+<circle cx="410.9722221725517" cy="238" r="3" fill="#00726d" opacity=".65"/>
+<circle cx="411.66666669978036" cy="242" r="3" fill="#00726d" opacity=".65"/>
+<circle cx="408.8888889220026" cy="218" r="3" fill="#00726d" opacity=".65"/>
+<circle cx="418.88888890544575" cy="222" r="3" fill="#00726d" opacity=".65"/>
+<circle cx="447.77777781089145" cy="226" r="3" fill="#00726d" opacity=".65"/>
+<circle cx="409.86111108627586" cy="230" r="3" fill="#00726d" opacity=".65"/>
+<circle cx="412.63888890544575" cy="234" r="3" fill="#00726d" opacity=".65"/>
+<circle cx="401.1805555307203" cy="238" r="3" fill="#00726d" opacity=".65"/>
+<circle cx="409.37499994205103" cy="242" r="3" fill="#00726d" opacity=".65"/>
+<circle cx="404.513888872332" cy="218" r="3" fill="#00726d" opacity=".65"/>
+<circle cx="409.6527777446641" cy="222" r="3" fill="#00726d" opacity=".65"/>
+<circle cx="415.69444440305233" cy="226" r="3" fill="#00726d" opacity=".65"/>
+<path d="M409.51388884335756 212v36" stroke="#be4717" stroke-width="4"/>
+<text x="700" y="230">24 / 24</text><text x="840" y="230">4683 / 71255</text>
+<text x="20" y="295">EG1 T</text><path d="M115 295h550" stroke="#ccc"/>
+<circle cx="413.4027777694994" cy="283" r="3" fill="#00726d" opacity=".65"/>
+<circle cx="421.94444444444446" cy="287" r="3" fill="#00726d" opacity=".65"/>
+<circle cx="415.0000000413921" cy="291" r="3" fill="#00726d" opacity=".65"/>
+<circle cx="403.8888888888889" cy="295" r="3" fill="#00726d" opacity=".65"/>
+<circle cx="415.555555563834" cy="299" r="3" fill="#00726d" opacity=".65"/>
+<circle cx="397.36111108627586" cy="303" r="3" fill="#00726d" opacity=".65"/>
+<circle cx="412.9166666666667" cy="307" r="3" fill="#00726d" opacity=".65"/>
+<circle cx="411.2499999751647" cy="283" r="3" fill="#00726d" opacity=".65"/>
+<circle cx="410.763888872332" cy="287" r="3" fill="#00726d" opacity=".65"/>
+<circle cx="398.819444436166" cy="291" r="3" fill="#00726d" opacity=".65"/>
+<circle cx="417.43055555555554" cy="295" r="3" fill="#00726d" opacity=".65"/>
+<circle cx="392.56944447755814" cy="299" r="3" fill="#00726d" opacity=".65"/>
+<circle cx="410.2083333084981" cy="303" r="3" fill="#00726d" opacity=".65"/>
+<circle cx="407.56944445272285" cy="307" r="3" fill="#00726d" opacity=".65"/>
+<circle cx="397.7777777694994" cy="283" r="3" fill="#00726d" opacity=".65"/>
+<circle cx="401.31944445272285" cy="287" r="3" fill="#00726d" opacity=".65"/>
+<circle cx="386.9444444610013" cy="291" r="3" fill="#00726d" opacity=".65"/>
+<circle cx="414.37500001655684" cy="295" r="3" fill="#00726d" opacity=".65"/>
+<circle cx="398.4027777943346" cy="299" r="3" fill="#00726d" opacity=".65"/>
+<circle cx="415.0694444610013" cy="303" r="3" fill="#00726d" opacity=".65"/>
+<circle cx="405.1388888971673" cy="307" r="3" fill="#00726d" opacity=".65"/>
+<circle cx="410.9027777943346" cy="283" r="3" fill="#00726d" opacity=".65"/>
+<circle cx="409.09722222222223" cy="287" r="3" fill="#00726d" opacity=".65"/>
+<circle cx="412.9166666666667" cy="291" r="3" fill="#00726d" opacity=".65"/>
+<path d="M410.4861110904151 277v36" stroke="#be4717" stroke-width="4"/>
+<text x="700" y="295">24 / 24</text><text x="840" y="295">0 / 0</text>
+<text text-anchor="middle" x="115" y="350">-396</text>
+<text text-anchor="middle" x="390" y="350">0</text>
+<text text-anchor="middle" x="665" y="350">396</text>
+<text x="700" y="350">Narancs vonal a páros medián</text>
+</g></svg>
