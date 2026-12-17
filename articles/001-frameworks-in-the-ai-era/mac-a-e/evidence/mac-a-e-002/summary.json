@@ -1,0 +1,4259 @@
+{
+  "projects": {
+    "A1V": {
+      "failures": [],
+      "unrequested": [],
+      "transfer": [
+        2865,
+        2865,
+        2865
+      ],
+      "metrics": {
+        "html": 494,
+        "js": 780,
+        "css": 691,
+        "json": 0,
+        "other": 0,
+        "encoded": 1965,
+        "decoded": 4056,
+        "requests": 3,
+        "distBytes": 4056,
+        "appLines": 139,
+        "configLines": 33,
+        "totalLines": 172,
+        "appBytes": 3937,
+        "configBytes": 548,
+        "totalBytes": 4485,
+        "runtimeDirect": 0,
+        "runtimeTransitive": 0,
+        "devDirect": 2,
+        "devTransitive": 16,
+        "unique": 18
+      }
+    },
+    "A1R": {
+      "failures": [],
+      "unrequested": [],
+      "transfer": [
+        69900,
+        69900,
+        69900
+      ],
+      "metrics": {
+        "html": 327,
+        "js": 67982,
+        "css": 691,
+        "json": 0,
+        "other": 0,
+        "encoded": 69000,
+        "decoded": 221836,
+        "requests": 3,
+        "distBytes": 221836,
+        "appLines": 139,
+        "configLines": 40,
+        "totalLines": 179,
+        "appBytes": 3976,
+        "configBytes": 708,
+        "totalBytes": 4684,
+        "runtimeDirect": 2,
+        "runtimeTransitive": 1,
+        "devDirect": 4,
+        "devTransitive": 17,
+        "unique": 24
+      }
+    },
+    "B1V": {
+      "failures": [],
+      "unrequested": [],
+      "transfer": [
+        3578,
+        3578,
+        3578
+      ],
+      "metrics": {
+        "html": 534,
+        "js": 990,
+        "css": 691,
+        "json": 163,
+        "other": 0,
+        "encoded": 2378,
+        "decoded": 5186,
+        "requests": 4,
+        "distBytes": 5186,
+        "appLines": 193,
+        "configLines": 33,
+        "totalLines": 226,
+        "appBytes": 5549,
+        "configBytes": 548,
+        "totalBytes": 6097,
+        "runtimeDirect": 0,
+        "runtimeTransitive": 0,
+        "devDirect": 2,
+        "devTransitive": 16,
+        "unique": 18
+      }
+    },
+    "B1R": {
+      "failures": [],
+      "unrequested": [],
+      "transfer": [
+        70597,
+        70597,
+        70597
+      ],
+      "metrics": {
+        "html": 328,
+        "js": 68215,
+        "css": 691,
+        "json": 163,
+        "other": 0,
+        "encoded": 69397,
+        "decoded": 222871,
+        "requests": 4,
+        "distBytes": 222871,
+        "appLines": 186,
+        "configLines": 40,
+        "totalLines": 226,
+        "appBytes": 5505,
+        "configBytes": 708,
+        "totalBytes": 6213,
+        "runtimeDirect": 2,
+        "runtimeTransitive": 1,
+        "devDirect": 4,
+        "devTransitive": 17,
+        "unique": 24
+      }
+    },
+    "E1V": {
+      "failures": [],
+      "unrequested": [],
+      "transfer": [
+        5883,
+        5883,
+        5883
+      ],
+      "metrics": {
+        "html": 972,
+        "js": 2473,
+        "css": 1075,
+        "json": 163,
+        "other": 0,
+        "encoded": 4683,
+        "decoded": 12867,
+        "requests": 4,
+        "distBytes": 12867,
+        "appLines": 568,
+        "configLines": 33,
+        "totalLines": 601,
+        "appBytes": 18282,
+        "configBytes": 548,
+        "totalBytes": 18830,
+        "runtimeDirect": 0,
+        "runtimeTransitive": 0,
+        "devDirect": 2,
+        "devTransitive": 16,
+        "unique": 18
+      }
+    },
+    "E1R": {
+      "failures": [],
+      "unrequested": [],
+      "transfer": [
+        72455,
+        72455,
+        72455
+      ],
+      "metrics": {
+        "html": 330,
+        "js": 69765,
+        "css": 997,
+        "json": 163,
+        "other": 0,
+        "encoded": 71255,
+        "decoded": 228902,
+        "requests": 4,
+        "distBytes": 228902,
+        "appLines": 477,
+        "configLines": 40,
+        "totalLines": 517,
+        "appBytes": 15977,
+        "configBytes": 708,
+        "totalBytes": 16685,
+        "runtimeDirect": 2,
+        "runtimeTransitive": 1,
+        "devDirect": 4,
+        "devTransitive": 17,
+        "unique": 24
+      }
+    },
+    "C1V": {
+      "failures": [],
+      "unrequested": [],
+      "transfer": [
+        4464,
+        4464,
+        4464
+      ],
+      "metrics": {
+        "html": 716,
+        "js": 1637,
+        "css": 748,
+        "json": 163,
+        "other": 0,
+        "encoded": 3264,
+        "decoded": 7819,
+        "requests": 4,
+        "distBytes": 7819,
+        "appLines": 330,
+        "configLines": 33,
+        "totalLines": 363,
+        "appBytes": 10151,
+        "configBytes": 548,
+        "totalBytes": 10699,
+        "runtimeDirect": 0,
+        "runtimeTransitive": 0,
+        "devDirect": 2,
+        "devTransitive": 16,
+        "unique": 18
+      }
+    },
+    "C1R": {
+      "failures": [],
+      "unrequested": [],
+      "transfer": [
+        71290,
+        71290,
+        71290
+      ],
+      "metrics": {
+        "html": 329,
+        "js": 68871,
+        "css": 727,
+        "json": 163,
+        "other": 0,
+        "encoded": 70090,
+        "decoded": 225081,
+        "requests": 4,
+        "distBytes": 225081,
+        "appLines": 290,
+        "configLines": 40,
+        "totalLines": 330,
+        "appBytes": 9483,
+        "configBytes": 708,
+        "totalBytes": 10191,
+        "runtimeDirect": 2,
+        "runtimeTransitive": 1,
+        "devDirect": 4,
+        "devTransitive": 17,
+        "unique": 24
+      }
+    },
+    "D1V": {
+      "failures": [],
+      "unrequested": [],
+      "transfer": [
+        5161,
+        5161,
+        5161
+      ],
+      "metrics": {
+        "html": 854,
+        "js": 1925,
+        "css": 1019,
+        "json": 163,
+        "other": 0,
+        "encoded": 3961,
+        "decoded": 10300,
+        "requests": 4,
+        "distBytes": 10300,
+        "appLines": 436,
+        "configLines": 33,
+        "totalLines": 469,
+        "appBytes": 13594,
+        "configBytes": 548,
+        "totalBytes": 14142,
+        "runtimeDirect": 0,
+        "runtimeTransitive": 0,
+        "devDirect": 2,
+        "devTransitive": 16,
+        "unique": 18
+      }
+    },
+    "D1R": {
+      "failures": [],
+      "unrequested": [],
+      "transfer": [
+        71855,
+        71855,
+        71855
+      ],
+      "metrics": {
+        "html": 326,
+        "js": 69214,
+        "css": 952,
+        "json": 163,
+        "other": 0,
+        "encoded": 70655,
+        "decoded": 226876,
+        "requests": 4,
+        "distBytes": 226876,
+        "appLines": 372,
+        "configLines": 40,
+        "totalLines": 412,
+        "appBytes": 12166,
+        "configBytes": 708,
+        "totalBytes": 12874,
+        "runtimeDirect": 2,
+        "runtimeTransitive": 1,
+        "devDirect": 4,
+        "devTransitive": 17,
+        "unique": 24
+      }
+    },
+    "C2R": {
+      "failures": [],
+      "unrequested": [],
+      "transfer": [
+        71309,
+        71309,
+        71309
+      ],
+      "metrics": {
+        "html": 328,
+        "js": 68894,
+        "css": 724,
+        "json": 163,
+        "other": 0,
+        "encoded": 70109,
+        "decoded": 225078,
+        "requests": 4,
+        "distBytes": 225078,
+        "appLines": 296,
+        "configLines": 40,
+        "totalLines": 336,
+        "appBytes": 9583,
+        "configBytes": 708,
+        "totalBytes": 10291,
+        "runtimeDirect": 2,
+        "runtimeTransitive": 1,
+        "devDirect": 4,
+        "devTransitive": 17,
+        "unique": 24
+      }
+    },
+    "C2V": {
+      "failures": [],
+      "unrequested": [],
+      "transfer": [
+        4424,
+        4424,
+        4424
+      ],
+      "metrics": {
+        "html": 733,
+        "js": 1579,
+        "css": 749,
+        "json": 163,
+        "other": 0,
+        "encoded": 3224,
+        "decoded": 7726,
+        "requests": 4,
+        "distBytes": 7726,
+        "appLines": 325,
+        "configLines": 33,
+        "totalLines": 358,
+        "appBytes": 9928,
+        "configBytes": 548,
+        "totalBytes": 10476,
+        "runtimeDirect": 0,
+        "runtimeTransitive": 0,
+        "devDirect": 2,
+        "devTransitive": 16,
+        "unique": 18
+      }
+    },
+    "C3V": {
+      "failures": [],
+      "unrequested": [],
+      "transfer": [
+        4380,
+        4380,
+        4380
+      ],
+      "metrics": {
+        "html": 703,
+        "js": 1578,
+        "css": 736,
+        "json": 163,
+        "other": 0,
+        "encoded": 3180,
+        "decoded": 7626,
+        "requests": 4,
+        "distBytes": 7626,
+        "appLines": 319,
+        "configLines": 33,
+        "totalLines": 352,
+        "appBytes": 9930,
+        "configBytes": 548,
+        "totalBytes": 10478,
+        "runtimeDirect": 0,
+        "runtimeTransitive": 0,
+        "devDirect": 2,
+        "devTransitive": 16,
+        "unique": 18
+      }
+    },
+    "C3R": {
+      "failures": [],
+      "unrequested": [],
+      "transfer": [
+        71316,
+        71316,
+        71316
+      ],
+      "metrics": {
+        "html": 328,
+        "js": 68895,
+        "css": 730,
+        "json": 163,
+        "other": 0,
+        "encoded": 70116,
+        "decoded": 225081,
+        "requests": 4,
+        "distBytes": 225081,
+        "appLines": 297,
+        "configLines": 40,
+        "totalLines": 337,
+        "appBytes": 9560,
+        "configBytes": 708,
+        "totalBytes": 10268,
+        "runtimeDirect": 2,
+        "runtimeTransitive": 1,
+        "devDirect": 4,
+        "devTransitive": 17,
+        "unique": 24
+      }
+    },
+    "D2R": {
+      "failures": [],
+      "unrequested": [],
+      "transfer": [
+        71797,
+        71797,
+        71797
+      ],
+      "metrics": {
+        "html": 326,
+        "js": 69201,
+        "css": 907,
+        "json": 163,
+        "other": 0,
+        "encoded": 70597,
+        "decoded": 226792,
+        "requests": 4,
+        "distBytes": 226792,
+        "appLines": 369,
+        "configLines": 40,
+        "totalLines": 409,
+        "appBytes": 12066,
+        "configBytes": 708,
+        "totalBytes": 12774,
+        "runtimeDirect": 2,
+        "runtimeTransitive": 1,
+        "devDirect": 4,
+        "devTransitive": 17,
+        "unique": 24
+      }
+    },
+    "D2V": {
+      "failures": [],
+      "unrequested": [],
+      "transfer": [
+        5130,
+        5130,
+        5130
+      ],
+      "metrics": {
+        "html": 839,
+        "js": 1938,
+        "css": 990,
+        "json": 163,
+        "other": 0,
+        "encoded": 3930,
+        "decoded": 10192,
+        "requests": 4,
+        "distBytes": 10192,
+        "appLines": 431,
+        "configLines": 33,
+        "totalLines": 464,
+        "appBytes": 13471,
+        "configBytes": 548,
+        "totalBytes": 14019,
+        "runtimeDirect": 0,
+        "runtimeTransitive": 0,
+        "devDirect": 2,
+        "devTransitive": 16,
+        "unique": 18
+      }
+    },
+    "D3V": {
+      "failures": [],
+      "unrequested": [],
+      "transfer": [
+        5177,
+        5177,
+        5177
+      ],
+      "metrics": {
+        "html": 846,
+        "js": 1948,
+        "css": 1020,
+        "json": 163,
+        "other": 0,
+        "encoded": 3977,
+        "decoded": 10411,
+        "requests": 4,
+        "distBytes": 10411,
+        "appLines": 446,
+        "configLines": 33,
+        "totalLines": 479,
+        "appBytes": 13865,
+        "configBytes": 548,
+        "totalBytes": 14413,
+        "runtimeDirect": 0,
+        "runtimeTransitive": 0,
+        "devDirect": 2,
+        "devTransitive": 16,
+        "unique": 18
+      }
+    },
+    "D3R": {
+      "failures": [],
+      "unrequested": [],
+      "transfer": [
+        71737,
+        71737,
+        71737
+      ],
+      "metrics": {
+        "html": 328,
+        "js": 69113,
+        "css": 933,
+        "json": 163,
+        "other": 0,
+        "encoded": 70537,
+        "decoded": 226691,
+        "requests": 4,
+        "distBytes": 226691,
+        "appLines": 365,
+        "configLines": 40,
+        "totalLines": 405,
+        "appBytes": 11973,
+        "configBytes": 708,
+        "totalBytes": 12681,
+        "runtimeDirect": 2,
+        "runtimeTransitive": 1,
+        "devDirect": 4,
+        "devTransitive": 17,
+        "unique": 24
+      }
+    },
+    "E2R": {
+      "failures": [],
+      "unrequested": [],
+      "transfer": [
+        72483,
+        72483,
+        72483
+      ],
+      "metrics": {
+        "html": 329,
+        "js": 69798,
+        "css": 993,
+        "json": 163,
+        "other": 0,
+        "encoded": 71283,
+        "decoded": 229011,
+        "requests": 4,
+        "distBytes": 229011,
+        "appLines": 484,
+        "configLines": 40,
+        "totalLines": 524,
+        "appBytes": 16236,
+        "configBytes": 708,
+        "totalBytes": 16944,
+        "runtimeDirect": 2,
+        "runtimeTransitive": 1,
+        "devDirect": 4,
+        "devTransitive": 17,
+        "unique": 24
+      }
+    },
+    "E2V": {
+      "failures": [],
+      "unrequested": [],
+      "transfer": [
+        5895,
+        5895,
+        5895
+      ],
+      "metrics": {
+        "html": 973,
+        "js": 2480,
+        "css": 1079,
+        "json": 163,
+        "other": 0,
+        "encoded": 4695,
+        "decoded": 12949,
+        "requests": 4,
+        "distBytes": 12949,
+        "appLines": 575,
+        "configLines": 33,
+        "totalLines": 608,
+        "appBytes": 18378,
+        "configBytes": 548,
+        "totalBytes": 18926,
+        "runtimeDirect": 0,
+        "runtimeTransitive": 0,
+        "devDirect": 2,
+        "devTransitive": 16,
+        "unique": 18
+      }
+    },
+    "E3V": {
+      "failures": [],
+      "unrequested": [],
+      "transfer": [
+        5872,
+        5872,
+        5872
+      ],
+      "metrics": {
+        "html": 968,
+        "js": 2485,
+        "css": 1056,
+        "json": 163,
+        "other": 0,
+        "encoded": 4672,
+        "decoded": 12790,
+        "requests": 4,
+        "distBytes": 12790,
+        "appLines": 569,
+        "configLines": 33,
+        "totalLines": 602,
+        "appBytes": 18235,
+        "configBytes": 548,
+        "totalBytes": 18783,
+        "runtimeDirect": 0,
+        "runtimeTransitive": 0,
+        "devDirect": 2,
+        "devTransitive": 16,
+        "unique": 18
+      }
+    },
+    "E3R": {
+      "failures": [],
+      "unrequested": [],
+      "transfer": [
+        72499,
+        72499,
+        72499
+      ],
+      "metrics": {
+        "html": 327,
+        "js": 69813,
+        "css": 996,
+        "json": 163,
+        "other": 0,
+        "encoded": 71299,
+        "decoded": 229013,
+        "requests": 4,
+        "distBytes": 229013,
+        "appLines": 486,
+        "configLines": 40,
+        "totalLines": 526,
+        "appBytes": 16323,
+        "configBytes": 708,
+        "totalBytes": 17031,
+        "runtimeDirect": 2,
+        "runtimeTransitive": 1,
+        "devDirect": 4,
+        "devTransitive": 17,
+        "unique": 24
+      }
+    }
+  },
+  "pairs": {
+    "A1": {
+      "html": {
+        "V": 494,
+        "R": 327,
+        "gap": -167,
+        "percent": -33.80566801619433
+      },
+      "js": {
+        "V": 780,
+        "R": 67982,
+        "gap": 67202,
+        "percent": 8615.641025641025
+      },
+      "css": {
+        "V": 691,
+        "R": 691,
+        "gap": 0,
+        "percent": 0
+      },
+      "json": {
+        "V": 0,
+        "R": 0,
+        "gap": 0,
+        "percent": null
+      },
+      "other": {
+        "V": 0,
+        "R": 0,
+        "gap": 0,
+        "percent": null
+      },
+      "encoded": {
+        "V": 1965,
+        "R": 69000,
+        "gap": 67035,
+        "percent": 3411.4503816793895
+      },
+      "decoded": {
+        "V": 4056,
+        "R": 221836,
+        "gap": 217780,
+        "percent": 5369.329388560158
+      },
+      "requests": {
+        "V": 3,
+        "R": 3,
+        "gap": 0,
+        "percent": 0
+      },
+      "distBytes": {
+        "V": 4056,
+        "R": 221836,
+        "gap": 217780,
+        "percent": 5369.329388560158
+      },
+      "appLines": {
+        "V": 139,
+        "R": 139,
+        "gap": 0,
+        "percent": 0
+      },
+      "configLines": {
+        "V": 33,
+        "R": 40,
+        "gap": 7,
+        "percent": 21.21212121212121
+      },
+      "totalLines": {
+        "V": 172,
+        "R": 179,
+        "gap": 7,
+        "percent": 4.069767441860465
+      },
+      "appBytes": {
+        "V": 3937,
+        "R": 3976,
+        "gap": 39,
+        "percent": 0.9906019812039624
+      },
+      "configBytes": {
+        "V": 548,
+        "R": 708,
+        "gap": 160,
+        "percent": 29.197080291970803
+      },
+      "totalBytes": {
+        "V": 4485,
+        "R": 4684,
+        "gap": 199,
+        "percent": 4.43701226309922
+      },
+      "runtimeDirect": {
+        "V": 0,
+        "R": 2,
+        "gap": 2,
+        "percent": null
+      },
+      "runtimeTransitive": {
+        "V": 0,
+        "R": 1,
+        "gap": 1,
+        "percent": null
+      },
+      "devDirect": {
+        "V": 2,
+        "R": 4,
+        "gap": 2,
+        "percent": 100
+      },
+      "devTransitive": {
+        "V": 16,
+        "R": 17,
+        "gap": 1,
+        "percent": 6.25
+      },
+      "unique": {
+        "V": 18,
+        "R": 24,
+        "gap": 6,
+        "percent": 33.333333333333336
+      }
+    },
+    "B1": {
+      "html": {
+        "V": 534,
+        "R": 328,
+        "gap": -206,
+        "percent": -38.57677902621723
+      },
+      "js": {
+        "V": 990,
+        "R": 68215,
+        "gap": 67225,
+        "percent": 6790.404040404041
+      },
+      "css": {
+        "V": 691,
+        "R": 691,
+        "gap": 0,
+        "percent": 0
+      },
+      "json": {
+        "V": 163,
+        "R": 163,
+        "gap": 0,
+        "percent": 0
+      },
+      "other": {
+        "V": 0,
+        "R": 0,
+        "gap": 0,
+        "percent": null
+      },
+      "encoded": {
+        "V": 2378,
+        "R": 69397,
+        "gap": 67019,
+        "percent": 2818.2926829268295
+      },
+      "decoded": {
+        "V": 5186,
+        "R": 222871,
+        "gap": 217685,
+        "percent": 4197.551099112997
+      },
+      "requests": {
+        "V": 4,
+        "R": 4,
+        "gap": 0,
+        "percent": 0
+      },
+      "distBytes": {
+        "V": 5186,
+        "R": 222871,
+        "gap": 217685,
+        "percent": 4197.551099112997
+      },
+      "appLines": {
+        "V": 193,
+        "R": 186,
+        "gap": -7,
+        "percent": -3.626943005181347
+      },
+      "configLines": {
+        "V": 33,
+        "R": 40,
+        "gap": 7,
+        "percent": 21.21212121212121
+      },
+      "totalLines": {
+        "V": 226,
+        "R": 226,
+        "gap": 0,
+        "percent": 0
+      },
+      "appBytes": {
+        "V": 5549,
+        "R": 5505,
+        "gap": -44,
+        "percent": -0.7929356640836187
+      },
+      "configBytes": {
+        "V": 548,
+        "R": 708,
+        "gap": 160,
+        "percent": 29.197080291970803
+      },
+      "totalBytes": {
+        "V": 6097,
+        "R": 6213,
+        "gap": 116,
+        "percent": 1.9025750369033951
+      },
+      "runtimeDirect": {
+        "V": 0,
+        "R": 2,
+        "gap": 2,
+        "percent": null
+      },
+      "runtimeTransitive": {
+        "V": 0,
+        "R": 1,
+        "gap": 1,
+        "percent": null
+      },
+      "devDirect": {
+        "V": 2,
+        "R": 4,
+        "gap": 2,
+        "percent": 100
+      },
+      "devTransitive": {
+        "V": 16,
+        "R": 17,
+        "gap": 1,
+        "percent": 6.25
+      },
+      "unique": {
+        "V": 18,
+        "R": 24,
+        "gap": 6,
+        "percent": 33.333333333333336
+      }
+    },
+    "C1": {
+      "html": {
+        "V": 716,
+        "R": 329,
+        "gap": -387,
+        "percent": -54.05027932960894
+      },
+      "js": {
+        "V": 1637,
+        "R": 68871,
+        "gap": 67234,
+        "percent": 4107.147220525351
+      },
+      "css": {
+        "V": 748,
+        "R": 727,
+        "gap": -21,
+        "percent": -2.807486631016043
+      },
+      "json": {
+        "V": 163,
+        "R": 163,
+        "gap": 0,
+        "percent": 0
+      },
+      "other": {
+        "V": 0,
+        "R": 0,
+        "gap": 0,
+        "percent": null
+      },
+      "encoded": {
+        "V": 3264,
+        "R": 70090,
+        "gap": 66826,
+        "percent": 2047.3651960784314
+      },
+      "decoded": {
+        "V": 7819,
+        "R": 225081,
+        "gap": 217262,
+        "percent": 2778.6417700473207
+      },
+      "requests": {
+        "V": 4,
+        "R": 4,
+        "gap": 0,
+        "percent": 0
+      },
+      "distBytes": {
+        "V": 7819,
+        "R": 225081,
+        "gap": 217262,
+        "percent": 2778.6417700473207
+      },
+      "appLines": {
+        "V": 330,
+        "R": 290,
+        "gap": -40,
+        "percent": -12.121212121212121
+      },
+      "configLines": {
+        "V": 33,
+        "R": 40,
+        "gap": 7,
+        "percent": 21.21212121212121
+      },
+      "totalLines": {
+        "V": 363,
+        "R": 330,
+        "gap": -33,
+        "percent": -9.090909090909092
+      },
+      "appBytes": {
+        "V": 10151,
+        "R": 9483,
+        "gap": -668,
+        "percent": -6.580632450004925
+      },
+      "configBytes": {
+        "V": 548,
+        "R": 708,
+        "gap": 160,
+        "percent": 29.197080291970803
+      },
+      "totalBytes": {
+        "V": 10699,
+        "R": 10191,
+        "gap": -508,
+        "percent": -4.74810729974764
+      },
+      "runtimeDirect": {
+        "V": 0,
+        "R": 2,
+        "gap": 2,
+        "percent": null
+      },
+      "runtimeTransitive": {
+        "V": 0,
+        "R": 1,
+        "gap": 1,
+        "percent": null
+      },
+      "devDirect": {
+        "V": 2,
+        "R": 4,
+        "gap": 2,
+        "percent": 100
+      },
+      "devTransitive": {
+        "V": 16,
+        "R": 17,
+        "gap": 1,
+        "percent": 6.25
+      },
+      "unique": {
+        "V": 18,
+        "R": 24,
+        "gap": 6,
+        "percent": 33.333333333333336
+      }
+    },
+    "C2": {
+      "html": {
+        "V": 733,
+        "R": 328,
+        "gap": -405,
+        "percent": -55.25238744884038
+      },
+      "js": {
+        "V": 1579,
+        "R": 68894,
+        "gap": 67315,
+        "percent": 4263.141228625713
+      },
+      "css": {
+        "V": 749,
+        "R": 724,
+        "gap": -25,
+        "percent": -3.3377837116154874
+      },
+      "json": {
+        "V": 163,
+        "R": 163,
+        "gap": 0,
+        "percent": 0
+      },
+      "other": {
+        "V": 0,
+        "R": 0,
+        "gap": 0,
+        "percent": null
+      },
+      "encoded": {
+        "V": 3224,
+        "R": 70109,
+        "gap": 66885,
+        "percent": 2074.5967741935483
+      },
+      "decoded": {
+        "V": 7726,
+        "R": 225078,
+        "gap": 217352,
+        "percent": 2813.2539477090345
+      },
+      "requests": {
+        "V": 4,
+        "R": 4,
+        "gap": 0,
+        "percent": 0
+      },
+      "distBytes": {
+        "V": 7726,
+        "R": 225078,
+        "gap": 217352,
+        "percent": 2813.2539477090345
+      },
+      "appLines": {
+        "V": 325,
+        "R": 296,
+        "gap": -29,
+        "percent": -8.923076923076923
+      },
+      "configLines": {
+        "V": 33,
+        "R": 40,
+        "gap": 7,
+        "percent": 21.21212121212121
+      },
+      "totalLines": {
+        "V": 358,
+        "R": 336,
+        "gap": -22,
+        "percent": -6.145251396648045
+      },
+      "appBytes": {
+        "V": 9928,
+        "R": 9583,
+        "gap": -345,
+        "percent": -3.475020145044319
+      },
+      "configBytes": {
+        "V": 548,
+        "R": 708,
+        "gap": 160,
+        "percent": 29.197080291970803
+      },
+      "totalBytes": {
+        "V": 10476,
+        "R": 10291,
+        "gap": -185,
+        "percent": -1.7659411989308897
+      },
+      "runtimeDirect": {
+        "V": 0,
+        "R": 2,
+        "gap": 2,
+        "percent": null
+      },
+      "runtimeTransitive": {
+        "V": 0,
+        "R": 1,
+        "gap": 1,
+        "percent": null
+      },
+      "devDirect": {
+        "V": 2,
+        "R": 4,
+        "gap": 2,
+        "percent": 100
+      },
+      "devTransitive": {
+        "V": 16,
+        "R": 17,
+        "gap": 1,
+        "percent": 6.25
+      },
+      "unique": {
+        "V": 18,
+        "R": 24,
+        "gap": 6,
+        "percent": 33.333333333333336
+      }
+    },
+    "C3": {
+      "html": {
+        "V": 703,
+        "R": 328,
+        "gap": -375,
+        "percent": -53.34281650071124
+      },
+      "js": {
+        "V": 1578,
+        "R": 68895,
+        "gap": 67317,
+        "percent": 4265.969581749049
+      },
+      "css": {
+        "V": 736,
+        "R": 730,
+        "gap": -6,
+        "percent": -0.8152173913043478
+      },
+      "json": {
+        "V": 163,
+        "R": 163,
+        "gap": 0,
+        "percent": 0
+      },
+      "other": {
+        "V": 0,
+        "R": 0,
+        "gap": 0,
+        "percent": null
+      },
+      "encoded": {
+        "V": 3180,
+        "R": 70116,
+        "gap": 66936,
+        "percent": 2104.9056603773583
+      },
+      "decoded": {
+        "V": 7626,
+        "R": 225081,
+        "gap": 217455,
+        "percent": 2851.494885916601
+      },
+      "requests": {
+        "V": 4,
+        "R": 4,
+        "gap": 0,
+        "percent": 0
+      },
+      "distBytes": {
+        "V": 7626,
+        "R": 225081,
+        "gap": 217455,
+        "percent": 2851.494885916601
+      },
+      "appLines": {
+        "V": 319,
+        "R": 297,
+        "gap": -22,
+        "percent": -6.896551724137931
+      },
+      "configLines": {
+        "V": 33,
+        "R": 40,
+        "gap": 7,
+        "percent": 21.21212121212121
+      },
+      "totalLines": {
+        "V": 352,
+        "R": 337,
+        "gap": -15,
+        "percent": -4.261363636363637
+      },
+      "appBytes": {
+        "V": 9930,
+        "R": 9560,
+        "gap": -370,
+        "percent": -3.7260825780463245
+      },
+      "configBytes": {
+        "V": 548,
+        "R": 708,
+        "gap": 160,
+        "percent": 29.197080291970803
+      },
+      "totalBytes": {
+        "V": 10478,
+        "R": 10268,
+        "gap": -210,
+        "percent": -2.004199274670739
+      },
+      "runtimeDirect": {
+        "V": 0,
+        "R": 2,
+        "gap": 2,
+        "percent": null
+      },
+      "runtimeTransitive": {
+        "V": 0,
+        "R": 1,
+        "gap": 1,
+        "percent": null
+      },
+      "devDirect": {
+        "V": 2,
+        "R": 4,
+        "gap": 2,
+        "percent": 100
+      },
+      "devTransitive": {
+        "V": 16,
+        "R": 17,
+        "gap": 1,
+        "percent": 6.25
+      },
+      "unique": {
+        "V": 18,
+        "R": 24,
+        "gap": 6,
+        "percent": 33.333333333333336
+      }
+    },
+    "D1": {
+      "html": {
+        "V": 854,
+        "R": 326,
+        "gap": -528,
+        "percent": -61.82669789227166
+      },
+      "js": {
+        "V": 1925,
+        "R": 69214,
+        "gap": 67289,
+        "percent": 3495.5324675324673
+      },
+      "css": {
+        "V": 1019,
+        "R": 952,
+        "gap": -67,
+        "percent": -6.575073601570167
+      },
+      "json": {
+        "V": 163,
+        "R": 163,
+        "gap": 0,
+        "percent": 0
+      },
+      "other": {
+        "V": 0,
+        "R": 0,
+        "gap": 0,
+        "percent": null
+      },
+      "encoded": {
+        "V": 3961,
+        "R": 70655,
+        "gap": 66694,
+        "percent": 1683.76672557435
+      },
+      "decoded": {
+        "V": 10300,
+        "R": 226876,
+        "gap": 216576,
+        "percent": 2102.6796116504856
+      },
+      "requests": {
+        "V": 4,
+        "R": 4,
+        "gap": 0,
+        "percent": 0
+      },
+      "distBytes": {
+        "V": 10300,
+        "R": 226876,
+        "gap": 216576,
+        "percent": 2102.6796116504856
+      },
+      "appLines": {
+        "V": 436,
+        "R": 372,
+        "gap": -64,
+        "percent": -14.678899082568808
+      },
+      "configLines": {
+        "V": 33,
+        "R": 40,
+        "gap": 7,
+        "percent": 21.21212121212121
+      },
+      "totalLines": {
+        "V": 469,
+        "R": 412,
+        "gap": -57,
+        "percent": -12.153518123667377
+      },
+      "appBytes": {
+        "V": 13594,
+        "R": 12166,
+        "gap": -1428,
+        "percent": -10.50463439752832
+      },
+      "configBytes": {
+        "V": 548,
+        "R": 708,
+        "gap": 160,
+        "percent": 29.197080291970803
+      },
+      "totalBytes": {
+        "V": 14142,
+        "R": 12874,
+        "gap": -1268,
+        "percent": -8.966199971715458
+      },
+      "runtimeDirect": {
+        "V": 0,
+        "R": 2,
+        "gap": 2,
+        "percent": null
+      },
+      "runtimeTransitive": {
+        "V": 0,
+        "R": 1,
+        "gap": 1,
+        "percent": null
+      },
+      "devDirect": {
+        "V": 2,
+        "R": 4,
+        "gap": 2,
+        "percent": 100
+      },
+      "devTransitive": {
+        "V": 16,
+        "R": 17,
+        "gap": 1,
+        "percent": 6.25
+      },
+      "unique": {
+        "V": 18,
+        "R": 24,
+        "gap": 6,
+        "percent": 33.333333333333336
+      }
+    },
+    "D2": {
+      "html": {
+        "V": 839,
+        "R": 326,
+        "gap": -513,
+        "percent": -61.14421930870083
+      },
+      "js": {
+        "V": 1938,
+        "R": 69201,
+        "gap": 67263,
+        "percent": 3470.7430340557275
+      },
+      "css": {
+        "V": 990,
+        "R": 907,
+        "gap": -83,
+        "percent": -8.383838383838384
+      },
+      "json": {
+        "V": 163,
+        "R": 163,
+        "gap": 0,
+        "percent": 0
+      },
+      "other": {
+        "V": 0,
+        "R": 0,
+        "gap": 0,
+        "percent": null
+      },
+      "encoded": {
+        "V": 3930,
+        "R": 70597,
+        "gap": 66667,
+        "percent": 1696.3613231552163
+      },
+      "decoded": {
+        "V": 10192,
+        "R": 226792,
+        "gap": 216600,
+        "percent": 2125.1962323390894
+      },
+      "requests": {
+        "V": 4,
+        "R": 4,
+        "gap": 0,
+        "percent": 0
+      },
+      "distBytes": {
+        "V": 10192,
+        "R": 226792,
+        "gap": 216600,
+        "percent": 2125.1962323390894
+      },
+      "appLines": {
+        "V": 431,
+        "R": 369,
+        "gap": -62,
+        "percent": -14.385150812064966
+      },
+      "configLines": {
+        "V": 33,
+        "R": 40,
+        "gap": 7,
+        "percent": 21.21212121212121
+      },
+      "totalLines": {
+        "V": 464,
+        "R": 409,
+        "gap": -55,
+        "percent": -11.85344827586207
+      },
+      "appBytes": {
+        "V": 13471,
+        "R": 12066,
+        "gap": -1405,
+        "percent": -10.429812189147057
+      },
+      "configBytes": {
+        "V": 548,
+        "R": 708,
+        "gap": 160,
+        "percent": 29.197080291970803
+      },
+      "totalBytes": {
+        "V": 14019,
+        "R": 12774,
+        "gap": -1245,
+        "percent": -8.88080462229831
+      },
+      "runtimeDirect": {
+        "V": 0,
+        "R": 2,
+        "gap": 2,
+        "percent": null
+      },
+      "runtimeTransitive": {
+        "V": 0,
+        "R": 1,
+        "gap": 1,
+        "percent": null
+      },
+      "devDirect": {
+        "V": 2,
+        "R": 4,
+        "gap": 2,
+        "percent": 100
+      },
+      "devTransitive": {
+        "V": 16,
+        "R": 17,
+        "gap": 1,
+        "percent": 6.25
+      },
+      "unique": {
+        "V": 18,
+        "R": 24,
+        "gap": 6,
+        "percent": 33.333333333333336
+      }
+    },
+    "D3": {
+      "html": {
+        "V": 846,
+        "R": 328,
+        "gap": -518,
+        "percent": -61.22931442080378
+      },
+      "js": {
+        "V": 1948,
+        "R": 69113,
+        "gap": 67165,
+        "percent": 3447.895277207392
+      },
+      "css": {
+        "V": 1020,
+        "R": 933,
+        "gap": -87,
+        "percent": -8.529411764705882
+      },
+      "json": {
+        "V": 163,
+        "R": 163,
+        "gap": 0,
+        "percent": 0
+      },
+      "other": {
+        "V": 0,
+        "R": 0,
+        "gap": 0,
+        "percent": null
+      },
+      "encoded": {
+        "V": 3977,
+        "R": 70537,
+        "gap": 66560,
+        "percent": 1673.623334171486
+      },
+      "decoded": {
+        "V": 10411,
+        "R": 226691,
+        "gap": 216280,
+        "percent": 2077.4181154548073
+      },
+      "requests": {
+        "V": 4,
+        "R": 4,
+        "gap": 0,
+        "percent": 0
+      },
+      "distBytes": {
+        "V": 10411,
+        "R": 226691,
+        "gap": 216280,
+        "percent": 2077.4181154548073
+      },
+      "appLines": {
+        "V": 446,
+        "R": 365,
+        "gap": -81,
+        "percent": -18.161434977578477
+      },
+      "configLines": {
+        "V": 33,
+        "R": 40,
+        "gap": 7,
+        "percent": 21.21212121212121
+      },
+      "totalLines": {
+        "V": 479,
+        "R": 405,
+        "gap": -74,
+        "percent": -15.448851774530272
+      },
+      "appBytes": {
+        "V": 13865,
+        "R": 11973,
+        "gap": -1892,
+        "percent": -13.645870897944464
+      },
+      "configBytes": {
+        "V": 548,
+        "R": 708,
+        "gap": 160,
+        "percent": 29.197080291970803
+      },
+      "totalBytes": {
+        "V": 14413,
+        "R": 12681,
+        "gap": -1732,
+        "percent": -12.016929161173941
+      },
+      "runtimeDirect": {
+        "V": 0,
+        "R": 2,
+        "gap": 2,
+        "percent": null
+      },
+      "runtimeTransitive": {
+        "V": 0,
+        "R": 1,
+        "gap": 1,
+        "percent": null
+      },
+      "devDirect": {
+        "V": 2,
+        "R": 4,
+        "gap": 2,
+        "percent": 100
+      },
+      "devTransitive": {
+        "V": 16,
+        "R": 17,
+        "gap": 1,
+        "percent": 6.25
+      },
+      "unique": {
+        "V": 18,
+        "R": 24,
+        "gap": 6,
+        "percent": 33.333333333333336
+      }
+    },
+    "E1": {
+      "html": {
+        "V": 972,
+        "R": 330,
+        "gap": -642,
+        "percent": -66.04938271604938
+      },
+      "js": {
+        "V": 2473,
+        "R": 69765,
+        "gap": 67292,
+        "percent": 2721.0675293166196
+      },
+      "css": {
+        "V": 1075,
+        "R": 997,
+        "gap": -78,
+        "percent": -7.255813953488372
+      },
+      "json": {
+        "V": 163,
+        "R": 163,
+        "gap": 0,
+        "percent": 0
+      },
+      "other": {
+        "V": 0,
+        "R": 0,
+        "gap": 0,
+        "percent": null
+      },
+      "encoded": {
+        "V": 4683,
+        "R": 71255,
+        "gap": 66572,
+        "percent": 1421.567371343156
+      },
+      "decoded": {
+        "V": 12867,
+        "R": 228902,
+        "gap": 216035,
+        "percent": 1678.985000388591
+      },
+      "requests": {
+        "V": 4,
+        "R": 4,
+        "gap": 0,
+        "percent": 0
+      },
+      "distBytes": {
+        "V": 12867,
+        "R": 228902,
+        "gap": 216035,
+        "percent": 1678.985000388591
+      },
+      "appLines": {
+        "V": 568,
+        "R": 477,
+        "gap": -91,
+        "percent": -16.02112676056338
+      },
+      "configLines": {
+        "V": 33,
+        "R": 40,
+        "gap": 7,
+        "percent": 21.21212121212121
+      },
+      "totalLines": {
+        "V": 601,
+        "R": 517,
+        "gap": -84,
+        "percent": -13.976705490848586
+      },
+      "appBytes": {
+        "V": 18282,
+        "R": 15977,
+        "gap": -2305,
+        "percent": -12.608029756044196
+      },
+      "configBytes": {
+        "V": 548,
+        "R": 708,
+        "gap": 160,
+        "percent": 29.197080291970803
+      },
+      "totalBytes": {
+        "V": 18830,
+        "R": 16685,
+        "gap": -2145,
+        "percent": -11.391396707381837
+      },
+      "runtimeDirect": {
+        "V": 0,
+        "R": 2,
+        "gap": 2,
+        "percent": null
+      },
+      "runtimeTransitive": {
+        "V": 0,
+        "R": 1,
+        "gap": 1,
+        "percent": null
+      },
+      "devDirect": {
+        "V": 2,
+        "R": 4,
+        "gap": 2,
+        "percent": 100
+      },
+      "devTransitive": {
+        "V": 16,
+        "R": 17,
+        "gap": 1,
+        "percent": 6.25
+      },
+      "unique": {
+        "V": 18,
+        "R": 24,
+        "gap": 6,
+        "percent": 33.333333333333336
+      }
+    },
+    "E2": {
+      "html": {
+        "V": 973,
+        "R": 329,
+        "gap": -644,
+        "percent": -66.18705035971223
+      },
+      "js": {
+        "V": 2480,
+        "R": 69798,
+        "gap": 67318,
+        "percent": 2714.435483870968
+      },
+      "css": {
+        "V": 1079,
+        "R": 993,
+        "gap": -86,
+        "percent": -7.970342910101946
+      },
+      "json": {
+        "V": 163,
+        "R": 163,
+        "gap": 0,
+        "percent": 0
+      },
+      "other": {
+        "V": 0,
+        "R": 0,
+        "gap": 0,
+        "percent": null
+      },
+      "encoded": {
+        "V": 4695,
+        "R": 71283,
+        "gap": 66588,
+        "percent": 1418.2747603833866
+      },
+      "decoded": {
+        "V": 12949,
+        "R": 229011,
+        "gap": 216062,
+        "percent": 1668.5612788632327
+      },
+      "requests": {
+        "V": 4,
+        "R": 4,
+        "gap": 0,
+        "percent": 0
+      },
+      "distBytes": {
+        "V": 12949,
+        "R": 229011,
+        "gap": 216062,
+        "percent": 1668.5612788632327
+      },
+      "appLines": {
+        "V": 575,
+        "R": 484,
+        "gap": -91,
+        "percent": -15.826086956521738
+      },
+      "configLines": {
+        "V": 33,
+        "R": 40,
+        "gap": 7,
+        "percent": 21.21212121212121
+      },
+      "totalLines": {
+        "V": 608,
+        "R": 524,
+        "gap": -84,
+        "percent": -13.81578947368421
+      },
+      "appBytes": {
+        "V": 18378,
+        "R": 16236,
+        "gap": -2142,
+        "percent": -11.655239960822723
+      },
+      "configBytes": {
+        "V": 548,
+        "R": 708,
+        "gap": 160,
+        "percent": 29.197080291970803
+      },
+      "totalBytes": {
+        "V": 18926,
+        "R": 16944,
+        "gap": -1982,
+        "percent": -10.472366057275705
+      },
+      "runtimeDirect": {
+        "V": 0,
+        "R": 2,
+        "gap": 2,
+        "percent": null
+      },
+      "runtimeTransitive": {
+        "V": 0,
+        "R": 1,
+        "gap": 1,
+        "percent": null
+      },
+      "devDirect": {
+        "V": 2,
+        "R": 4,
+        "gap": 2,
+        "percent": 100
+      },
+      "devTransitive": {
+        "V": 16,
+        "R": 17,
+        "gap": 1,
+        "percent": 6.25
+      },
+      "unique": {
+        "V": 18,
+        "R": 24,
+        "gap": 6,
+        "percent": 33.333333333333336
+      }
+    },
+    "E3": {
+      "html": {
+        "V": 968,
+        "R": 327,
+        "gap": -641,
+        "percent": -66.21900826446281
+      },
+      "js": {
+        "V": 2485,
+        "R": 69813,
+        "gap": 67328,
+        "percent": 2709.3762575452715
+      },
+      "css": {
+        "V": 1056,
+        "R": 996,
+        "gap": -60,
+        "percent": -5.681818181818182
+      },
+      "json": {
+        "V": 163,
+        "R": 163,
+        "gap": 0,
+        "percent": 0
+      },
+      "other": {
+        "V": 0,
+        "R": 0,
+        "gap": 0,
+        "percent": null
+      },
+      "encoded": {
+        "V": 4672,
+        "R": 71299,
+        "gap": 66627,
+        "percent": 1426.0916095890411
+      },
+      "decoded": {
+        "V": 12790,
+        "R": 229013,
+        "gap": 216223,
+        "percent": 1690.5629397967161
+      },
+      "requests": {
+        "V": 4,
+        "R": 4,
+        "gap": 0,
+        "percent": 0
+      },
+      "distBytes": {
+        "V": 12790,
+        "R": 229013,
+        "gap": 216223,
+        "percent": 1690.5629397967161
+      },
+      "appLines": {
+        "V": 569,
+        "R": 486,
+        "gap": -83,
+        "percent": -14.586994727592268
+      },
+      "configLines": {
+        "V": 33,
+        "R": 40,
+        "gap": 7,
+        "percent": 21.21212121212121
+      },
+      "totalLines": {
+        "V": 602,
+        "R": 526,
+        "gap": -76,
+        "percent": -12.624584717607974
+      },
+      "appBytes": {
+        "V": 18235,
+        "R": 16323,
+        "gap": -1912,
+        "percent": -10.485330408554976
+      },
+      "configBytes": {
+        "V": 548,
+        "R": 708,
+        "gap": 160,
+        "percent": 29.197080291970803
+      },
+      "totalBytes": {
+        "V": 18783,
+        "R": 17031,
+        "gap": -1752,
+        "percent": -9.327583453122504
+      },
+      "runtimeDirect": {
+        "V": 0,
+        "R": 2,
+        "gap": 2,
+        "percent": null
+      },
+      "runtimeTransitive": {
+        "V": 0,
+        "R": 1,
+        "gap": 1,
+        "percent": null
+      },
+      "devDirect": {
+        "V": 2,
+        "R": 4,
+        "gap": 2,
+        "percent": 100
+      },
+      "devTransitive": {
+        "V": 16,
+        "R": 17,
+        "gap": 1,
+        "percent": 6.25
+      },
+      "unique": {
+        "V": 18,
+        "R": 24,
+        "gap": 6,
+        "percent": 33.333333333333336
+      }
+    }
+  },
+  "builds": {
+    "A": {
+      "V": {
+        "n": 10,
+        "values": [
+          445.449209,
+          343.175833,
+          272.77625,
+          238.468792,
+          248.998166,
+          489.508125,
+          256.618791,
+          250.72675,
+          254.725084,
+          248.688833
+        ],
+        "median": 255.6719375,
+        "min": 238.468792,
+        "max": 489.508125,
+        "mad": 12.043708500000008
+      },
+      "R": {
+        "n": 10,
+        "values": [
+          618.1615,
+          366.38725,
+          295.086208,
+          299.84,
+          287.592917,
+          285.962208,
+          280.223,
+          323.736,
+          317.448917,
+          274.334208
+        ],
+        "median": 297.463104,
+        "min": 274.334208,
+        "max": 618.1615,
+        "mad": 18.61295849999999
+      },
+      "gaps": [
+        172.71229100000005,
+        23.211416999999983,
+        22.309957999999995,
+        61.37120799999997,
+        38.594751,
+        -203.54591700000003,
+        23.604209000000026,
+        73.00924999999998,
+        62.723832999999985,
+        25.645375
+      ],
+      "paired": {
+        "n": 10,
+        "values": [
+          172.71229100000005,
+          23.211416999999983,
+          22.309957999999995,
+          61.37120799999997,
+          38.594751,
+          -203.54591700000003,
+          23.604209000000026,
+          73.00924999999998,
+          62.723832999999985,
+          25.645375
+        ],
+        "median": 32.120063,
+        "min": -203.54591700000003,
+        "max": 172.71229100000005,
+        "mad": 19.530624999999986
+      },
+      "firstV": {
+        "n": 5,
+        "values": [
+          172.71229100000005,
+          22.309957999999995,
+          38.594751,
+          23.604209000000026,
+          62.723832999999985
+        ],
+        "median": 38.594751,
+        "min": 22.309957999999995,
+        "max": 172.71229100000005,
+        "mad": 16.284793000000008
+      },
+      "firstR": {
+        "n": 5,
+        "values": [
+          23.211416999999983,
+          61.37120799999997,
+          -203.54591700000003,
+          73.00924999999998,
+          25.645375
+        ],
+        "median": 25.645375,
+        "min": -203.54591700000003,
+        "max": 73.00924999999998,
+        "mad": 35.725832999999966
+      },
+      "orderReversal": false,
+      "negative": 1,
+      "zero": 0,
+      "positive": 9
+    },
+    "B": {
+      "V": {
+        "n": 10,
+        "values": [
+          381.919291,
+          283.070166,
+          235.042958,
+          258.548459,
+          239.44775,
+          239.218,
+          262.235959,
+          274.827166,
+          244.472792,
+          257.513208
+        ],
+        "median": 258.03083349999997,
+        "min": 235.042958,
+        "max": 381.919291,
+        "mad": 17.689707999999982
+      },
+      "R": {
+        "n": 10,
+        "values": [
+          474.734666,
+          312.783958,
+          289.633291,
+          282.758583,
+          292.437708,
+          284.816167,
+          285.674375,
+          293.028375,
+          276.5265,
+          285.068084
+        ],
+        "median": 287.65383299999996,
+        "min": 276.5265,
+        "max": 474.734666,
+        "mad": 4.8395624999999995
+      },
+      "gaps": [
+        92.81537500000002,
+        29.713792000000012,
+        54.59033299999999,
+        24.210124000000008,
+        52.98995799999997,
+        45.59816700000002,
+        23.438416000000018,
+        18.201209000000006,
+        32.053708,
+        27.55487599999998
+      ],
+      "paired": {
+        "n": 10,
+        "values": [
+          92.81537500000002,
+          29.713792000000012,
+          54.59033299999999,
+          24.210124000000008,
+          52.98995799999997,
+          45.59816700000002,
+          23.438416000000018,
+          18.201209000000006,
+          32.053708,
+          27.55487599999998
+        ],
+        "median": 30.883750000000006,
+        "min": 18.201209000000006,
+        "max": 92.81537500000002,
+        "mad": 10.063937499999994
+      },
+      "firstV": {
+        "n": 5,
+        "values": [
+          92.81537500000002,
+          54.59033299999999,
+          52.98995799999997,
+          23.438416000000018,
+          32.053708
+        ],
+        "median": 52.98995799999997,
+        "min": 23.438416000000018,
+        "max": 92.81537500000002,
+        "mad": 20.936249999999973
+      },
+      "firstR": {
+        "n": 5,
+        "values": [
+          29.713792000000012,
+          24.210124000000008,
+          45.59816700000002,
+          18.201209000000006,
+          27.55487599999998
+        ],
+        "median": 27.55487599999998,
+        "min": 18.201209000000006,
+        "max": 45.59816700000002,
+        "mad": 3.3447519999999713
+      },
+      "orderReversal": false,
+      "negative": 0,
+      "zero": 0,
+      "positive": 10
+    },
+    "C": {
+      "V": {
+        "n": 10,
+        "values": [
+          439.772792,
+          287.223042,
+          270.278083,
+          245.937959,
+          338.817417,
+          240.571791,
+          249.726917,
+          240.32075,
+          253.240167,
+          252.696584
+        ],
+        "median": 252.9683755,
+        "min": 240.32075,
+        "max": 439.772792,
+        "mad": 12.52210500000001
+      },
+      "R": {
+        "n": 10,
+        "values": [
+          499.293792,
+          363.155333,
+          357.495833,
+          284.138667,
+          449.072792,
+          285.856208,
+          288.715125,
+          302.045375,
+          294.7515,
+          277.8925
+        ],
+        "median": 298.3984375,
+        "min": 277.8925,
+        "max": 499.293792,
+        "mad": 17.38285400000001
+      },
+      "gaps": [
+        59.521000000000015,
+        75.93229099999996,
+        87.21775000000002,
+        38.20070799999999,
+        110.25537500000002,
+        45.28441699999999,
+        38.988208000000014,
+        61.724624999999975,
+        41.51133300000001,
+        25.195915999999983
+      ],
+      "paired": {
+        "n": 10,
+        "values": [
+          59.521000000000015,
+          75.93229099999996,
+          87.21775000000002,
+          38.20070799999999,
+          110.25537500000002,
+          45.28441699999999,
+          38.988208000000014,
+          61.724624999999975,
+          41.51133300000001,
+          25.195915999999983
+        ],
+        "median": 52.4027085,
+        "min": 25.195915999999983,
+        "max": 110.25537500000002,
+        "mad": 13.8082505
+      },
+      "firstV": {
+        "n": 5,
+        "values": [
+          59.521000000000015,
+          87.21775000000002,
+          110.25537500000002,
+          38.988208000000014,
+          41.51133300000001
+        ],
+        "median": 59.521000000000015,
+        "min": 38.988208000000014,
+        "max": 110.25537500000002,
+        "mad": 20.532792
+      },
+      "firstR": {
+        "n": 5,
+        "values": [
+          75.93229099999996,
+          38.20070799999999,
+          45.28441699999999,
+          61.724624999999975,
+          25.195915999999983
+        ],
+        "median": 45.28441699999999,
+        "min": 25.195915999999983,
+        "max": 75.93229099999996,
+        "mad": 16.440207999999984
+      },
+      "orderReversal": false,
+      "negative": 0,
+      "zero": 0,
+      "positive": 10
+    },
+    "D": {
+      "V": {
+        "n": 10,
+        "values": [
+          487.787792,
+          383.917834,
+          250.640167,
+          250.01,
+          258.112334,
+          294.383584,
+          238.659459,
+          244.73825,
+          238.792084,
+          251.711541
+        ],
+        "median": 251.17585400000002,
+        "min": 238.659459,
+        "max": 487.787792,
+        "mad": 9.660124999999994
+      },
+      "R": {
+        "n": 10,
+        "values": [
+          943.041584,
+          305.317542,
+          289.41025,
+          282.851625,
+          283.504292,
+          348.515417,
+          273.923542,
+          313.188708,
+          274.727583,
+          293.108708
+        ],
+        "median": 291.259479,
+        "min": 273.923542,
+        "max": 943.041584,
+        "mad": 15.29497950000001
+      },
+      "gaps": [
+        455.2537919999999,
+        -78.60029200000002,
+        38.77008300000003,
+        32.84162500000002,
+        25.391958000000045,
+        54.13183300000003,
+        35.264083,
+        68.45045800000003,
+        35.93549899999999,
+        41.39716699999997
+      ],
+      "paired": {
+        "n": 10,
+        "values": [
+          455.2537919999999,
+          -78.60029200000002,
+          38.77008300000003,
+          32.84162500000002,
+          25.391958000000045,
+          54.13183300000003,
+          35.264083,
+          68.45045800000003,
+          35.93549899999999,
+          41.39716699999997
+        ],
+        "median": 37.35279100000001,
+        "min": -78.60029200000002,
+        "max": 455.2537919999999,
+        "mad": 8.235999499999977
+      },
+      "firstV": {
+        "n": 5,
+        "values": [
+          455.2537919999999,
+          38.77008300000003,
+          25.391958000000045,
+          35.264083,
+          35.93549899999999
+        ],
+        "median": 35.93549899999999,
+        "min": 25.391958000000045,
+        "max": 455.2537919999999,
+        "mad": 2.834584000000035
+      },
+      "firstR": {
+        "n": 5,
+        "values": [
+          -78.60029200000002,
+          32.84162500000002,
+          54.13183300000003,
+          68.45045800000003,
+          41.39716699999997
+        ],
+        "median": 41.39716699999997,
+        "min": -78.60029200000002,
+        "max": 68.45045800000003,
+        "mad": 12.734666000000061
+      },
+      "orderReversal": false,
+      "negative": 1,
+      "zero": 0,
+      "positive": 9
+    },
+    "E": {
+      "V": {
+        "n": 10,
+        "values": [
+          392.353042,
+          275.377583,
+          250.670792,
+          250.755917,
+          251.290334,
+          238.823792,
+          237.534542,
+          239.714291,
+          240.993916,
+          240.260709
+        ],
+        "median": 245.832354,
+        "min": 237.534542,
+        "max": 392.353042,
+        "mad": 5.844854000000012
+      },
+      "R": {
+        "n": 10,
+        "values": [
+          512.209083,
+          310.806709,
+          284.200791,
+          303.003084,
+          279.6565,
+          276.964042,
+          277.210917,
+          278.741625,
+          505.980084,
+          279.067
+        ],
+        "median": 281.9286455,
+        "min": 276.964042,
+        "max": 512.209083,
+        "mad": 4.841166000000015
+      },
+      "gaps": [
+        119.85604099999995,
+        35.429126,
+        33.529998999999975,
+        52.24716699999999,
+        28.366165999999993,
+        38.14025000000001,
+        39.67637500000001,
+        39.027333999999996,
+        264.98616799999996,
+        38.806291000000016
+      ],
+      "paired": {
+        "n": 10,
+        "values": [
+          119.85604099999995,
+          35.429126,
+          33.529998999999975,
+          52.24716699999999,
+          28.366165999999993,
+          38.14025000000001,
+          39.67637500000001,
+          39.027333999999996,
+          264.98616799999996,
+          38.806291000000016
+        ],
+        "median": 38.916812500000006,
+        "min": 28.366165999999993,
+        "max": 264.98616799999996,
+        "mad": 4.43725000000002
+      },
+      "firstV": {
+        "n": 5,
+        "values": [
+          119.85604099999995,
+          33.529998999999975,
+          28.366165999999993,
+          39.67637500000001,
+          264.98616799999996
+        ],
+        "median": 39.67637500000001,
+        "min": 28.366165999999993,
+        "max": 264.98616799999996,
+        "mad": 11.310209000000015
+      },
+      "firstR": {
+        "n": 5,
+        "values": [
+          35.429126,
+          52.24716699999999,
+          38.14025000000001,
+          39.027333999999996,
+          38.806291000000016
+        ],
+        "median": 38.806291000000016,
+        "min": 35.429126,
+        "max": 52.24716699999999,
+        "mad": 0.666041000000007
+      },
+      "orderReversal": false,
+      "negative": 0,
+      "zero": 0,
+      "positive": 10
+    }
+  },
+  "sensitivity": {
+    "C": {
+      "html": {
+        "gaps": [
+          -387,
+          -405,
+          -375
+        ],
+        "n": 3,
+        "values": [
+          -387,
+          -405,
+          -375
+        ],
+        "median": -387,
+        "min": -405,
+        "max": -375,
+        "mad": 12,
+        "sameSign": true
+      },
+      "js": {
+        "gaps": [
+          67234,
+          67315,
+          67317
+        ],
+        "n": 3,
+        "values": [
+          67234,
+          67315,
+          67317
+        ],
+        "median": 67315,
+        "min": 67234,
+        "max": 67317,
+        "mad": 2,
+        "sameSign": true
+      },
+      "css": {
+        "gaps": [
+          -21,
+          -25,
+          -6
+        ],
+        "n": 3,
+        "values": [
+          -21,
+          -25,
+          -6
+        ],
+        "median": -21,
+        "min": -25,
+        "max": -6,
+        "mad": 4,
+        "sameSign": true
+      },
+      "json": {
+        "gaps": [
+          0,
+          0,
+          0
+        ],
+        "n": 3,
+        "values": [
+          0,
+          0,
+          0
+        ],
+        "median": 0,
+        "min": 0,
+        "max": 0,
+        "mad": 0,
+        "sameSign": true
+      },
+      "other": {
+        "gaps": [
+          0,
+          0,
+          0
+        ],
+        "n": 3,
+        "values": [
+          0,
+          0,
+          0
+        ],
+        "median": 0,
+        "min": 0,
+        "max": 0,
+        "mad": 0,
+        "sameSign": true
+      },
+      "encoded": {
+        "gaps": [
+          66826,
+          66885,
+          66936
+        ],
+        "n": 3,
+        "values": [
+          66826,
+          66885,
+          66936
+        ],
+        "median": 66885,
+        "min": 66826,
+        "max": 66936,
+        "mad": 51,
+        "sameSign": true
+      },
+      "decoded": {
+        "gaps": [
+          217262,
+          217352,
+          217455
+        ],
+        "n": 3,
+        "values": [
+          217262,
+          217352,
+          217455
+        ],
+        "median": 217352,
+        "min": 217262,
+        "max": 217455,
+        "mad": 90,
+        "sameSign": true
+      },
+      "requests": {
+        "gaps": [
+          0,
+          0,
+          0
+        ],
+        "n": 3,
+        "values": [
+          0,
+          0,
+          0
+        ],
+        "median": 0,
+        "min": 0,
+        "max": 0,
+        "mad": 0,
+        "sameSign": true
+      },
+      "distBytes": {
+        "gaps": [
+          217262,
+          217352,
+          217455
+        ],
+        "n": 3,
+        "values": [
+          217262,
+          217352,
+          217455
+        ],
+        "median": 217352,
+        "min": 217262,
+        "max": 217455,
+        "mad": 90,
+        "sameSign": true
+      },
+      "appLines": {
+        "gaps": [
+          -40,
+          -29,
+          -22
+        ],
+        "n": 3,
+        "values": [
+          -40,
+          -29,
+          -22
+        ],
+        "median": -29,
+        "min": -40,
+        "max": -22,
+        "mad": 7,
+        "sameSign": true
+      },
+      "configLines": {
+        "gaps": [
+          7,
+          7,
+          7
+        ],
+        "n": 3,
+        "values": [
+          7,
+          7,
+          7
+        ],
+        "median": 7,
+        "min": 7,
+        "max": 7,
+        "mad": 0,
+        "sameSign": true
+      },
+      "totalLines": {
+        "gaps": [
+          -33,
+          -22,
+          -15
+        ],
+        "n": 3,
+        "values": [
+          -33,
+          -22,
+          -15
+        ],
+        "median": -22,
+        "min": -33,
+        "max": -15,
+        "mad": 7,
+        "sameSign": true
+      },
+      "appBytes": {
+        "gaps": [
+          -668,
+          -345,
+          -370
+        ],
+        "n": 3,
+        "values": [
+          -668,
+          -345,
+          -370
+        ],
+        "median": -370,
+        "min": -668,
+        "max": -345,
+        "mad": 25,
+        "sameSign": true
+      },
+      "configBytes": {
+        "gaps": [
+          160,
+          160,
+          160
+        ],
+        "n": 3,
+        "values": [
+          160,
+          160,
+          160
+        ],
+        "median": 160,
+        "min": 160,
+        "max": 160,
+        "mad": 0,
+        "sameSign": true
+      },
+      "totalBytes": {
+        "gaps": [
+          -508,
+          -185,
+          -210
+        ],
+        "n": 3,
+        "values": [
+          -508,
+          -185,
+          -210
+        ],
+        "median": -210,
+        "min": -508,
+        "max": -185,
+        "mad": 25,
+        "sameSign": true
+      },
+      "runtimeDirect": {
+        "gaps": [
+          2,
+          2,
+          2
+        ],
+        "n": 3,
+        "values": [
+          2,
+          2,
+          2
+        ],
+        "median": 2,
+        "min": 2,
+        "max": 2,
+        "mad": 0,
+        "sameSign": true
+      },
+      "runtimeTransitive": {
+        "gaps": [
+          1,
+          1,
+          1
+        ],
+        "n": 3,
+        "values": [
+          1,
+          1,
+          1
+        ],
+        "median": 1,
+        "min": 1,
+        "max": 1,
+        "mad": 0,
+        "sameSign": true
+      },
+      "devDirect": {
+        "gaps": [
+          2,
+          2,
+          2
+        ],
+        "n": 3,
+        "values": [
+          2,
+          2,
+          2
+        ],
+        "median": 2,
+        "min": 2,
+        "max": 2,
+        "mad": 0,
+        "sameSign": true
+      },
+      "devTransitive": {
+        "gaps": [
+          1,
+          1,
+          1
+        ],
+        "n": 3,
+        "values": [
+          1,
+          1,
+          1
+        ],
+        "median": 1,
+        "min": 1,
+        "max": 1,
+        "mad": 0,
+        "sameSign": true
+      },
+      "unique": {
+        "gaps": [
+          6,
+          6,
+          6
+        ],
+        "n": 3,
+        "values": [
+          6,
+          6,
+          6
+        ],
+        "median": 6,
+        "min": 6,
+        "max": 6,
+        "mad": 0,
+        "sameSign": true
+      }
+    },
+    "D": {
+      "html": {
+        "gaps": [
+          -528,
+          -513,
+          -518
+        ],
+        "n": 3,
+        "values": [
+          -528,
+          -513,
+          -518
+        ],
+        "median": -518,
+        "min": -528,
+        "max": -513,
+        "mad": 5,
+        "sameSign": true
+      },
+      "js": {
+        "gaps": [
+          67289,
+          67263,
+          67165
+        ],
+        "n": 3,
+        "values": [
+          67289,
+          67263,
+          67165
+        ],
+        "median": 67263,
+        "min": 67165,
+        "max": 67289,
+        "mad": 26,
+        "sameSign": true
+      },
+      "css": {
+        "gaps": [
+          -67,
+          -83,
+          -87
+        ],
+        "n": 3,
+        "values": [
+          -67,
+          -83,
+          -87
+        ],
+        "median": -83,
+        "min": -87,
+        "max": -67,
+        "mad": 4,
+        "sameSign": true
+      },
+      "json": {
+        "gaps": [
+          0,
+          0,
+          0
+        ],
+        "n": 3,
+        "values": [
+          0,
+          0,
+          0
+        ],
+        "median": 0,
+        "min": 0,
+        "max": 0,
+        "mad": 0,
+        "sameSign": true
+      },
+      "other": {
+        "gaps": [
+          0,
+          0,
+          0
+        ],
+        "n": 3,
+        "values": [
+          0,
+          0,
+          0
+        ],
+        "median": 0,
+        "min": 0,
+        "max": 0,
+        "mad": 0,
+        "sameSign": true
+      },
+      "encoded": {
+        "gaps": [
+          66694,
+          66667,
+          66560
+        ],
+        "n": 3,
+        "values": [
+          66694,
+          66667,
+          66560
+        ],
+        "median": 66667,
+        "min": 66560,
+        "max": 66694,
+        "mad": 27,
+        "sameSign": true
+      },
+      "decoded": {
+        "gaps": [
+          216576,
+          216600,
+          216280
+        ],
+        "n": 3,
+        "values": [
+          216576,
+          216600,
+          216280
+        ],
+        "median": 216576,
+        "min": 216280,
+        "max": 216600,
+        "mad": 24,
+        "sameSign": true
+      },
+      "requests": {
+        "gaps": [
+          0,
+          0,
+          0
+        ],
+        "n": 3,
+        "values": [
+          0,
+          0,
+          0
+        ],
+        "median": 0,
+        "min": 0,
+        "max": 0,
+        "mad": 0,
+        "sameSign": true
+      },
+      "distBytes": {
+        "gaps": [
+          216576,
+          216600,
+          216280
+        ],
+        "n": 3,
+        "values": [
+          216576,
+          216600,
+          216280
+        ],
+        "median": 216576,
+        "min": 216280,
+        "max": 216600,
+        "mad": 24,
+        "sameSign": true
+      },
+      "appLines": {
+        "gaps": [
+          -64,
+          -62,
+          -81
+        ],
+        "n": 3,
+        "values": [
+          -64,
+          -62,
+          -81
+        ],
+        "median": -64,
+        "min": -81,
+        "max": -62,
+        "mad": 2,
+        "sameSign": true
+      },
+      "configLines": {
+        "gaps": [
+          7,
+          7,
+          7
+        ],
+        "n": 3,
+        "values": [
+          7,
+          7,
+          7
+        ],
+        "median": 7,
+        "min": 7,
+        "max": 7,
+        "mad": 0,
+        "sameSign": true
+      },
+      "totalLines": {
+        "gaps": [
+          -57,
+          -55,
+          -74
+        ],
+        "n": 3,
+        "values": [
+          -57,
+          -55,
+          -74
+        ],
+        "median": -57,
+        "min": -74,
+        "max": -55,
+        "mad": 2,
+        "sameSign": true
+      },
+      "appBytes": {
+        "gaps": [
+          -1428,
+          -1405,
+          -1892
+        ],
+        "n": 3,
+        "values": [
+          -1428,
+          -1405,
+          -1892
+        ],
+        "median": -1428,
+        "min": -1892,
+        "max": -1405,
+        "mad": 23,
+        "sameSign": true
+      },
+      "configBytes": {
+        "gaps": [
+          160,
+          160,
+          160
+        ],
+        "n": 3,
+        "values": [
+          160,
+          160,
+          160
+        ],
+        "median": 160,
+        "min": 160,
+        "max": 160,
+        "mad": 0,
+        "sameSign": true
+      },
+      "totalBytes": {
+        "gaps": [
+          -1268,
+          -1245,
+          -1732
+        ],
+        "n": 3,
+        "values": [
+          -1268,
+          -1245,
+          -1732
+        ],
+        "median": -1268,
+        "min": -1732,
+        "max": -1245,
+        "mad": 23,
+        "sameSign": true
+      },
+      "runtimeDirect": {
+        "gaps": [
+          2,
+          2,
+          2
+        ],
+        "n": 3,
+        "values": [
+          2,
+          2,
+          2
+        ],
+        "median": 2,
+        "min": 2,
+        "max": 2,
+        "mad": 0,
+        "sameSign": true
+      },
+      "runtimeTransitive": {
+        "gaps": [
+          1,
+          1,
+          1
+        ],
+        "n": 3,
+        "values": [
+          1,
+          1,
+          1
+        ],
+        "median": 1,
+        "min": 1,
+        "max": 1,
+        "mad": 0,
+        "sameSign": true
+      },
+      "devDirect": {
+        "gaps": [
+          2,
+          2,
+          2
+        ],
+        "n": 3,
+        "values": [
+          2,
+          2,
+          2
+        ],
+        "median": 2,
+        "min": 2,
+        "max": 2,
+        "mad": 0,
+        "sameSign": true
+      },
+      "devTransitive": {
+        "gaps": [
+          1,
+          1,
+          1
+        ],
+        "n": 3,
+        "values": [
+          1,
+          1,
+          1
+        ],
+        "median": 1,
+        "min": 1,
+        "max": 1,
+        "mad": 0,
+        "sameSign": true
+      },
+      "unique": {
+        "gaps": [
+          6,
+          6,
+          6
+        ],
+        "n": 3,
+        "values": [
+          6,
+          6,
+          6
+        ],
+        "median": 6,
+        "min": 6,
+        "max": 6,
+        "mad": 0,
+        "sameSign": true
+      }
+    },
+    "E": {
+      "html": {
+        "gaps": [
+          -642,
+          -644,
+          -641
+        ],
+        "n": 3,
+        "values": [
+          -642,
+          -644,
+          -641
+        ],
+        "median": -642,
+        "min": -644,
+        "max": -641,
+        "mad": 1,
+        "sameSign": true
+      },
+      "js": {
+        "gaps": [
+          67292,
+          67318,
+          67328
+        ],
+        "n": 3,
+        "values": [
+          67292,
+          67318,
+          67328
+        ],
+        "median": 67318,
+        "min": 67292,
+        "max": 67328,
+        "mad": 10,
+        "sameSign": true
+      },
+      "css": {
+        "gaps": [
+          -78,
+          -86,
+          -60
+        ],
+        "n": 3,
+        "values": [
+          -78,
+          -86,
+          -60
+        ],
+        "median": -78,
+        "min": -86,
+        "max": -60,
+        "mad": 8,
+        "sameSign": true
+      },
+      "json": {
+        "gaps": [
+          0,
+          0,
+          0
+        ],
+        "n": 3,
+        "values": [
+          0,
+          0,
+          0
+        ],
+        "median": 0,
+        "min": 0,
+        "max": 0,
+        "mad": 0,
+        "sameSign": true
+      },
+      "other": {
+        "gaps": [
+          0,
+          0,
+          0
+        ],
+        "n": 3,
+        "values": [
+          0,
+          0,
+          0
+        ],
+        "median": 0,
+        "min": 0,
+        "max": 0,
+        "mad": 0,
+        "sameSign": true
+      },
+      "encoded": {
+        "gaps": [
+          66572,
+          66588,
+          66627
+        ],
+        "n": 3,
+        "values": [
+          66572,
+          66588,
+          66627
+        ],
+        "median": 66588,
+        "min": 66572,
+        "max": 66627,
+        "mad": 16,
+        "sameSign": true
+      },
+      "decoded": {
+        "gaps": [
+          216035,
+          216062,
+          216223
+        ],
+        "n": 3,
+        "values": [
+          216035,
+          216062,
+          216223
+        ],
+        "median": 216062,
+        "min": 216035,
+        "max": 216223,
+        "mad": 27,
+        "sameSign": true
+      },
+      "requests": {
+        "gaps": [
+          0,
+          0,
+          0
+        ],
+        "n": 3,
+        "values": [
+          0,
+          0,
+          0
+        ],
+        "median": 0,
+        "min": 0,
+        "max": 0,
+        "mad": 0,
+        "sameSign": true
+      },
+      "distBytes": {
+        "gaps": [
+          216035,
+          216062,
+          216223
+        ],
+        "n": 3,
+        "values": [
+          216035,
+          216062,
+          216223
+        ],
+        "median": 216062,
+        "min": 216035,
+        "max": 216223,
+        "mad": 27,
+        "sameSign": true
+      },
+      "appLines": {
+        "gaps": [
+          -91,
+          -91,
+          -83
+        ],
+        "n": 3,
+        "values": [
+          -91,
+          -91,
+          -83
+        ],
+        "median": -91,
+        "min": -91,
+        "max": -83,
+        "mad": 0,
+        "sameSign": true
+      },
+      "configLines": {
+        "gaps": [
+          7,
+          7,
+          7
+        ],
+        "n": 3,
+        "values": [
+          7,
+          7,
+          7
+        ],
+        "median": 7,
+        "min": 7,
+        "max": 7,
+        "mad": 0,
+        "sameSign": true
+      },
+      "totalLines": {
+        "gaps": [
+          -84,
+          -84,
+          -76
+        ],
+        "n": 3,
+        "values": [
+          -84,
+          -84,
+          -76
+        ],
+        "median": -84,
+        "min": -84,
+        "max": -76,
+        "mad": 0,
+        "sameSign": true
+      },
+      "appBytes": {
+        "gaps": [
+          -2305,
+          -2142,
+          -1912
+        ],
+        "n": 3,
+        "values": [
+          -2305,
+          -2142,
+          -1912
+        ],
+        "median": -2142,
+        "min": -2305,
+        "max": -1912,
+        "mad": 163,
+        "sameSign": true
+      },
+      "configBytes": {
+        "gaps": [
+          160,
+          160,
+          160
+        ],
+        "n": 3,
+        "values": [
+          160,
+          160,
+          160
+        ],
+        "median": 160,
+        "min": 160,
+        "max": 160,
+        "mad": 0,
+        "sameSign": true
+      },
+      "totalBytes": {
+        "gaps": [
+          -2145,
+          -1982,
+          -1752
+        ],
+        "n": 3,
+        "values": [
+          -2145,
+          -1982,
+          -1752
+        ],
+        "median": -1982,
+        "min": -2145,
+        "max": -1752,
+        "mad": 163,
+        "sameSign": true
+      },
+      "runtimeDirect": {
+        "gaps": [
+          2,
+          2,
+          2
+        ],
+        "n": 3,
+        "values": [
+          2,
+          2,
+          2
+        ],
+        "median": 2,
+        "min": 2,
+        "max": 2,
+        "mad": 0,
+        "sameSign": true
+      },
+      "runtimeTransitive": {
+        "gaps": [
+          1,
+          1,
+          1
+        ],
+        "n": 3,
+        "values": [
+          1,
+          1,
+          1
+        ],
+        "median": 1,
+        "min": 1,
+        "max": 1,
+        "mad": 0,
+        "sameSign": true
+      },
+      "devDirect": {
+        "gaps": [
+          2,
+          2,
+          2
+        ],
+        "n": 3,
+        "values": [
+          2,
+          2,
+          2
+        ],
+        "median": 2,
+        "min": 2,
+        "max": 2,
+        "mad": 0,
+        "sameSign": true
+      },
+      "devTransitive": {
+        "gaps": [
+          1,
+          1,
+          1
+        ],
+        "n": 3,
+        "values": [
+          1,
+          1,
+          1
+        ],
+        "median": 1,
+        "min": 1,
+        "max": 1,
+        "mad": 0,
+        "sameSign": true
+      },
+      "unique": {
+        "gaps": [
+          6,
+          6,
+          6
+        ],
+        "n": 3,
+        "values": [
+          6,
+          6,
+          6
+        ],
+        "median": 6,
+        "min": 6,
+        "max": 6,
+        "mad": 0,
+        "sameSign": true
+      }
+    }
+  },
+  "increments": {
+    "AB": {
+      "html": {
+        "V": 40,
+        "R": 1,
+        "gap": -39
+      },
+      "js": {
+        "V": 210,
+        "R": 233,
+        "gap": 23
+      },
+      "css": {
+        "V": 0,
+        "R": 0,
+        "gap": 0
+      },
+      "json": {
+        "V": 163,
+        "R": 163,
+        "gap": 0
+      },
+      "other": {
+        "V": 0,
+        "R": 0,
+        "gap": 0
+      },
+      "encoded": {
+        "V": 413,
+        "R": 397,
+        "gap": -16
+      },
+      "decoded": {
+        "V": 1130,
+        "R": 1035,
+        "gap": -95
+      },
+      "requests": {
+        "V": 1,
+        "R": 1,
+        "gap": 0
+      },
+      "distBytes": {
+        "V": 1130,
+        "R": 1035,
+        "gap": -95
+      },
+      "appLines": {
+        "V": 54,
+        "R": 47,
+        "gap": -7
+      },
+      "configLines": {
+        "V": 0,
+        "R": 0,
+        "gap": 0
+      },
+      "totalLines": {
+        "V": 54,
+        "R": 47,
+        "gap": -7
+      },
+      "appBytes": {
+        "V": 1612,
+        "R": 1529,
+        "gap": -83
+      },
+      "configBytes": {
+        "V": 0,
+        "R": 0,
+        "gap": 0
+      },
+      "totalBytes": {
+        "V": 1612,
+        "R": 1529,
+        "gap": -83
+      },
+      "runtimeDirect": {
+        "V": 0,
+        "R": 0,
+        "gap": 0
+      },
+      "runtimeTransitive": {
+        "V": 0,
+        "R": 0,
+        "gap": 0
+      },
+      "devDirect": {
+        "V": 0,
+        "R": 0,
+        "gap": 0
+      },
+      "devTransitive": {
+        "V": 0,
+        "R": 0,
+        "gap": 0
+      },
+      "unique": {
+        "V": 0,
+        "R": 0,
+        "gap": 0
+      }
+    },
+    "BC": {
+      "html": {
+        "V": 182,
+        "R": 1,
+        "gap": -181
+      },
+      "js": {
+        "V": 647,
+        "R": 656,
+        "gap": 9
+      },
+      "css": {
+        "V": 57,
+        "R": 36,
+        "gap": -21
+      },
+      "json": {
+        "V": 0,
+        "R": 0,
+        "gap": 0
+      },
+      "other": {
+        "V": 0,
+        "R": 0,
+        "gap": 0
+      },
+      "encoded": {
+        "V": 886,
+        "R": 693,
+        "gap": -193
+      },
+      "decoded": {
+        "V": 2633,
+        "R": 2210,
+        "gap": -423
+      },
+      "requests": {
+        "V": 0,
+        "R": 0,
+        "gap": 0
+      },
+      "distBytes": {
+        "V": 2633,
+        "R": 2210,
+        "gap": -423
+      },
+      "appLines": {
+        "V": 137,
+        "R": 104,
+        "gap": -33
+      },
+      "configLines": {
+        "V": 0,
+        "R": 0,
+        "gap": 0
+      },
+      "totalLines": {
+        "V": 137,
+        "R": 104,
+        "gap": -33
+      },
+      "appBytes": {
+        "V": 4602,
+        "R": 3978,
+        "gap": -624
+      },
+      "configBytes": {
+        "V": 0,
+        "R": 0,
+        "gap": 0
+      },
+      "totalBytes": {
+        "V": 4602,
+        "R": 3978,
+        "gap": -624
+      },
+      "runtimeDirect": {
+        "V": 0,
+        "R": 0,
+        "gap": 0
+      },
+      "runtimeTransitive": {
+        "V": 0,
+        "R": 0,
+        "gap": 0
+      },
+      "devDirect": {
+        "V": 0,
+        "R": 0,
+        "gap": 0
+      },
+      "devTransitive": {
+        "V": 0,
+        "R": 0,
+        "gap": 0
+      },
+      "unique": {
+        "V": 0,
+        "R": 0,
+        "gap": 0
+      }
+    },
+    "CD": {
+      "html": {
+        "V": 138,
+        "R": -3,
+        "gap": -141
+      },
+      "js": {
+        "V": 288,
+        "R": 343,
+        "gap": 55
+      },
+      "css": {
+        "V": 271,
+        "R": 225,
+        "gap": -46
+      },
+      "json": {
+        "V": 0,
+        "R": 0,
+        "gap": 0
+      },
+      "other": {
+        "V": 0,
+        "R": 0,
+        "gap": 0
+      },
+      "encoded": {
+        "V": 697,
+        "R": 565,
+        "gap": -132
+      },
+      "decoded": {
+        "V": 2481,
+        "R": 1795,
+        "gap": -686
+      },
+      "requests": {
+        "V": 0,
+        "R": 0,
+        "gap": 0
+      },
+      "distBytes": {
+        "V": 2481,
+        "R": 1795,
+        "gap": -686
+      },
+      "appLines": {
+        "V": 106,
+        "R": 82,
+        "gap": -24
+      },
+      "configLines": {
+        "V": 0,
+        "R": 0,
+        "gap": 0
+      },
+      "totalLines": {
+        "V": 106,
+        "R": 82,
+        "gap": -24
+      },
+      "appBytes": {
+        "V": 3443,
+        "R": 2683,
+        "gap": -760
+      },
+      "configBytes": {
+        "V": 0,
+        "R": 0,
+        "gap": 0
+      },
+      "totalBytes": {
+        "V": 3443,
+        "R": 2683,
+        "gap": -760
+      },
+      "runtimeDirect": {
+        "V": 0,
+        "R": 0,
+        "gap": 0
+      },
+      "runtimeTransitive": {
+        "V": 0,
+        "R": 0,
+        "gap": 0
+      },
+      "devDirect": {
+        "V": 0,
+        "R": 0,
+        "gap": 0
+      },
+      "devTransitive": {
+        "V": 0,
+        "R": 0,
+        "gap": 0
+      },
+      "unique": {
+        "V": 0,
+        "R": 0,
+        "gap": 0
+      }
+    },
+    "DE": {
+      "html": {
+        "V": 118,
+        "R": 4,
+        "gap": -114
+      },
+      "js": {
+        "V": 548,
+        "R": 551,
+        "gap": 3
+      },
+      "css": {
+        "V": 56,
+        "R": 45,
+        "gap": -11
+      },
+      "json": {
+        "V": 0,
+        "R": 0,
+        "gap": 0
+      },
+      "other": {
+        "V": 0,
+        "R": 0,
+        "gap": 0
+      },
+      "encoded": {
+        "V": 722,
+        "R": 600,
+        "gap": -122
+      },
+      "decoded": {
+        "V": 2567,
+        "R": 2026,
+        "gap": -541
+      },
+      "requests": {
+        "V": 0,
+        "R": 0,
+        "gap": 0
+      },
+      "distBytes": {
+        "V": 2567,
+        "R": 2026,
+        "gap": -541
+      },
+      "appLines": {
+        "V": 132,
+        "R": 105,
+        "gap": -27
+      },
+      "configLines": {
+        "V": 0,
+        "R": 0,
+        "gap": 0
+      },
+      "totalLines": {
+        "V": 132,
+        "R": 105,
+        "gap": -27
+      },
+      "appBytes": {
+        "V": 4688,
+        "R": 3811,
+        "gap": -877
+      },
+      "configBytes": {
+        "V": 0,
+        "R": 0,
+        "gap": 0
+      },
+      "totalBytes": {
+        "V": 4688,
+        "R": 3811,
+        "gap": -877
+      },
+      "runtimeDirect": {
+        "V": 0,
+        "R": 0,
+        "gap": 0
+      },
+      "runtimeTransitive": {
+        "V": 0,
+        "R": 0,
+        "gap": 0
+      },
+      "devDirect": {
+        "V": 0,
+        "R": 0,
+        "gap": 0
+      },
+      "devTransitive": {
+        "V": 0,
+        "R": 0,
+        "gap": 0
+      },
+      "unique": {
+        "V": 0,
+        "R": 0,
+        "gap": 0
+      }
+    },
+    "AE": {
+      "html": {
+        "V": 478,
+        "R": 3,
+        "gap": -475
+      },
+      "js": {
+        "V": 1693,
+        "R": 1783,
+        "gap": 90
+      },
+      "css": {
+        "V": 384,
+        "R": 306,
+        "gap": -78
+      },
+      "json": {
+        "V": 163,
+        "R": 163,
+        "gap": 0
+      },
+      "other": {
+        "V": 0,
+        "R": 0,
+        "gap": 0
+      },
+      "encoded": {
+        "V": 2718,
+        "R": 2255,
+        "gap": -463
+      },
+      "decoded": {
+        "V": 8811,
+        "R": 7066,
+        "gap": -1745
+      },
+      "requests": {
+        "V": 1,
+        "R": 1,
+        "gap": 0
+      },
+      "distBytes": {
+        "V": 8811,
+        "R": 7066,
+        "gap": -1745
+      },
+      "appLines": {
+        "V": 429,
+        "R": 338,
+        "gap": -91
+      },
+      "configLines": {
+        "V": 0,
+        "R": 0,
+        "gap": 0
+      },
+      "totalLines": {
+        "V": 429,
+        "R": 338,
+        "gap": -91
+      },
+      "appBytes": {
+        "V": 14345,
+        "R": 12001,
+        "gap": -2344
+      },
+      "configBytes": {
+        "V": 0,
+        "R": 0,
+        "gap": 0
+      },
+      "totalBytes": {
+        "V": 14345,
+        "R": 12001,
+        "gap": -2344
+      },
+      "runtimeDirect": {
+        "V": 0,
+        "R": 0,
+        "gap": 0
+      },
+      "runtimeTransitive": {
+        "V": 0,
+        "R": 0,
+        "gap": 0
+      },
+      "devDirect": {
+        "V": 0,
+        "R": 0,
+        "gap": 0
+      },
+      "devTransitive": {
+        "V": 0,
+        "R": 0,
+        "gap": 0
+      },
+      "unique": {
+        "V": 0,
+        "R": 0,
+        "gap": 0
+      }
+    },
+    "BE": {
+      "html": {
+        "V": 438,
+        "R": 2,
+        "gap": -436
+      },
+      "js": {
+        "V": 1483,
+        "R": 1550,
+        "gap": 67
+      },
+      "css": {
+        "V": 384,
+        "R": 306,
+        "gap": -78
+      },
+      "json": {
+        "V": 0,
+        "R": 0,
+        "gap": 0
+      },
+      "other": {
+        "V": 0,
+        "R": 0,
+        "gap": 0
+      },
+      "encoded": {
+        "V": 2305,
+        "R": 1858,
+        "gap": -447
+      },
+      "decoded": {
+        "V": 7681,
+        "R": 6031,
+        "gap": -1650
+      },
+      "requests": {
+        "V": 0,
+        "R": 0,
+        "gap": 0
+      },
+      "distBytes": {
+        "V": 7681,
+        "R": 6031,
+        "gap": -1650
+      },
+      "appLines": {
+        "V": 375,
+        "R": 291,
+        "gap": -84
+      },
+      "configLines": {
+        "V": 0,
+        "R": 0,
+        "gap": 0
+      },
+      "totalLines": {
+        "V": 375,
+        "R": 291,
+        "gap": -84
+      },
+      "appBytes": {
+        "V": 12733,
+        "R": 10472,
+        "gap": -2261
+      },
+      "configBytes": {
+        "V": 0,
+        "R": 0,
+        "gap": 0
+      },
+      "totalBytes": {
+        "V": 12733,
+        "R": 10472,
+        "gap": -2261
+      },
+      "runtimeDirect": {
+        "V": 0,
+        "R": 0,
+        "gap": 0
+      },
+      "runtimeTransitive": {
+        "V": 0,
+        "R": 0,
+        "gap": 0
+      },
+      "devDirect": {
+        "V": 0,
+        "R": 0,
+        "gap": 0
+      },
+      "devTransitive": {
+        "V": 0,
+        "R": 0,
+        "gap": 0
+      },
+      "unique": {
+        "V": 0,
+        "R": 0,
+        "gap": 0
+      }
+    }
+  },
+  "windows": {
+    "A": {
+      "V": 780,
+      "R": 67982
+    },
+    "B": {
+      "V": 990,
+      "R": 68215
+    }
+  }
+}

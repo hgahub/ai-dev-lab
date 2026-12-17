@@ -31,3 +31,18 @@ Use the reproduction commands for a live run.
 All 12 solutions in the corrected Mac series passed 25 check groups each.
 The iterative runs used targeted edits and passed their first development check.
 This comparison cannot isolate the effect of feedback after a failed test.
+
+## A–E technical benchmark on Mac
+
+The [v0.1 runner](mac-a-e/README.md) rebuilt the archived Windows implementations on one Mac.
+No model generated new solutions. All 10 primary and 12 alternative projects passed their
+stage-specific checks. Both negative controls exposed the seeded URL regression.
+The series includes 100 timed builds and 66 first loads.
+
+On the primary path, the extra gzipped response body bytes for React fell from 67,035 at A
+to 66,572 at E. The ratio fell much faster because the native version started small.
+At E the React project contained 517 nonblank application and configuration lines versus
+601 for native TypeScript. These figures do not establish user-perceived speed, developer
+effort or an economic break-even point. The variants share earlier code.
+
+[Results](mac-a-e/evidence/mac-a-e-002/SUMMARY.md) · [Chart](mac-a-e/evidence/mac-a-e-002/comparison.svg) · [Interpretation and limitations](mac-a-e/evidence/mac-a-e-002/article-review.md) (Hungarian)
