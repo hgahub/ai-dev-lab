@@ -1,3 +1,4 @@
+import { historicalHash } from '../archive-hashes.mjs'
 import assert from 'node:assert/strict'
 import { execFileSync } from 'node:child_process'
 import { mkdtempSync, rmSync } from 'node:fs'
@@ -15,7 +16,7 @@ const files = [
   'protocol.md', 'model.mjs', 'runner.mjs', 'sources.mjs',
   'browser.mjs', 'timed.mjs', 'report.mjs', 'test.mjs',
 ]
-assert.deepEqual(records.code, Object.fromEntries(files.map((f) => [f, sha(text(join(here, f)))])))
+assert.deepEqual(records.code, Object.fromEntries(files.map((f) => [f, historicalHash('mac-a-e/' + f, sha(text(join(here, f))))])))
 
 const root = mkdtempSync(join(tmpdir(), 'mac-a-e-'))
 try {

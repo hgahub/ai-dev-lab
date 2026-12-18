@@ -1,22 +1,18 @@
-# A Mac D pilot futtatója
+# Mac D pilot runner
 
-A [protokoll](protocol.md) három blokkja összesen 12 friss CLI-munkamenetet ír elő. A Python-rész csak a standard könyvtárat használja. Az eredeti Windows-archívumot a kód csak olvassa. A parancsok munkakönyvtára ez a könyvtár.
+Use the [v0.2 protocol](protocol.md) to compare one-shot and iterative changes for bulk selection and starring.
 
-## Mérési archívum
+## Archive
 
-- [Mac 004 – javított futtató](evidence/mac-d-004/SUMMARY.md) · [adatok](evidence/mac-d-004/results.json). Mind a 12 megoldás 25/25 csoportot teljesített. Mind a hat iteratív futás első fejlesztői próbája sikerült, így hibajavítási ciklust nem figyeltünk meg.
-- [Mac 003 – első sorozat](evidence/mac-d-003/SUMMARY.md) · [adatok](evidence/mac-d-003/results.json). A hat kontroll sikeres volt. A hat érvénytelen iteratív kimenethez nem tartozik külső teszteredmény.
-- [Windows – eredeti D, E és hibajavítás](../follow-up/SUMMARY.md). A Macen a D feladatot vizsgáltuk.
+- [Mac 004, corrected runner](evidence/mac-d-004/SUMMARY.md) · [Data](evidence/mac-d-004/results.json). All 12 outputs passed 25/25 groups. All six iterative attempts passed the first development check.
+- [Mac 003, initial series](evidence/mac-d-003/SUMMARY.md) · [Data](evidence/mac-d-003/results.json). Six controls passed. Six invalid iterative outputs have no external test results.
+- [Windows D, E and repair](../follow-up/SUMMARY.md). Only D was repeated on Mac.
 
-Az első két Mac-előellenőrzés a rendszerbetöltés, majd a nyílbillentyűs listaválasztás eltérését tárta fel. A buildprofil és a [billentyűs adapter](keyboard.mjs) javítása után indult a 003 sorozat. A 004-ben már a lent ismertetett MCP-javítás is szerepel.
+The first two preflights exposed system loading and arrow-key selection issues. The build profile and [keyboard adapter](keyboard.mjs) changed before collection. Each preflight.json covers two negative controls and six replays. Each environment.json records historical versions and hashes. The runner was untracked at the recorded base commit. Only hashes remain for the 003 runner. Documentation and archive checks evolved after 004.
 
-Az egyes sorozatokban a `preflight.json` a két negatív kontrollt és a hat visszajátszást tartalmazza. Az `environment.json` az akkori verziókat és lenyomatokat őrzi. A Git-azonosító az akkori alapcommit, a futtató még nem volt követésben. A 003 régi futtatójának csak a lenyomatai maradtak meg. A 004 után a dokumentáció és az archívum ellenőrzése bővült.
+To reconstruct a candidate, copy the corresponding [starting project](../follow-up/D/snapshots/) to an empty directory and overlay the contents of `runs/<run-id>/` from that series. V is vanilla-typescript, R is react-typescript. Public records omit command lines, local paths, absolute timestamps and Git working tree status. Keep private directories out of Git.
 
-A teljes forráshoz másold a [kiinduló projekt](../follow-up/D/snapshots/) megfelelő változatát egy üres munkakönyvtárba, majd másold rá a kiválasztott sorozat `runs/<azonosító>/` tartalmát. A V a vanilla-typescript, az R a react-typescript változat. A nyilvános kivonatból kimaradtak a parancssorok, a helyi útvonalak, az abszolút időbélyegek és a Git-munkakönyvtár állapota. A nyers helyi sorozatkönyvtárat ne tedd közzé.
-
-## Offline ellenőrzés
-
-Ezek a parancsok nem indítják el a Codexet, a Chrome-ot vagy az alkalmazás buildjét.
+## Offline verification
 
 ```sh
 python3 -B verify.py
@@ -25,77 +21,66 @@ node --check browser.mjs
 python3 -B runner.py plan
 ```
 
-A verify.py ellenőrzi a bemeneteket, a kimeneti lenyomatokat, a sorszámokat és a mentett teszteredményeket, majd újraszámolja az összesítéseket. Az egységtesztek mesterséges CLI-eseményeket és ideiglenes fájlokat használnak. A folyamatleállítást egy alvó Python-folyamaton, a helyi adapter eszközlistáját közvetlen stdio-kéréssel ellenőrzik. A promptteszt olvassa a befagyasztott forrást. Az éles CLI és a Mac böngészős környezet kompatibilitását ezek a tesztek nem igazolják.
+These commands do not start Codex, Chrome or an application build. The verifier checks inputs, output digests, line counts and saved tests and recomputes summaries. Unit tests use synthetic events.
 
-## A mérés előtt
+## Preparing an authorized run
 
-A további lépések a későbbi, engedélyezett méréshez tartoznak. Az előellenőrzés is futtatja a projektet. A runner nem telepít csomagot és nem jelentkeztet be.
+Use an Apple Silicon Mac, Python 3.11+, the [target toolchain](protocol.md#2-inputs-and-environment), local Chrome, sandbox-exec, a Node-compatible npm CLI on PATH and Codex CLI authenticated through ChatGPT. Install dependencies separately in both demos and lab from their lockfiles. The runner neither installs packages nor signs in.
 
-1. Apple Silicon Mac, Python 3.11+, a protokoll szerinti Node és npm, helyi Chrome, sandbox-exec és ChatGPT-vel hitelesített Codex CLI szükséges. A PATH-on az npm szabványos, Node-dal futtatható CLI-je legyen. A két demóban és a lab könyvtárban külön kell előkészíteni a függőségeket az eredeti lockfile-okkal. A [verziócélokat és a telepítési módot](protocol.md#2-bemenetek-és-környezet-rögzítése) előre rögzítettük.
-2. Válassz új, tartós, privát, repón kívüli sorozatkönyvtárat. A további példákban ugyanazt a SERIES változót használd. A környezet, az időzóna, a Git-állapot és a futtató változása megállítja a gyűjtést. A mérés előtt véglegesítsd a kódot és a protokollt.
-3. Dokumentáld a fiók egyezését azonosítók nélkül, a szolgáltatási szintet, a hálózatot, a tápellátást, az esetleges verzióeltéréseket és az elkülönítés vizsgálatát. Ezeket a futtató nem tudja önállóan igazolni. A megjegyzések helye az előellenőrzés után a sorozat könyvtárában egy külön notes.md fájl.
+Use a new private directory outside the repo. Keep SERIES, environment, time zone, Git state and runner stable. Record account continuity without identifiers, service tier, network, power, version deviations and isolation review separately.
 
-### Előellenőrzés modellhívás nélkül
+### Preflight without model calls
 
 ```sh
 SERIES="$HOME/ai-dev-lab-results/mac-d-005"
 python3 -B runner.py preflight --series "$SERIES"
 ```
 
-A preflight lekérdezi a helyi bejelentkezési állapotot és verziókat, ellenőrzi a manifesteket, a snapshotokat és a csomagfájlokat. A két negatív kontrollon és mind a hat Windows-megoldáson lefuttatja a végső és a fejlesztői próbát. Az eredmények és az environment.json lenyomata csak teljes siker esetén kerül a ready.json fájlba. Hiba esetén az adott könyvtár megmarad. A javítás után új sorozatazonosítót használj.
+This runs project code. It checks login status, versions, manifests, snapshots and package files. Both controls and all six Windows solutions receive development and final checks. Only a complete pass writes ready.json with results and the environment.json hash. Keep failures and use a new ID after a fix.
 
-### Elszigetelés és az iteratív mód
+### Isolation
 
-Az M a korábbi CLI-hívás egykaros változata. I-ben a CLI ugyanúgy csak olvasható módban, shell nélkül indul. A saját projektet egyetlen, helyi, stdio alapú MCP-adapter kezeli. Ez a protokoll külső MCP-kapcsolatokat kizáró szabályának technikai pontosítása. Az adapter új folyamat, nem hálózati szolgáltatás. Három művelete van.
+M runs a single arm of the historical command. I also starts read-only with no shell. A local stdio MCP adapter exposes three operations on its own project.
 
-- A `read` csak a bemeneti térkép és az új alkalmazásfájlok tartalmát adja vissza.
-- Az `edit` egyetlen pontos szövegegyezést cserél, vagy üres keresőszöveggel új fájlt készít az engedélyezett útvonalakon.
-- A `dev-check` tiszta másolatban futtatja a típusellenőrzést, a buildet és a Pine trails próbát. Agenttől származó parancsot nem fogad el. A végső csomagokat csak a külső értékelési mód importálja.
+- read returns supplied files and newly created application files.
+- edit replaces one unique exact match or creates a permitted file with an empty search string.
+- dev-check runs type checking, build and the Pine trails smoke test in a clean copy. It accepts no agent commands. Final suites remain external.
 
-A fejlesztői próbánál a másolás és a gyermekfolyamatok ideje is része az agent időkeretének. A build macOS sandbox-profilt kap, a Playwright-környezet csak helyi HTTP-kéréseket enged tovább. A kód nem virtuális gép. A CLI-be épített további eszközök, globális utasítások, hálózati és fájlhozzáférési korlátok tényleges működését a helyi telepítésen külön ellenőrizni kell. Az izolációs kapcsoló ennek megtörténtét nyugtázza. Ha az adapter nem működik a választott CLI-vel, ne engedélyezz általános shellt helyette.
+Copying and child processes consume the time budget. Builds use a macOS sandbox profile and Playwright allows local HTTP only. Check actual CLI tools, global instructions, network access and file access on the installation before acknowledging isolation. Do not substitute a general shell if the adapter fails.
 
-### Modellhívással járó gyűjtés
-
-A runner.py parancsai közül csak a `collect` és a `resume` indíthat modellhívásokat. Mindkét kapcsoló és a sikeres előellenőrzés szükséges. A collect egymás után az egész sorozatot elindítja.
+### Collection with model calls
 
 ```sh
 python3 -B runner.py collect --series "$SERIES" --allow-model-calls --isolation-reviewed
 ```
 
-Igazolt infrastruktúrahiba után ugyanebben a parancsban a `collect` helyére `resume` kerül. A már megkezdett cellát sosem generálja újra. A megszakadt cella megmarad, a hiányos eredményt külön jelöli. A visszatérő CLI-hiba után a sorozat szünetel. A 300 másodperces időtúllépés feladathibának számít.
+Only collect and resume in runner.py can call the model. Both switches and successful preflight are required. Collection runs in sequence. After confirmed infrastructure failure, substitute resume for collect. Started cells are never regenerated. Interrupted cells remain incomplete. Recurring CLI failures suspend collection. The 300 s deadline counts as a task failure.
 
-### Külső értékelés és összesítés
+### External evaluation
 
-Az értékelés előtt tekintsd át a lezárt forrásváltozásokat módosítás nélkül. A kód mind a 12 eredménysort megköveteli. Az evaluate kizárólag érvényes, azonos hash-ű kimeneteket vizsgál. Egy már mentett értékelést nem ír felül. Értékelőhiba után ugyanazzal a paranccsal lehet folytatni. A report hiányos sorozatot is olvas, a JSON-t a standard kimenetre írja.
+Inspect the sealed source changes without editing them. All 12 rows must exist. Only valid outputs with matching hashes are evaluated.
 
 ```sh
 python3 -B runner.py evaluate --series "$SERIES"
 python3 -B runner.py report --series "$SERIES"
 ```
 
-Az egyedi sorokban a `returned` a sikeres kimenetátvétel állapota. A funkcionális sikert az `evaluation.pass` jelzi. A `null` hiányzó adat. A `paired` szakasz három pozíciója a három blokkot jelöli. A különbségek csak mindkét oldalon sikeres párokra, a négytagú különbség csak teljesen sikeres blokkokra vonatkozik. A Windows D adatai külön szerepelnek.
+The returned status confirms receipt. Functional success is evaluation.pass. Null means missing. Paired entries correspond to three blocks. Keep source changes and local paths private. The runner does not publish or save the raw CLI stream. Treat unreported provider details as unknown.
 
-Az eredménykönyvtárban forrásváltozások és helyi elérési utak is lehetnek. A futtató nem publikál, és nem ment nyers CLI-eseményfolyamot. A szolgáltató modellrevíziója, a nem közölt tokenmezők és az időtúllépéskor elvesző használati adatok ismeretlenek maradnak.
+## Adapter diagnosis after series 003
 
-## Az iteratív kapcsolat ellenőrzése a v0.2 sorozat után
+Use a fresh directory and preflight for the corrected runner. CLI 0.177.3 rejected read before dispatch because noninteractive exec could not request approval. It still exited 0. Setting approval_policy="never" alone also rejected the operation. The fix sets approval_mode="approve" individually for project read, edit and dev-check and limits enabled_tools to those names for I only. The shell remains disabled and the CLI sandbox read-only. Windows and M are unchanged.
 
-A mac-d-003 sorozat eredményei az eredeti futtatóhoz tartoznak. Az új kód eltérő lenyomata miatt egy következő mérés új könyvtárat és előellenőrzést igényel. A korábbi eredményeket ne írd át.
-
-A Codex CLI 0.177.3 az eredeti beállításokkal a helyi read hívást még a továbbítás előtt elutasította. A nem interaktív exec nem tudott emberi jóváhagyást kérni. A folyamat 0 kóddal zárult. Az explicit approval_policy="never" önmagában szintén elutasította a jóváhagyást igénylő műveletet. A javítás a project adapter read, edit és dev-check műveleteire külön-külön állítja be az approval_mode="approve" értéket. Az enabled_tools ugyanerre a három névre szűkít. A beállítás csak az adott I folyamatra vonatkozik. A shell letiltva marad, a CLI sandbox csak olvasható. A Windows és az M kontroll parancsa változatlan.
-
-### Elkülönített próba
-
-Az alábbi parancs egy valódi Codex-munkamenetet indít. A korábbi sikeres Windows D első natív megoldásának ideiglenes másolatát használja, külön src/probe.ts fájllal. A modell feladata a próbafájl olvasása, egy jelölő cseréje és a dev-check meghívása. A teszt ellenőrzi a sorrendet, a pontos fájlkülönbséget és a végső forrás ellenőrzését. Nem fogad el sorozatkönyvtárat, nem indítja a D feladatot, és nem ír a mérési archívumba.
+### Isolated integration check
 
 ```sh
 python3 -B integration.py --allow-model-call
 ```
 
-A 2026. december 16-i izolált próbán a CLI és az adapter is sorban egy read, egy edit és egy dev-check műveletet rögzített. A fejlesztői próba sikerült. Csak a próbafájl egy sora változott. Ez a kapcsolat működését ellenőrzi, a D feladat önálló megoldását nem.
+This starts a real Codex session on a temporary copy of the first successful vanilla Windows D solution with a separate src/probe.ts. On December 16, 2026 both logs showed read, edit and dev-check in order. Only one probe line changed and the check passed. This tests connectivity, not independent task completion.
 
-### Diagnosztika
+### Diagnostics
 
-- A result.json cli mezője az eseménytípusokat, a hívások állapotát, az osztályozott hibákat és a hibás JSON-sorok számát rögzíti. A nyers válasz, az eszközargumentumok és a hibaüzenetek nem kerülnek bele.
-- Az adapter mezőben a started, initialize, tools/list és tools/call események időpontja látszik. A tools.events mező a befejezett műveletek eredményét és az esetleges hibakódot mutatja.
-- Az approval-unavailable és approval-denied a CLI jóváhagyási hibáját jelzi. Az adapter-discovery a hiányzó inicializálásra vagy eszközlistára, a no-adapter-calls az üres hívásnaplóra, az incomplete-adapter-call befejezetlen hívásra utal. Ezek infrastruktúrahibaként megállítják a gyűjtést akkor is, ha a CLI 0 kóddal lép ki.
-- A v0.2 futtatója több elutasítási okot közös invalid-output állapotba vont össze, és nem tárolta a CLI eszközhibáit. A reprodukált jóváhagyási hiba megmagyarázza az üres adapternaplót, de a hat korábbi kimenet pontos elutasítási ága utólag nem bizonyítható.
+The cli field in result.json records event types, call status, classified errors and malformed JSON counts. It excludes raw replies, tool arguments and error text. Adapter events include started, initialize, tools/list and tools/call timestamps. tools.events records completed operations and error codes.
+
+The runner stops on approval-unavailable, approval-denied, adapter-discovery (missing initialization or listing), no-adapter-calls or incomplete-adapter-call even with exit code 0. The earlier runner combined multiple rejection paths into invalid-output and lacked CLI tool error details. The reproduced approval failure explains an empty adapter log but cannot establish the exact historical path for every attempt.

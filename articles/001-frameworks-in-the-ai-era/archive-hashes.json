@@ -1,0 +1,65 @@
+{
+  "revision": "3b3baa7650f78b376d2ab337f479ba141119b8f2",
+  "files": {
+    "mac-a-e/evidence/mac-a-e-002/SUMMARY.md": {
+      "original": "b48c0c73abc08ae08855ee67177857701a5d9ed11a598a14799cacc5c6d1f976",
+      "english": "f63c0ba706f6b811beab1a5f5738e41924c6de8535cf18ff122231e41676ca7c"
+    },
+    "mac-a-e/evidence/mac-a-e-002/comparison.svg": {
+      "original": "5d27bec54f72ea717c2fdaefabcff1a580b5e240311e40eecb75b5f8820cb90f",
+      "english": "db3c9c8cdb80a87f57d24a44cc1fc867a11352abd33a8cdb5640a9b7b4c30c1f"
+    },
+    "mac-a-e/protocol.md": {
+      "original": "d361ed920f61131c669da5b1674416b8c77f03b51cb7c02257e2c938d5157ecc",
+      "english": "f1afed7a25facfc6209430741ed6d05071d9b4ff4bcf7f1f97594a06c318a583"
+    },
+    "mac-a-e/report.mjs": {
+      "original": "48f72dc1f9037964c4814e3965e7fc7e126e939d0d739413f3601926265d9949",
+      "english": "6ac063b577d8d48ed0174e2812c013e5254973f1806ff3a8561129e22d858f71"
+    },
+    "mac-a-e/runner.mjs": {
+      "original": "60993ece405d303f8c6bf5a5fac81541ce800c1766d6d12f7595629be34ceff7",
+      "english": "11b33f4d6d99730740c1b5c786b3fd2b5fd76f13c4a8de486f90fd39e31ba93a"
+    },
+    "mac-a-e/test.mjs": {
+      "original": "ff629c9b4d6bc5b3c7ade86f34785c641306e955fb3a93af6ec80c0efb3e390a",
+      "english": "a96da7400b778a050ce5d73df3909b0a333e5be8e5fd2719b7d229d31575c3b0"
+    },
+    "mac-a-e/verify-evidence.mjs": {
+      "original": "48d74aeb8afe7d624b5a3b0dc44726204dbc2de50ec4ebb5cd292806620de541",
+      "english": "64cc9bca8fd8d1c4e9ce708db12b7babb5620a544e8472fede096097cc56a80a"
+    },
+    "mac-user-impact/evidence/mac-user-impact-003/SUMMARY.md": {
+      "original": "1926e255b3b4e950d745455293cea3ed522b210d1a357a8c0276b88d50f4889d",
+      "english": "244556ea2caff6450f69a4b24b3256a69c52a7acd76f7143f010f4ad32673fbc"
+    },
+    "mac-user-impact/evidence/mac-user-impact-003/comparison.svg": {
+      "original": "fbf9b5457fb564833c9f18c672fc4c671cb1d0b013444710b206200231d1d5c1",
+      "english": "d1e4f6a29d053c781c5c9ab1779474541026a764f3c64b426cfce9bc2bb60bee"
+    },
+    "mac-user-impact/evidence/verify.mjs": {
+      "original": "bda5cebd4cd895e4b412cdfafc6ea7ca48b2c7557c94021765c6c82f4c61ea40",
+      "english": "a605d989b11fd2a4084634d5223c67920811135ce59b326ba824138b7aa92fac"
+    },
+    "mac-user-impact/protocol.md": {
+      "original": "9f0d1f52f030cecb3e1a904909267b8b70c6dac9ccf0e52d1809be8abe976b89",
+      "english": "751d6ac5218a7b04f0b9decd7517ce880269653f61ccd816ce3b459f7cc566c9"
+    },
+    "mac-user-impact/recovery/continue.mjs": {
+      "original": "5f88e24c511ac7864d85ecbc1f1c9b9b16387453d95b5ec1f2565abecc194e5f",
+      "english": "d2a21debcbbd1461621f8a15684cfc67aae9b4967a3bfa10c13a92365f8ba770"
+    },
+    "mac-user-impact/recovery/supplement.mjs": {
+      "original": "09d34b5d9df71f5545c790b0d675a55c55d6fbc52557a4193325719d8240c12d",
+      "english": "edb1fef5dfad9610410c8d07f4467b557d40462cef52c7be7eb876ec56899a4c"
+    },
+    "mac-user-impact/report.mjs": {
+      "original": "79dd6c32dd65013a7c6fd1503b50476717a4da67190ecf1564d06f89b3dc6968",
+      "english": "0aa0cd7e80d7bae20aa0dfce0792aa2ff4e29df7bbe305926dce15676157f1fb"
+    },
+    "mac-user-impact/runner.mjs": {
+      "original": "7729705c59405039f8cfcbdd12838d906203da04a82d2e202dcdab3781dd8f0e",
+      "english": "818da854f955f5035b3e6c10006b31fc0d6aa6640809e3fe8d094e2dead72d03"
+    }
+  }
+}

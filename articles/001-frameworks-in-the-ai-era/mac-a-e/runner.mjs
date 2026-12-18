@@ -1,3 +1,4 @@
+import { historicalCode, checkReport } from '../archive-hashes.mjs'
 import assert from 'node:assert/strict'
 import { createHash } from 'node:crypto'
 import { execFileSync, spawn } from 'node:child_process'
@@ -262,11 +263,12 @@ async function main() {
   }
   if (action === 'verify') {
     validateSources(Object.keys(projects))
-    assert.deepEqual(code(), records.code)
+    if (records.code['protocol.md'] === code()['protocol.md']) assert.deepEqual(code(), records.code)
+    else assert.deepEqual(historicalCode('mac-a-e', code()), records.code)
     const result = verify(records, fixture)
     assert.deepEqual(result, json(join(dir, 'summary.json')))
-    assert.equal(chart(result), text(join(dir, 'comparison.svg')))
-    assert.equal(render(result), text(join(dir, 'SUMMARY.md')))
+    checkReport('mac-a-e/evidence/mac-a-e-002/comparison.svg', text(join(dir, 'comparison.svg')), chart(result))
+    checkReport('mac-a-e/evidence/mac-a-e-002/SUMMARY.md', text(join(dir, 'SUMMARY.md')), render(result))
     console.log('Verified source, builds, browser records and reports.')
     return
   }

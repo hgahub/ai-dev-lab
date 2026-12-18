@@ -1,70 +1,34 @@
-# D, E és célzott hibajavítás · mérési jegyzőkönyv
+# D, E and targeted repair · Windows measurement record
 
-2026. december 16. A kilenc páros próbában mind a 18 megoldás elsőre teljesítette
-a typechecket, a production buildet és az összes alkalmazandó böngészős ellenőrzést.
-Nem volt kifutott vagy kézzel javított kimenet. A negatív kontrollok külön szerepelnek.
+December 16, 2026. All 18 solutions across nine pairs passed type checking, production build and all applicable browser checks on their first evaluation. No timeouts or manual repairs. Negative controls are separate.
 
-## Mediánok három futásból
+## Medians across three runs
 
-| Feladat | Változat | Siker | CLI idő (s) | Fájl | Hozzáadott és törölt sor együtt | Bemeneti token | Kimeneti token |
+| Task | Stack | Passed | CLI time (s) | Files | Added + deleted lines | Input tokens | Output tokens |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| D | Vanilla | 3/3 | 74,610 | 3 | 117 | 16 969 | 3 427 |
-| D | React | 3/3 | 61,985 | 2 | 89 | 16 911 | 2 859 |
-| E | Vanilla | 3/3 | 98,404 | 3 | 146 | 18 015 | 4 730 |
-| E | React | 3/3 | 99,563 | 4 | 140 | 17 819 | 4 800 |
-| Javítás | Vanilla | 3/3 | 15,698 | 1 | 2 | 19 189 | 595 |
-| Javítás | React | 3/3 | 20,474 | 1 | 2 | 18 790 | 844 |
+| D | Vanilla | 3/3 | 74.610 | 3 | 117 | 16,969 | 3,427 |
+| D | React | 3/3 | 61.985 | 2 | 89 | 16,911 | 2,859 |
+| E | Vanilla | 3/3 | 98.404 | 3 | 146 | 18,015 | 4,730 |
+| E | React | 3/3 | 99.563 | 4 | 140 | 17,819 | 4,800 |
+| Repair | Vanilla | 3/3 | 15.698 | 1 | 2 | 19,189 | 595 |
+| Repair | React | 3/3 | 20.474 | 1 | 2 | 18,790 | 844 |
 
-A [teljes táblázat](table.json) a hat kontrollt, a 18 egyedi futást, a hozzáadott és
-törölt sorokat, a gyorsítótárazott tokeneket és a mediánokat is tartalmazza.
+The [complete table](table.json) includes six controls, 18 individual attempts, additions, deletions, cached tokens and medians.
 
-## Ellenőrzések és értelmezés
+## Checks and interpretation
 
-**D – Többszörös kijelölés és csoportos csillagozás.** A két C kontroll teljesítette
-a B és C teszteket, a kijelölés hiányát mindkettőn észlelte az új teszt.
-Mind a hat kimenet 14 B, 7 C és 4 D csoportot teljesített, összesen 25-öt.
-A szűréssel elrejtett kijelöléseket, a rendezést, a mentett nézeteket, az előzményeket
-és az újratöltéskor törlődő kijelölést is vizsgáltuk. A React mindhárom párban
-rövidebb idővel, kisebb módosítással és kevesebb kimeneti tokennel járt.
+**D · Multiple selection and bulk starring.** Both C controls passed B and C. The new check detected the missing selection feature in both. All six candidates passed 14 B, seven C and four D groups (25 total). Checks included selections hidden by filters, sorting, saved views, history and clearing selection on reload. React took less CLI time, changed fewer lines and used fewer output tokens in all three pairs.
 
-**E – Címszerkesztés.** Mindkét kontrollon hiányzott a szerkesztés. A hat megoldás
-teljesítette a korábbi 25, az 5 új és a hibabeültetés előtti 3 URL-ellenőrzést.
-A teszt ellenőrizte a névütközést, az üres címet, a megszakítást, a tárolási hiba
-utáni újrapróbálkozást, a rendezést, a keresést, a csillag megőrzését, az egylépéses
-visszavonást és az újratöltést. A React diffje mindhárom párban kisebb volt.
-A Vanilla az első két párban, a React a harmadikban volt gyorsabb.
-Az E harmadik Vanilla-futásában a CLI 11 136 gyorsítótárazott bemeneti tokent jelzett.
-A többi 17 futásban nullát. A mérésben mindegyiket megtartottuk.
+**E · Title editing.** Neither control supported editing. All six solutions passed the previous 25 groups, five new ones and three healthy URL checks before fault injection. Checks covered duplicate and empty titles, cancellation, retry after storage failure, sorting, search, retaining stars, single-step undo and reload. React had a smaller diff in all three pairs. Vanilla finished sooner in pairs 1 and 2, React in pair 3. The CLI reported 11,136 cached input tokens for vanilla E3 and zero in the other 17 attempts. We retained all runs.
 
-**Javítás – Elvesző rendezés.** A hibátlan első E-pár külön másolataiban az
-src/io.ts olvasáskor a sort helyett az order paramétert kérte. A modell csak a tünetet
-és az elvárt működést kapta meg a hibás forrással. A régi C-teszt negyedik csoportja
-és a célzott újratöltési próba mindkét kontrollon hibát jelzett. A B, D és E suite
-zöld maradt. Mind a hat javítás 33/33 csoportot teljesített. Kizárólag az src/io.ts
-változott, minden esetben egy sor cseréjével. A fájlok tartalma LF-normalizálás után
-megegyezett a hibátlan E-változatéval. A teljes visszaküldött fájl hossza a Vanilla
-ágon 2 025, Reactnél 2 848 karakter volt. A tokenkülönbséget a válaszformátum és
-a fájlméret is befolyásolja. A hibakeresés önálló idejét nem mértük.
+**Repair · Lost sort order.** In separate copies of the first healthy E pair, src/io.ts read order instead of sort. The model received the faulty source, symptom and expected behavior. Both controls failed C group 4 and the targeted reload check. B, D and E still passed. All six repairs passed 33/33 groups and replaced a single line in src/io.ts. After LF normalization the files matched the healthy E versions. The complete returned files contained 2,025 characters for vanilla and 2,848 for React. File length and response format affect token counts. We did not isolate diagnosis time.
 
-## Módszer és korlátok
+## Method and limitations
 
-Az első mindkét oldalon sikeres pár adta a következő fázis bemenetét, mindenhol
-az első pár. Az ismétlések az adott fázis azonos forrásából indultak. A három pár
-egy-egy megvalósítási útvonalat vizsgál. Egyetlen mesterséges, a felület közös
-URL-kezelését érintő hiba alapján a két megközelítés általános javíthatósága nem ítélhető meg.
+Each stage used the first pair to pass on both sides, always pair 1. Repetitions shared each stage’s starting source. One seeded fault in common URL handling cannot establish general repairability.
 
-Codex CLI 0.175.0, GPT-6.3 Astra Medium, ChatGPT-belépés, 300 másodperc karonként.
-Mind a 18 friss folyamat kizárólag saját forrást és azonos fázisfeladatot kapott.
-A CLI eseményei mindegyiknél egyetlen szöveges választ jeleztek. Nem történt
-eszközhívás vagy tesztvisszacsatolás. Az elkülönítés a bemenetre, munkamenetre
-és eszközhasználatra vonatkozott. Az idő a CLI indításától a kilépésig tartott,
-a külső ellenőrzések idejét kizártuk. A változott fájlokat teljes egészében kellett
-visszaadni. A sorszámok fizikai sorok, az üres sorokat is beleértve.
-Az egyszeri generálás költségéből nem becsültünk pénzbeli vagy teljes fejlesztési költséget.
+Codex CLI 0.175.0, GPT-6.3 Astra Medium, ChatGPT sign-in, 300 seconds per arm. Each fresh process received its own source and the shared stage task. All 18 event logs showed one text response without tools or test feedback. Isolation covered inputs, sessions and tool use. CLI time includes startup through exit and excludes external evaluation. Responses contained entire changed files. Physical additions and deletions include blanks. These measurements do not estimate monetary or total development costs.
 
-Windows x64, Node 26.13.1, npm 11.20.0, Python 3.15.2, Chrome 158.0.8127.89.
-A kontrollokat és jelölteket azonos, előtelepített függőségek külön másolataival vizsgáltuk.
+Windows x64, Node 26.13.1, npm 11.20.0, Python 3.15.2, Chrome 158.0.8127.89. Controls and candidates used separate copies of identical preinstalled dependencies.
 
-[Reprodukció](README.md) · [Protokoll](protocol.md) · [Rögzített hash-ek](frozen.json) ·
-[Tesztek](checks.mjs) · [D eredmények](D/results/) · [E eredmények](E/results/) ·
-[Javítás eredményei](fix/results/)
+[Reproduction](README.md) · [Protocol](protocol.md) · [Frozen hashes](frozen.json) · [Checks](checks.mjs) · [D results](D/results/) · [E results](E/results/) · [Repair results](fix/results/)

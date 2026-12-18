@@ -1,111 +1,89 @@
-# D a Macen – egyszeri generálás és iteratív fejlesztés
+# Mac D · One-shot generation and iterative development
 
-**Mac D, v0.2.** Az eredeti v0.1 előellenőrzésekor a macOS Chrome 159 fej nélküli módban a natív listákon nem váltott opciót az ArrowDown hatására. A v0.2 külön mérési sorozat. A [Mac billentyűkezelése](keyboard.mjs) a B tesztben a két lefelé nyíl helyett a W billentyűvel választja ki a Water opciót. A C tesztben a lefelé nyíl helyett T választja ki az első Title opciót, a Home és lefelé nyíl helyett H hívja vissza a Hiking nézetet. A fókusz, a billentyűs használat és az összes eredményellenőrzés megmarad. A nyílbillentyűk működését a Mac-sorozat nem igazolja. A D teszt változatlan. Az M és I kar ugyanazt a helyi tesztverziót kapja a végső értékeléskor. Az alábbi sorrend és keretek előzetes döntések. A Windows eredményeit a tervezéskor már ismertük.
+**v0.2.** In v0.1 preflight, headless Chrome 159 on macOS did not change native selections on ArrowDown. This separate series uses a [keyboard adapter](keyboard.mjs). In B, W selects Water instead of two down arrows. In C, T selects the first Title option and H recalls Hiking instead of ArrowDown and Home plus ArrowDown, respectively. Focus, keyboard operation and outcome checks remain. Arrow-key behavior on Mac remains unverified. D is unchanged. Both modes use identical local final tests. We knew the Windows results before fixing this design.
 
-## 1. Mit lehet megtudni a kísérletből?
+## 1. Questions
 
-A Field notes alkalmazásban több jegyzetet kell kijelölni és egyszerre megcsillagozni. A kiindulópont mindkét változatban a mentett nézeteket már támogató C állapot. A natív TypeScript jele V, a React + TypeScript jele R.
+Add multi-selection and bulk starring to the two Field notes C implementations with saved views. V means vanilla TypeScript and R means React + TypeScript.
 
-| Kérdés | Összevetés | Értelmezés |
-| --- | --- | --- |
-| Melyik változat teljesíti gyakrabban a feladatot iteratív munkával azonos időkeretben? | I-R és I-V, blokkon belül | Elsődleges összevetés. Siker esetén a ráfordítást is vizsgáljuk. |
-| Mi változik a munkamód váltásával? | I és M ugyanazon a Macen, változatonként | Az eszközök, a visszajelzés, a fájlszerkesztés és a válaszforma együttes hatását vizsgáljuk. |
-| Mennyire ismételhető meg a korábbi megfigyelés? | M és a történeti Windows D, azaz W | Leíró összevetés. A platform, a kliens, az időpont és a szolgáltatás változása összefonódhat. |
+1. Primary comparison within each block: which iterative arm succeeds more often under the same time limit? Compare effort on successes.
+2. Compare iterative work (I, one session with tools and possible repairs) with the one-shot control (M) for each stack on Mac. This bundles tools, feedback, editing and response format.
+3. Compare M descriptively with [six Windows attempts](../follow-up/SUMMARY.md) (W). Platform, client, time and service effects overlap. W versus I cannot isolate iteration.
 
-**M** az eredeti egyszeri generálás helyi kontrollja. **I** egyetlen, eszközökkel dolgozó munkamenet, amelyen belül többször lehet javítani. **W** a [korábban rögzített hat D futás](../follow-up/SUMMARY.md). W és I közvetlen különbségéből nem becsüljük az iteráció hatását.
+Three blocks explore variability and failures on a single task, model configuration and two related C implementations. Repetitions share ancestry. Universal success cannot establish equivalence.
 
-Az eredmény két konkrét C implementációra, egy feladatra és egy modellbeállításra vonatkozik. A közös előzmény miatt az ismétlések nem független projektek. A három blokk célja a szóródás és a hibamódok feltárása. Ha mindenki átmegy, a sikeresség nem különbözteti meg a változatokat. Ez önmagában nem igazolja az egyenértékűséget.
+## 2. Inputs and environment
 
-## 2. Bemenetek és környezet rögzítése
+Use commit e020531a0d26398f3d18862e8440967236a760bd. For every run, freshly copy the first successful C pair from the [D snapshots](../follow-up/D/snapshots/) according to the [manifest](../follow-up/D/manifest.json). Never start from a D solution or a prior run. Check the entire file list and SHA-256 after CRLF to LF normalization and validate the [frozen files](../follow-up/frozen.json). Keep archives read-only. Version and hash the runner, exact prompts, development check, evaluator and protocol separately. Record Git state and commands at launch.
 
-1. A történeti referencia a `e020531a0d26398f3d18862e8440967236a760bd` commit. A [D manifest](../follow-up/D/manifest.json) szerinti [két snapshot](../follow-up/D/snapshots/) a C első sikeres párja. Minden futás új másolatból indul. Tilos korábbi D megoldásból vagy az előző futásból indulni.
-2. Ellenőrizni kell a teljes fájllistát és a szövegek SHA-256 értékét az eredeti CRLF → LF szabállyal, továbbá a [befagyasztott állományokat](../follow-up/frozen.json). Az eredeti archívum csak olvasható. A saját futtató, a két pontos prompt, a fejlesztői próba, a kiértékelő és ez a terv külön verziót és hash-jegyzéket kap. A mérés kezdetén rögzítjük a Git-állapotot és a tényleges parancsokat.
-3. Cél a Windows-verziók egyeztetése, ahol lehetséges. Node 26.13.1, npm 11.20.0, Python 3.15.2, Chrome 158.0.8127.89, Codex CLI 0.175.0. A Macen engedélyezett eltéréseket még az első modellhívás előtt tételesen fel kell írni. Mind a 12 futás ugyanazt a helyi eszközkészletet használja. Ha közben verzió vált, a sorozat megszakad, a részeredmények külön maradnak.
-4. Ugyanaz a ChatGPT-fiók a Mac két módjához, `gpt-6.3-astra`, `medium`, azonos szolgáltatási szint, API-kulcs és modellhelyettesítés nélkül. A kért és a visszaigazolt modellazonosító külön mező. Ha a szolgáltatói revízió nem látható, ismeretlenként szerepel. A modellnév egyezése nem garantál azonos háttérverziót.
-5. Rögzítendő a macOS buildje, CPU, architektúra, memória, tápellátás, időzóna, nyelv, böngészőverzió, Playwright-verzió és a lockfile-ok hash-e. A teljes sorozat hálózati tápegységről, azonos hálózaton, párhuzamos build vagy más modellfuttatás nélkül menjen.
-6. A [lab](../../lab/package.json) és mindkét demó függőségei az eredeti lockfile-okból, a Macen készüljenek az eredeti `npm ci --ignore-scripts --no-audit --no-fund` beállítással. Ellenőrizni kell, hogy a demók és a megfelelő snapshot csomagfájljai egyeznek. Minden futás külön előtelepített másolatot kap. A fordítási gyorsítótár, a dist, a böngészőprofil és az ideiglenes fájlok nem öröklődhetnek. A rendszer és a szolgáltató gyorsítótára nem feltétlenül üríthető.
+Target Windows versions where possible (Node 26.13.1, npm 11.20.0, Python 3.15.2, Chrome 158.0.8127.89, Codex CLI 0.175.0). Document Mac differences before the first call. Stop on any version change across the 12 trials and retain partial results separately. Use the same ChatGPT account and tier, gpt-6.3-astra medium, without API keys or substitution. Record requested and confirmed model separately. An unseen backend revision is unknown even with matching names.
 
-## 3. Indítási feltételek a későbbi méréshez
+Record macOS build, CPU, architecture, RAM, AC power, time zone, locale, browser, Playwright and lockfile hashes. Use one network without concurrent builds or model runs. Prepare [lab](../../lab/package.json) and both demos from their original lockfiles on Mac using `npm ci --ignore-scripts --no-audit --no-fund`. Verify demo package files against snapshots. Give each run separate preinstalled copies without inherited compiler cache, dist, browser profile or temp files. OS and provider caches may persist.
 
-A következő próbák a későbbi mérés előkészítéséhez tartoznak. Modellhívás előtt, elkülönített másolatokon kell végrehajtani őket.
+## 3. Preflight before model calls
 
-| Próba | Elvárt eredmény |
-| --- | --- |
-| Két változatlan C alapállapot | Sikeres típusellenőrzés, build, 14 B és 7 C csoport. A D próba mindkét oldalon a hiányzó kijelölésnél áll meg (`missing selection`). |
-| Mind a hat archivált Windows D megoldás visszajátszása | Mindegyiknél sikeres típusellenőrzés, build és 25/25 csoport. Az eredeti idő- és tokenadatokat nem írjuk át. |
-| Fejlesztői próba | Mindkét C állapotban a kijelölés hiányát jelzi, mind a hat D megoldással sikeres. Nem importálja a végső teszteket. |
-| Futtatási és adatgyűjtési próba mesterséges eseményekkel | Az időtúllépés leállítja a teljes folyamatfát. A hibás kimenet, hiányzó tokenadat, ismételt összesítő és több kör helyesen kerül a naplóba. |
-| Elkülönítés ellenőrzése | Az agent csak a saját projektet és az engedélyezett eszközöket éri el. A tesztarchívum, korábbi válaszok, másik változat és hitelesítő adatok nem olvashatók. |
+Use isolated copies. Stop on any discrepancy.
 
-Bármely eltérésnél megállunk. Külön ellenőrizendő a Chrome fókusz- és Tab-viselkedése, a fájlelérés és a natív csomagok működése. Az elfogadási feltételeket nem lazítjuk a Mac kedvéért. A környezeti javítást dokumentálni kell, majd az összes indítási próbát megismételni. Ha az eredeti tesztet módosítani kell, az új változat külön protokollt igényel. A sikeres visszajátszás csak az értékelés hordozhatóságát támasztja alá.
+- Both unchanged C controls must pass type checking, build, 14 B and seven C groups and fail D with missing selection.
+- Replay all six Windows D outputs. Require successful type checking, build and 25/25 groups. Preserve historical timing and tokens.
+- The independent development check must detect missing selection on both controls and pass all six D outputs.
+- Synthetic events must cover process-tree timeout, invalid output, missing usage, duplicate summaries and multiple turns.
+- Verify that the agent can only reach its project and approved tools. Keep test archives, earlier outputs, peer code and credentials inaccessible.
 
-## 4. Futási sorrend és keret
+Check focus, Tab behavior, file access and native packages. Document environment fixes and rerun every gate. Changing a test requires a separate protocol. Successful replay establishes evaluator portability only.
 
-Három időblokk, blokkonként négy egymást követő, friss CLI-folyamat. Egy cella egy próbálkozás. Nincs párhuzamosítás, eredményfüggő sorrendváltás vagy korai lezárás jó eredmény miatt.
+## 4. Order and budget
 
-| Blokk | 1. | 2. | 3. | 4. |
+| Block | 1. | 2. | 3. | 4. |
 | --- | --- | --- | --- | --- |
 | 1 | M-V | I-R | M-R | I-V |
 | 2 | I-V | M-R | I-R | M-V |
 | 3 | I-R | M-V | I-V | M-R |
 
-Az első két blokk egymás fordítottja. M-ben a V/R sorrend megegyezik a történeti párokéval, I-ben fordított. Mindegyik cella három különböző pozícióba kerül. Három blokkal marad sorrendhatás. A blokkok sorszáma nem párosítja a Windows- és Mac-futásokat.
+Run four fresh CLI processes sequentially per block. One attempt per cell. No concurrency, outcome-dependent reordering or early success stop. The first two blocks reverse one another. M follows historical V/R order and I reverses it. Each cell occupies three positions. Residual order effects remain. Block indices do not pair platforms.
 
-- **300 másodperc próbálkozásonként**, ahogy W-ben. A 12 CLI-folyamat összes kerete legfeljebb 60 perc, az előkészítés és a külső értékelés ezen felül történik. Az órát a folyamat indítása előtt indítjuk monoton időforrással, kilépéskor megállítjuk. A szolgáltatói várakozás és I-ben a helyi fejlesztői ellenőrzés beleszámít.
-- **Nincs külön tokenplafon.** W-ben sem volt ilyen. A többkörös összesítés késhet, így egy utólagos határ szelektíven kizárhatná a hosszabb futásokat. Azonos időkeret mellett mérjük a tényleges felhasználást. Ez nem azonos tokenszámú kísérlet.
-- Az első szabályos CLI-befejezés lezárja a próbát. A fennmaradó idő nem vihető át. Nincs emberi tanács, utólagos javítás vagy új munkamenet. A végső értékelést a 12 kimenet lezárása után, a fenti sorrendben végezzük. Az eredmények addig nem kerülnek vissza az agenthez vagy a következő promptba.
+Allow 300 s per attempt, at most 60 minutes of CLI time. Time monotonically from just before launch to exit, including provider latency and I development checks. Exclude preparation and external evaluation. As in W, do not cap tokens. Late multi-turn totals could selectively exclude longer runs. Report actual usage. The first normal completion ends the attempt. No budget transfers, advice, manual repairs or replacement sessions. Seal all 12 outputs before evaluating in order. Keep results out of later prompts.
 
-## 5. Pontosan mit kap a modell?
+## 5. Model inputs
 
-Mindkét mód friss, ideiglenes munkamenetből indul, személyes konfiguráció, memória, projektutasítások, pluginok, külső alkalmazások, MCP-kiszolgálók, webkeresés és további agentek nélkül. Csak a CLI modellkapcsolata igényel külső hálózatot. A munkafolyamatok nem kapnak hálózati hozzáférést a helyi tesztkörnyezeten kívül. A munkakönyvtár legyen a repón kívül. Az írási korlát önmagában nem biztosít olvasási elkülönítést.
+Use fresh temporary sessions outside the repo. Exclude personal configuration, memory, project instructions, plugins, external apps, other MCP servers, web search and delegation. Only the CLI model connection needs external networking. Workers may only access the local test environment. Verify read isolation independently of write restrictions.
 
-**M – változatlan helyi kontroll.** A [történeti futtató](../follow-up/pilot.py) egyetlen karra bontott megfelelőjét használjuk, mert az eredeti két kart indít egymás után. A sorrenden és a kimeneti helyen kívül meg kell őrizni az eredeti promptot, JSON-sémát, parancsbeállításokat, időmérést és validálást. A [D.md](../follow-up/D.md) teljes szövegét az eredeti `\nSource JSON\n` elválasztó és a Python `json.dumps(data)` kimenete követi. A forrásfájlok rendezett, relatív POSIX-útvonalakkal szerepelnek, a README és a lockfile nélkül. Karakterre egyező bemenetet hash-sel ellenőrzünk. Csak olvasás, shell és tesztelés nélkül, egyetlen strukturált válasz a teljes megváltozott fájlokkal.
+**M.** Use a single-arm equivalent of the [historical runner](../follow-up/pilot.py). Preserve prompt, JSON schema, CLI options, timing and validation except order and output location. Append the literal separator `\nSource JSON\n` and Python json.dumps(data) to [D.md](../follow-up/D.md). Sort relative POSIX paths and omit README and lockfile. Verify the exact input hash. Require one structured response with complete changed files, read-only, without shell or tests.
 
-**I – szerkesztés és visszacsatolás.** Ugyanaz a forrás-JSON és ugyanazok a funkcionális mondatok. A D.md első mondatát megtartjuk, a `Use only the supplied source.` kezdetű részt a `Preserve previous behavior` előtti szóközig az alábbi angol szöveggel helyettesítjük, majd egy szóközzel folytatjuk az eredeti szöveget. A forrás a saját munkakönyvtárban is elérhető. A függőségeket az ellenőrző eszköz biztosítja.
+**I.** Keep the same source JSON and functional requirements. Retain the first sentence of D.md, replace the text from “Use only the supplied source.” up to “Preserve previous behavior” with the paragraph below, then insert one space before the remaining text. Provide the project on disk. The check tool provides dependencies.
 
 > Work in the supplied project. Read and edit only your own application files. You may add or modify index.html and flat src/*.ts, src/*.tsx or src/*.css files. Do not delete files, install dependencies, change configuration, access the network, or use other projects. After editing, run dev-check. Use its feedback to fix failures and rerun it while time permits. Stop when it passes or you cannot make further progress. Leave your final changes on disk and report the last check result briefly. Do not return full file contents.
 
-Az I futtató csak fájlolvasást, engedélyezett szerkesztést és az elkülönített `dev-check` műveletet kínálja. A megvalósítás előtt igazolni kell, hogy ezek a korlátok ténylegesen érvényesülnek. A modell nem kapja meg a végső teszteket, a Git-előzményt vagy az összehasonlítás kívánt eredményét.
+Expose only file reads, permitted edits and isolated dev-check. Verify enforcement before use. Hide final tests, Git history and expected comparisons.
 
-**A tervezett dev-check** változtathatatlan külső parancs. Az aktuális forrás másolatán sorrendben típusellenőrzést, production buildet és egy külön, rövid böngészős próbát futtat. Az első hibánál megáll. A böngésző friss állapotban betölti a listát, kijelöli a „Pine trails” jegyzetet, ellenőrzi az „1 selected” feliratot, majd a „Star selected” és „Starred only” használata után csak ezt a jegyzetet várja. Végül a „Clear selection” után „0 selected” látható. Nincs rejtett kijelölés, előzmény vagy mentett nézet teszt ebben a próbában.
+Run a fixed external command on a fresh copy. Stop at the first failure in type checking, production build and a separate browser smoke test. Load the list, select Pine trails, verify “1 selected”, use Star selected and Starred only and expect only Pine trails. Clear selection must show “0 selected”. This excludes hidden selection, history and saved views.
 
-A válasz lépésenként sikerjelzés vagy az első hibás lépés neve és legfeljebb 2000 karakter diagnosztika, gépspecifikus útvonalak nélkül. Nincs megoldási javaslat. A parancs időkorlátja a fennmaradó idő, legfeljebb 60 másodperc. Minden hívásnál mentendő a forrás hash-e, az idő és az eredmény. A sikeres első próbát elfogadjuk. A javítási ciklusok száma lehet nulla. A kihagyott ellenőrzést protokolleltérésként jelöljük és az eredményt megtartjuk.
+Return success per step or the first failed step with at most 2,000 sanitized diagnostic characters and no advice. Limit each call to the remaining budget or 60 s, whichever is shorter. Save source hash, timing and outcome. Zero repairs are valid. Flag omitted checks without dropping the attempt.
 
-## 6. Végső értékelés
+## 6. Final evaluation
 
-1. A lezárt kimenet M-ben a visszaküldött fájlok, I-ben a lemezen maradt forrásváltozások. Csak az [eredeti fájlnévminta](../follow-up/pilot.py) szerinti szövegfájl fogadható el. Törlés, átnevezés, szimbolikus link, konfiguráció- vagy adatváltozás érvénytelen kimenet. Azonos biztonsági ellenőrzést alkalmazunk mindkét karon, kézi javítás nélkül.
-2. A végső fájlokat tiszta C másolatra helyezzük. Az I során készült build, gyorsítótár vagy teszteredmény nem használható fel. A [külső értékelő](../follow-up/evaluate.mjs) logikáját megőrizve külön fut a típusellenőrzés és a build, parancsonként 60 másodperces határral. Sikeres build esetén a [B](../../lab/browser.mjs), [C](../views.mjs) és [D](../follow-up/checks.mjs) tesztek egymástól elkülönítve futnak. Egy csomag az első hibánál áll meg. A további csoportok állapota „nem futott”.
-3. **Elsődleges siker** csak a határidőn belül szabályosan befejezett, érvényes kimenet, két nulla kilépési kód és mindhárom sikeres csomag esetén áll fenn, pontosan 14 + 7 + 4 csoporttal. Az értékelő folyamat kilépési kódja önmagában nem elég. A JSON-jelentést és a kimeneti hash-t is vizsgálni kell.
-4. Az időtúllépéskor maradt részleges I munkát külön jelöljük, nem minősül sikernek. A fejlesztői próba első zöld időpontja kizárólag I-re vonatkozik. A végső 25 csoport első sikerének időpontja ebből a tervből nem állapítható meg.
+Use returned files for M and final disk changes for I. Accept only text matching the [original filename pattern](../follow-up/pilot.py). Reject deletion, rename, symbolic links and configuration or data changes equally. No manual fixes.
 
-## 7. Naplózás és számítás
+Overlay clean C copies. Never reuse iterative builds, caches or checks. Preserve the [external evaluator](../follow-up/evaluate.mjs) logic. Run type checking and build separately with 60 s each. After a successful build run isolated [B](../../lab/browser.mjs), [C](../views.mjs) and [D](../follow-up/checks.mjs) suites. Stop each at first failure and mark remaining groups unrun.
 
-Minden tervezett cella előre azonosítót kap. A táblázat akkor is tartalmazza a sort, ha a futás kimarad. A protokoll és eredmények külön könyvtárba kerülnek, a történeti állományok változatlanok maradnak.
+Success requires valid completion within budget, two zero exits, matching output hash and JSON results for exactly 14 + 7 + 4 passing groups. Partial work at timeout fails. First development pass applies only to I. The design cannot time the first full 25-group pass.
 
-| Adat | Szabály |
-| --- | --- |
-| Azonosítás | Sorozat, blokk, pozíció, mód, változat, UTC-kezdés és -vég, környezet-, prompt-, bemenet- és kimenethash. |
-| Kimenetel | CLI-státusz, kilépési kód, időtúllépés, protokolleltérés, típusellenőrzés, build, csomagonkénti állapot és első hiba. |
-| Idő | Teljes CLI-idő és külön a külső értékelés ideje. I-ben külön az első fejlesztői próbáig és az első sikeres próbáig eltelt idő, valamint a próbák időtartama. A teljes időből kivont tesztidőt nem nevezzük modellidőnek. |
-| Tokenek | Bemeneti, gyorsítótárazott bemeneti, kimeneti és ha elérhető, következtetési token. A részhalmazokat nem adjuk újra a teljes értékhez. Munkamenet-összesítőből az utolsó hiteles összeg, kizárólag körönkénti adatoknál egyedi körönként egyszeri összegzés. Ismeretlen jelentés vagy hiányos eseménysor esetén hiányzó adat. |
-| Változás | C → végső forrás, fájlonként Python `splitlines()` és `SequenceMatcher(None, old, new, autojunk=False)`. Az összes nem egyenlő szakasz törölt és hozzáadott sorainak összege, üres sorokkal. Egy sor cseréje két sor. Az új fájl üresből indul. Külön számoljuk a ténylegesen változott és a visszaküldött fájlokat. |
-| Iteráció | I-ben eszközhívások típusonként, fejlesztői próbák és javítási ciklusok. Egy ciklus egy hibás próba után módosított forrással megismételt próba. Változtatás nélküli ismétlés külön mező. M-ben ezek nem alkalmazhatók. |
+## 7. Records and calculations
 
-A forrásváltozás a végállapot mérete. Az I-ben átírt, majd visszavont sorok nem láthatók benne. A teljes fájlokat visszaadó M és a fájlokat szerkesztő I tokenkülönbsége a válaszformátumot is tükrözi. Előfizetésből pénzbeli költséget nem számolunk. A napló csak engedélyezett mezőket, megtisztított hibákat és forrásváltozásokat tartalmazhat. Nyers eseményfolyam, titok, fiókadat vagy belső gondolatmenet nem archiválható.
+Record series, block, position, mode, stack, UTC bounds, environment, prompt, input and output hashes, CLI status, exit, timeout, deviations, type check, build, suites and first failure. Separate CLI and evaluation time. For I record time to first check and first pass plus check durations. Subtracting checks does not yield model time.
 
-## 8. Hibák, megszakítások és kiértékelés
+Record input, cached input, output and available reasoning tokens without double counting subsets. Use the last authoritative session total or sum unique turns once when only turn data exist. Mark incomplete or ambiguous usage missing.
 
-- **Feladathiba** a hibás kód, érvénytelen válasz, tiltott fájlmódosítás, modell általi feladás vagy a 300 másodperces keret túllépése. Az elsődleges mutatóban sikertelen próbálkozás. Nincs újragenerálás.
-- **Infrastruktúrahiba** az igazolt szolgáltatáskiesés, kvótahiba, gépleállás, sérült bemenet vagy értékelőhiba. A futást megőrizzük és a sorozatot felfüggesztjük. Bizonytalan okot külön jelölünk. Azonos környezet helyreállítása után csak az el nem kezdett cellák folytathatók. Értékelőhiba esetén kizárólag az azonos hash-ű lezárt megoldás külső ellenőrzése ismételhető, mindkét napló megőrzésével. Egy sikertelen alkalmazásteszt önmagában nem értékelőhiba.
-- **Hiányzó adatok** esetén külön közöljük a tervezett, elindított, értékelhető, sikeres és infrastruktúra miatt kiesett futások számát. A hiányzó értéket nem helyettesítjük nullával. Hiányos blokkban csak a rendelkezésre álló párok értékelhetők. A sorozatot nem egészítjük ki utólag kedvezőbb megfigyelésekkel.
+Compare C to final files with Python splitlines() and SequenceMatcher(None, old, new, autojunk=False). Sum additions and deletions including blanks in all unequal spans. A replacement counts twice. New files start empty. Distinguish files actually changed from files returned. Reverted edits disappear from the final diff. Count I calls by tool, checks, repairs (failed check followed by a check on changed source) and unchanged retries separately. These fields do not apply to M.
 
-A jelentés először mind a 12 sort és a négy cella sikerarányát mutassa a tervezett három próbára, mellette az értékelhető próbák nevezőjével. Blokkonként külön tüntessük fel, hogy mindkét változat, csak V, csak R vagy egyik sem teljesített. A hiányos pár külön kategória.
+Whole-file responses affect token counts. Do not infer prices from subscriptions. Archive only allowlisted fields, sanitized errors and source changes. Exclude raw events, secrets, account data and private reasoning.
 
-A teljes CLI-időt és tokenfelhasználást minden megkezdett próbára közöljük státusszal együtt. Az időtúllépésnél a 300 másodperc elért határ, a sikerhez szükséges idő ismeretlen. Az elsődleges ráfordítási összevetéshez csak a mindkét oldalon sikeres párokat használjuk. Az így keletkező szelekciót a kiesett párok számával együtt jelezzük.
+## 8. Failures and analysis
 
-- A CLI-idő, kimeneti token és változott sorok páros különbsége blokkonként **R − V**, külön M-ben és I-ben. Negatív értéknél R mért értéke kisebb. A munkamód különbsége **I − M**, külön V-re és R-re.
-- A négy sikeres cellát tartalmazó blokkokban feltáró jelleggel közölhető az **(I-R − I-V) − (M-R − M-V)** különbség. Ez megmutatja, mennyit változott a két implementáció közötti eltérés a munkamód váltásakor.
-- Minden egyedi érték, páros különbség, elemszám, medián és minimum–maximum szerepeljen. A páros különbségek mediánját közvetlenül számoljuk. Egyetlen párnál csak az egyedi értéket közöljük. W és M esetén külön sorozatonkénti értékeket és mediánokat adunk meg, mesterséges párosítás nélkül.
-- Külön jelöljük a gyorsítótárazott bemenetet, a futási pozíciót, a szélsőértékeket és a fejlesztői próba kihagyását. Ezek alapján utólag nem szűrünk. Nincs szignifikanciateszt, összesített győztes vagy általános keretrendszer-rangsor.
+Wrong code, invalid output, prohibited edits, abandonment and timeouts are task failures. Do not regenerate. Suspend collection for verified outages, quota issues, host shutdown, damaged input or evaluator failure. Preserve evidence and flag uncertain causes. Restore the same environment before continuing unstarted cells only. Only evaluator failure permits retesting an unchanged sealed hash with both logs retained. A failed app check alone does not qualify.
 
-A végső beszámoló külön válaszoljon a három kutatási kérdésre, és sorolja fel a tervtől való eltéréseket. A módszer vagy a mintaszám későbbi módosítása új, külön jelölt sorozatot igényel.
+Show all 12 rows. Report planned, started, evaluable, successful and infrastructure losses. Show success against three planned attempts and evaluable counts per cell. Separate both, V only, R only, neither and incomplete pairs. Never impute zero or add favorable replacements.
+
+Report duration and usage for every started attempt by status. A timeout reaches the limit with unknown time to success. Compare effort on mutually successful pairs and disclose exclusions. For time, output tokens and changed lines report R − V within each mode and I − M within each stack. For fully successful blocks explore (I-R − I-V) − (M-R − M-V).
+
+Show observations, paired differences, counts, medians computed directly on differences and ranges. Show a single pair individually. Keep W and M series separate. Flag cache, position, outliers and skipped checks without retrospective filtering. No significance tests or overall ranking. Answer all three questions and list deviations. Changes to method or sample size require a new labeled series.

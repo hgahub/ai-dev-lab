@@ -1,8 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1040" height="370" viewBox="0 0 1040 370">
 <rect width="100%" height="100%" fill="white"/>
 <g font-family="system-ui" font-size="15" fill="#163a37">
-<text x="20" y="32">E · Páros időeltérés az első helyes találatig (React − natív, ms)</text>
-<text x="700" y="62">Siker V / R</text><text x="840" y="62">Törzsbájt V / R (medián)</text>
+<text x="20" y="32">E · Time to first correct result (React − vanilla, ms)</text>
+<text x="700" y="62">Success V / R</text><text x="840" y="62">Body bytes V / R</text>
 <path d="M390 70V330" stroke="#688"/>
 <text x="20" y="100">EK4 H</text><path d="M115 100h550" stroke="#ccc"/>
 <circle cx="641.458333308498" cy="88" r="3" fill="#00726d" opacity=".65"/>
@@ -115,5 +115,5 @@
 <text text-anchor="middle" x="115" y="350">-396</text>
 <text text-anchor="middle" x="390" y="350">0</text>
 <text text-anchor="middle" x="665" y="350">396</text>
-<text x="700" y="350">Narancs vonal a páros medián</text>
+<text x="700" y="350">Orange line = paired median</text>
 </g></svg>

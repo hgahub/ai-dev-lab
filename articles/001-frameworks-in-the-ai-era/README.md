@@ -25,7 +25,7 @@ Use the reproduction commands for a live run.
 ## Follow-up experiments
 
 - [Saved views](maintenance-pilot/SUMMARY.md) and [Windows maintenance and repair](maintenance-pilot/follow-up/SUMMARY.md)
-- [Mac D results](maintenance-pilot/mac-d/evidence/mac-d-004/SUMMARY.md) and [runner, protocol and offline verification](maintenance-pilot/mac-d/README.md) (Hungarian)
+- [Mac D results](maintenance-pilot/mac-d/evidence/mac-d-004/SUMMARY.md) and [runner, protocol and offline verification](maintenance-pilot/mac-d/README.md)
 - [Earlier Mac series](maintenance-pilot/mac-d/evidence/mac-d-003/SUMMARY.md) with six invalid iterative outputs retained separately
 
 All 12 solutions in the corrected Mac series passed 25 check groups each.
@@ -45,7 +45,7 @@ At E the React project contained 517 nonblank application and configuration line
 601 for native TypeScript. These figures do not establish user-perceived speed, developer
 effort or an economic break-even point. The variants share earlier code.
 
-[Results](mac-a-e/evidence/mac-a-e-002/SUMMARY.md) · [Chart](mac-a-e/evidence/mac-a-e-002/comparison.svg) · [Interpretation and limitations](mac-a-e/evidence/mac-a-e-002/article-review.md) (Hungarian)
+[Results](mac-a-e/evidence/mac-a-e-002/SUMMARY.md) · [Chart](mac-a-e/evidence/mac-a-e-002/comparison.svg) · [Interpretation and limitations](mac-a-e/evidence/mac-a-e-002/article-review.md)
 
 ## First-time and returning visitors on Mac
 
@@ -61,4 +61,18 @@ Chrome updated before the sixth session, which passed a separate preflight.
 The first five sessions on the same Chrome version yielded gaps of 379.5 and 68.0 ms on the constrained E profile.
 Treat the combined results as descriptive. See the [recovery record](mac-user-impact/recovery/README.md).
 
-[Results](mac-user-impact/evidence/mac-user-impact-003/SUMMARY.md) · [Chart](mac-user-impact/evidence/mac-user-impact-003/comparison.svg) · [Interpretation](mac-user-impact/evidence/mac-user-impact-003/article-review.md) · [Protocol, runner and verification](mac-user-impact/README.md) (Hungarian)
+[Results](mac-user-impact/evidence/mac-user-impact-003/SUMMARY.md) · [Chart](mac-user-impact/evidence/mac-user-impact-003/comparison.svg) · [Interpretation](mac-user-impact/evidence/mac-user-impact-003/article-review.md) · [Protocol, runner and verification](mac-user-impact/README.md)
+
+## Verifying the English edition
+
+The English edition retains the original JSON measurements and hashes. The
+[translation manifest](archive-hashes.json) pairs SHA-256 digests of the original
+files at commit `3b3baa7650f78b376d2ab337f479ba141119b8f2` with the reviewed
+English versions. Archived runner checks require an exact match to the listed
+English file before comparing its historical digest. The public verifiers also
+regenerate the English tables and charts from the recorded observations.
+
+From this directory, run `node mac-a-e/verify-evidence.mjs` and
+`node mac-user-impact/evidence/verify.mjs`. For the original private recovery
+procedures, use the measurement commit and its private series directories.
+New runs record the current runner hashes.

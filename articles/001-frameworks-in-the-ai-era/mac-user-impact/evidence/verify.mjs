@@ -1,3 +1,4 @@
+import { historicalHash } from '../../archive-hashes.mjs'
 import assert from 'node:assert/strict'
 import { join, resolve } from 'node:path'
 import { sha } from '../../mac-a-e/model.mjs'
@@ -10,7 +11,7 @@ const root = resolve(import.meta.dirname, '..')
 const file = (name) => join(import.meta.dirname, 'mac-user-impact-003', name)
 const data = json(file('combined.json'))
 const baseline = join(root, '../mac-a-e/evidence/mac-a-e-002/records.json')
-const hash = (name) => sha(text(join(root, name)))
+const hash = (name) => historicalHash('mac-user-impact/' + name, sha(text(join(root, name))))
 const files = ['protocol.md', 'runner.mjs', 'browser.mjs', 'observer.mjs', 'model.mjs', 'controls.mjs', 'report.mjs', 'test.mjs']
 const [first, last] = data.locks
 assert.equal(data.locks.length, 2)
@@ -54,7 +55,7 @@ for (const [i, session] of data.sessions.entries()) {
 }
 const result = report(rows, json(baseline).projects)
 const notice =
-  '**Kiegészítő elemzés.** Az első öt munkamenet Chrome 159.0.8154.59, a hatodik 159.0.8154.108 alatt futott. Az ötödik munkamenetet újraindítottuk. A teljes adatsor eltér a v0.1 egységes verzióra vonatkozó előírásától.\n\n'
+  '**Supplementary analysis.** Sessions 1–5 used Chrome 159.0.8154.59 and session 6 used 159.0.8154.108. We restarted session 5. The combined series departs from the single-version requirement in v0.1.\n\n'
 assert.deepEqual(result, json(file('summary.json')))
 assert.equal(notice + render(result), text(file('SUMMARY.md')))
 assert.equal(chart(result), text(file('comparison.svg')))

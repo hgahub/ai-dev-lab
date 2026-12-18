@@ -1,3 +1,4 @@
+import { historicalCode } from '../../archive-hashes.mjs'
 import assert from 'node:assert/strict'
 import { execFileSync } from 'node:child_process'
 import {
@@ -181,7 +182,7 @@ function prefix() {
   const lock = read('lock.json')
   assert.equal(hash('lock.json'), '6c6137276367b8db476cd6e36e739f220cfd0f3c512d0808eebbdebaee97a703')
   assert.equal(hash('events.jsonl'), '57eccf8640ef638ecb3b60e45781004d0a40a939efb826f2282cb735540b7983')
-  assert.deepEqual(lock.code, code())
+  assert.deepEqual(lock.code, process.argv[2] === 'check' ? historicalCode('mac-user-impact', code()) : code())
   assert.deepEqual(lock.plan, schedule)
   assert.deepEqual(lock.settings, settings)
   assert.equal(lock.evidence, sha(readFileSync(join(ae, 'evidence/mac-a-e-002/records.json'))))

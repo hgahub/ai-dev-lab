@@ -1,10 +1,10 @@
-**Kiegészítő elemzés.** Az első öt munkamenet Chrome 159.0.8154.59, a hatodik 159.0.8154.108 alatt futott. Az ötödik munkamenetet újraindítottuk. A teljes adatsor eltér a v0.1 egységes verzióra vonatkozó előírásától.
+**Supplementary analysis.** Sessions 1–5 used Chrome 159.0.8154.59 and session 6 used 159.0.8154.108. We restarted session 5. The combined series departs from the single-version requirement in v0.1.
 
-# Field notes · Hideg és visszatérő látogatások
+# Field notes · First-time and returning visitors
 
-Idő a helyes keresési eredményig. A mediánok csak a közösen sikeres párokra vonatkoznak. H az első, T a visszatérő látogatás. Az eltérés R − V.
+Time to the first correct search result. Medians include pairs where both tasks succeeded. H = first visit, T = return visit. Differences are R − V (React minus vanilla TypeScript).
 
-| Cella | Látogatás | Mindkettő / csak V / csak R / egyik sem | V ms | R ms | Páros Δ ms | V bájt | R bájt |
+| Cell | Visit | Both / V only / R only / neither | V ms | R ms | Paired Δ ms | V bytes | R bytes |
 |---|---|---|---|---|---|---|---|
 | EK4 | H | 24 / 0 / 0 / 0 | 618.55 | 999.55 | 379.50 | 4683.00 | 71255.00 |
 | EK4 | T | 24 / 0 / 0 / 0 | 457.35 | 527.70 | 70.85 | 0.00 | 0.00 |
@@ -31,12 +31,12 @@ Idő a helyes keresési eredményig. A mediánok csak a közösen sikeres párok
 | EK1 | H | 24 / 0 / 0 / 0 | 603.65 | 962.55 | 357.75 | 4683.00 | 71255.00 |
 | EK1 | T | 24 / 0 / 0 / 0 | 422.60 | 452.95 | 34.55 | 0.00 | 0.00 |
 
-## E K4 · Munkamenetenként újramintázott leíró intervallumok
+## E K4 · Descriptive intervals from resampling sessions
 
-- H 379.50 ms, 372.70 … 380.90 ms (következetes irány)
-- T 70.85 ms, 58.20 … 82.80 ms (következetes irány)
-- D -306.50 ms, -323.15 … -292.75 ms (következetes irány)
+- H 379.50 ms, 372.70 … 380.90 ms (consistent direction)
+- T 70.85 ms, 58.20 … 82.80 ms (consistent direction)
+- D -306.50 ms, -323.15 … -292.75 ms (consistent direction)
 
-![E páros idők](comparison.svg)
+![Paired times for E](comparison.svg)
 
-D a visszatérő és a hideg páros eltérés különbsége. Hat munkamenet és egyetlen alkalmazás alapján emberi észlelésre nem következtetünk. A részletes pontokat, kihagyásokat és az érzékenységi nézeteket a summary.json tartalmazza.
+D is the return-visit gap minus the first-visit gap within each block. Six sessions on one app cannot establish what people perceive. See [detailed results](summary.json) for observations, omissions and sensitivity checks.

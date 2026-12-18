@@ -187,14 +187,14 @@ export function verify(records, fixture) {
 
 export function render(report) {
   const lines = [
-    '# A–E · Mac technikai mérés',
+    '# A–E · Mac technical benchmark',
     '',
-    'V = natív TypeScript, R = React + TypeScript. Az eltérések R − V szerint értendők.',
-    'Az első betöltés bájtadatai a tömörített HTTP-választörzseket mérik. A hálózati fejlécek és a késleltetés kívül esnek ezen a mutatón.',
+    'V = vanilla TypeScript, R = React + TypeScript. Differences are R − V.',
+    'First-load sizes cover compressed HTTP response bodies. They exclude headers and latency.',
     '',
-    '## Első betöltés és forrás',
+    '## First load and source size',
     '',
-    '| Projekt | Hibás csomag | Összes B | HTML | JS | CSS | JSON | Egyéb | Kérés | Nyers B | Kódsor | Konfig | Együtt |',
+    '| Project | Failed suite | Total B | HTML | JS | CSS | JSON | Other | Requests | Raw B | App lines | Config | Total lines |',
     '|---|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|',
   ]
   const add = (...values) => lines.push('| ' + values.map((v) => v ?? '–').join(' | ') + ' |')
@@ -218,13 +218,13 @@ export function render(report) {
   }
   lines.push(
     '',
-    '## Páros eltérések',
+    '## Paired differences',
     '',
-    '| Pár | Összes B | % | JS B | Kódsor | Konfig | Együtt |',
+    '| Pair | Total B | % | JS B | App lines | Config | Total lines |',
     '|---|---:|---:|---:|---:|---:|---:|',
   )
   for (const [id, p] of Object.entries(report.pairs)) {
-    if (!p) add(id, 'kizárva', null, null, null, null, null)
+    if (!p) add(id, 'excluded', null, null, null, null, null)
     else
       add(
         id,
@@ -238,18 +238,18 @@ export function render(report) {
   }
   lines.push(
     '',
-    '## Állapotváltások',
+    '## Stage changes',
     '',
-    '| Átmenet | V tömörített B | R tömörített B | Rés változása B | V összes sor | R összes sor |',
+    '| Transition | V gzip B | R gzip B | Gap change B | V total lines | R total lines |',
     '|---|---:|---:|---:|---:|---:|',
   )
   for (const [edge, d] of Object.entries(report.increments))
     add(edge, d?.encoded.V, d?.encoded.R, d?.encoded.gap, d?.totalLines.V, d?.totalLines.R)
   lines.push(
     '',
-    '## Telepített csomaghelyek és forrás',
+    '## Installed package locations and source size',
     '',
-    '| Projekt | Runtime közvetlen | Runtime tranzitív | Dev közvetlen | Dev tranzitív | Egyedi név és verzió | Kód B | Konfig B |',
+    '| Project | Direct runtime | Transitive runtime | Direct dev | Transitive dev | Unique name/version pairs | App B | Config B |',
     '|---|---:|---:|---:|---:|---:|---:|---:|',
   )
   for (const [id, { metrics: m }] of Object.entries(report.projects))
@@ -265,31 +265,31 @@ export function render(report) {
     )
   lines.push(
     '',
-    '## Érzékenység a kiválasztott megoldásra',
+    '## Sensitivity to implementation choice',
     '',
-    '| Állapot | Mutató | 1. pár | 2. pár | 3. pár | Minimum | Maximum | Azonos irány |',
+    '| Stage | Metric | Pair 1 | Pair 2 | Pair 3 | Minimum | Maximum | Same direction |',
     '|---|---|---:|---:|---:|---:|---:|---|',
   )
   for (const [stage, metrics] of Object.entries(report.sensitivity)) {
     for (const k of ['encoded', 'js', 'totalLines']) {
       const d = metrics[k]
-      add(stage, k, ...d.gaps, d.min, d.max, d.sameSign === null ? 'hiányos' : d.sameSign ? 'igen' : 'nem')
+      add(stage, k, ...d.gaps, d.min, d.max, d.sameSign === null ? 'incomplete' : d.sameSign ? 'yes' : 'no')
     }
   }
   lines.push(
     '',
-    '## Történeti kontroll, kizárólag gzip JS',
+    '## Historical check, gzipped JavaScript only',
     '',
-    '| Állapot | V Windows B | V Mac B | R Windows B | R Mac B |',
+    '| Stage | V Windows B | V Mac B | R Windows B | R Mac B |',
     '|---|---:|---:|---:|---:|',
   )
   for (const [stage, old] of Object.entries(report.windows ?? {}))
     add(stage, old.V, report.pairs[stage + 1]?.js.V, old.R, report.pairs[stage + 1]?.js.R)
   lines.push(
     '',
-    '## Meleg build, ms',
+    '## Warm builds, ms',
     '',
-    '| Állapot | V medián | R medián | Pár | Páros medián | V kezd | R kezd | Irányváltás |',
+    '| Stage | V median | R median | Pairs | Paired median | V first | R first | Sign reversal |',
     '|---|---:|---:|---:|---:|---:|---:|---|',
   )
   for (const [id, b] of Object.entries(report.builds))
@@ -301,14 +301,14 @@ export function render(report) {
       b.paired.median?.toFixed(2),
       b.firstV.median?.toFixed(2),
       b.firstR.median?.toFixed(2),
-      b.orderReversal ? 'igen' : '–',
+      b.orderReversal ? 'yes' : '–',
     )
-  lines.push('', '![Kezdeti tömörített méret és buildidő-különbségek](comparison.svg)')
+  lines.push('', '![Initial compressed payload and build time differences](comparison.svg)')
   lines.push(
     '',
-    'A hiányos párok és sikertelen csomagok alapján nem állapítható meg teljes trend.',
-    'Az alternatívák közös szülőből indulnak. A sorok száma nem a szerkesztési munka mértéke.',
-    'A [részletek](summary.json) tartalmazzák a függőségeket, a növekményeket, a páros mintákat és az érzékenységi vizsgálatot.',
+    'Missing pairs or failed suites would prevent a full trend comparison.',
+    'Alternatives share a parent. Line counts do not measure editing effort.',
+    'The [detailed results](summary.json) include dependencies, increments, paired samples and sensitivity checks.',
     '',
   )
   return lines.join('\n')
@@ -325,16 +325,16 @@ export function chart(report) {
   const extent = Math.max(1, ...Object.values(report.builds).flatMap((b) => b.paired.values.map(Math.abs)))
   const svg = [
     '<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="570" viewBox="0 0 1040 570">',
-    '<title>Kezdeti válaszméret és páros buildidő-eltérés</title>',
+    '<title>Initial response sizes and paired build time differences</title>',
     '<rect width="100%" height="100%" fill="white"/><g font-family="sans-serif" font-size="15" fill="#192d44">',
   ]
   const label = (x, y, t) => svg.push(`<text x="${x}" y="${y}">${t}</text>`)
-  label(25, 31, 'Kezdeti tömörített válaszok (B)')
-  label(610, 31, 'Buildidő (R − V, ms) · egy pont blokkonként')
+  label(25, 31, 'Initial compressed responses (bytes)')
+  label(610, 31, 'Build time (R − V, ms) · one dot per block')
   keys.forEach((k, i) => {
     const x = 25 + i * 96
     svg.push(`<rect x="${x}" y="48" width="13" height="13" fill="${colors[i]}"/>`)
-    label(x + 20, 60, ['HTML', 'JS', 'CSS', 'JSON', 'egyéb'][i])
+    label(x + 20, 60, ['HTML', 'JS', 'CSS', 'JSON', 'other'][i])
   })
   label(612, 60, (-extent).toFixed(1))
   label(806, 60, '0')
@@ -343,7 +343,7 @@ export function chart(report) {
   stages.forEach((s, i) => {
     const y = 95 + i * 90
     if (!report.pairs[s + 1]) {
-      label(25, y, s + ' · kizárt pár')
+      label(25, y, s + ' · excluded pair')
       return
     }
     for (const [j, a] of ['V', 'R'].entries()) {
@@ -362,7 +362,7 @@ export function chart(report) {
     b.gaps.forEach((v, j) => {
       if (v !== null)
         svg.push(
-          `<circle cx="${810 + (v / extent) * 180}" cy="${y + 5 * j}" r="3" fill="#4361bb"><title>${j + 1}. blokk · ${v.toFixed(2)} ms</title></circle>`,
+          `<circle cx="${810 + (v / extent) * 180}" cy="${y + 5 * j}" r="3" fill="#4361bb"><title>Block ${j + 1} · ${v.toFixed(2)} ms</title></circle>`,
         )
     })
     if (b.paired.n)
@@ -370,7 +370,7 @@ export function chart(report) {
         `<path d="M${810 + (b.paired.median / extent) * 180} ${y - 5}v56" stroke="#af5c26" stroke-width="3"/>`,
       )
   })
-  label(25, 552, 'V = natív TypeScript     R = React + TypeScript')
-  label(610, 552, 'Narancs vonal = páros medián')
+  label(25, 552, 'V = vanilla TypeScript     R = React + TypeScript')
+  label(610, 552, 'Orange line = paired median')
   return svg.join('\n') + '\n</g></svg>\n'
 }

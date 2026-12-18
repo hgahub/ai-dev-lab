@@ -1,11 +1,11 @@
-# A–E · Mac technikai mérés
+# A–E · Mac technical benchmark
 
-V = natív TypeScript, R = React + TypeScript. Az eltérések R − V szerint értendők.
-Az első betöltés bájtadatai a tömörített HTTP-választörzseket mérik. A hálózati fejlécek és a késleltetés kívül esnek ezen a mutatón.
+V = vanilla TypeScript, R = React + TypeScript. Differences are R − V.
+First-load sizes cover compressed HTTP response bodies. They exclude headers and latency.
 
-## Első betöltés és forrás
+## First load and source size
 
-| Projekt | Hibás csomag | Összes B | HTML | JS | CSS | JSON | Egyéb | Kérés | Nyers B | Kódsor | Konfig | Együtt |
+| Project | Failed suite | Total B | HTML | JS | CSS | JSON | Other | Requests | Raw B | App lines | Config | Total lines |
 |---|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
 | A1R | – | 69000 | 327 | 67982 | 691 | 0 | 0 | 3 | 221836 | 139 | 40 | 179 |
 | A1V | – | 1965 | 494 | 780 | 691 | 0 | 0 | 3 | 4056 | 139 | 33 | 172 |
@@ -30,9 +30,9 @@ Az első betöltés bájtadatai a tömörített HTTP-választörzseket mérik. A
 | E3R | – | 71299 | 327 | 69813 | 996 | 163 | 0 | 4 | 229013 | 486 | 40 | 526 |
 | E3V | – | 4672 | 968 | 2485 | 1056 | 163 | 0 | 4 | 12790 | 569 | 33 | 602 |
 
-## Páros eltérések
+## Paired differences
 
-| Pár | Összes B | % | JS B | Kódsor | Konfig | Együtt |
+| Pair | Total B | % | JS B | App lines | Config | Total lines |
 |---|---:|---:|---:|---:|---:|---:|
 | A1 | 67035 | 3411.45 | 67202 | 0 | 7 | 7 |
 | B1 | 67019 | 2818.29 | 67225 | -7 | 7 | 0 |
@@ -46,9 +46,9 @@ Az első betöltés bájtadatai a tömörített HTTP-választörzseket mérik. A
 | E2 | 66588 | 1418.27 | 67318 | -91 | 7 | -84 |
 | E3 | 66627 | 1426.09 | 67328 | -83 | 7 | -76 |
 
-## Állapotváltások
+## Stage changes
 
-| Átmenet | V tömörített B | R tömörített B | Rés változása B | V összes sor | R összes sor |
+| Transition | V gzip B | R gzip B | Gap change B | V total lines | R total lines |
 |---|---:|---:|---:|---:|---:|
 | AB | 413 | 397 | -16 | 54 | 47 |
 | BC | 886 | 693 | -193 | 137 | 104 |
@@ -57,9 +57,9 @@ Az első betöltés bájtadatai a tömörített HTTP-választörzseket mérik. A
 | AE | 2718 | 2255 | -463 | 429 | 338 |
 | BE | 2305 | 1858 | -447 | 375 | 291 |
 
-## Telepített csomaghelyek és forrás
+## Installed package locations and source size
 
-| Projekt | Runtime közvetlen | Runtime tranzitív | Dev közvetlen | Dev tranzitív | Egyedi név és verzió | Kód B | Konfig B |
+| Project | Direct runtime | Transitive runtime | Direct dev | Transitive dev | Unique name/version pairs | App B | Config B |
 |---|---:|---:|---:|---:|---:|---:|---:|
 | A1V | 0 | 0 | 2 | 16 | 18 | 3937 | 548 |
 | A1R | 2 | 1 | 4 | 17 | 24 | 3976 | 708 |
@@ -84,30 +84,30 @@ Az első betöltés bájtadatai a tömörített HTTP-választörzseket mérik. A
 | E3V | 0 | 0 | 2 | 16 | 18 | 18235 | 548 |
 | E3R | 2 | 1 | 4 | 17 | 24 | 16323 | 708 |
 
-## Érzékenység a kiválasztott megoldásra
+## Sensitivity to implementation choice
 
-| Állapot | Mutató | 1. pár | 2. pár | 3. pár | Minimum | Maximum | Azonos irány |
+| Stage | Metric | Pair 1 | Pair 2 | Pair 3 | Minimum | Maximum | Same direction |
 |---|---|---:|---:|---:|---:|---:|---|
-| C | encoded | 66826 | 66885 | 66936 | 66826 | 66936 | igen |
-| C | js | 67234 | 67315 | 67317 | 67234 | 67317 | igen |
-| C | totalLines | -33 | -22 | -15 | -33 | -15 | igen |
-| D | encoded | 66694 | 66667 | 66560 | 66560 | 66694 | igen |
-| D | js | 67289 | 67263 | 67165 | 67165 | 67289 | igen |
-| D | totalLines | -57 | -55 | -74 | -74 | -55 | igen |
-| E | encoded | 66572 | 66588 | 66627 | 66572 | 66627 | igen |
-| E | js | 67292 | 67318 | 67328 | 67292 | 67328 | igen |
-| E | totalLines | -84 | -84 | -76 | -84 | -76 | igen |
+| C | encoded | 66826 | 66885 | 66936 | 66826 | 66936 | yes |
+| C | js | 67234 | 67315 | 67317 | 67234 | 67317 | yes |
+| C | totalLines | -33 | -22 | -15 | -33 | -15 | yes |
+| D | encoded | 66694 | 66667 | 66560 | 66560 | 66694 | yes |
+| D | js | 67289 | 67263 | 67165 | 67165 | 67289 | yes |
+| D | totalLines | -57 | -55 | -74 | -74 | -55 | yes |
+| E | encoded | 66572 | 66588 | 66627 | 66572 | 66627 | yes |
+| E | js | 67292 | 67318 | 67328 | 67292 | 67328 | yes |
+| E | totalLines | -84 | -84 | -76 | -84 | -76 | yes |
 
-## Történeti kontroll, kizárólag gzip JS
+## Historical check, gzipped JavaScript only
 
-| Állapot | V Windows B | V Mac B | R Windows B | R Mac B |
+| Stage | V Windows B | V Mac B | R Windows B | R Mac B |
 |---|---:|---:|---:|---:|
 | A | 780 | 780 | 67982 | 67982 |
 | B | 990 | 990 | 68215 | 68215 |
 
-## Meleg build, ms
+## Warm builds, ms
 
-| Állapot | V medián | R medián | Pár | Páros medián | V kezd | R kezd | Irányváltás |
+| Stage | V median | R median | Pairs | Paired median | V first | R first | Sign reversal |
 |---|---:|---:|---:|---:|---:|---:|---|
 | A | 255.67 | 297.46 | 10/10 | 32.12 | 38.59 | 25.65 | – |
 | B | 258.03 | 287.65 | 10/10 | 30.88 | 52.99 | 27.55 | – |
@@ -115,8 +115,8 @@ Az első betöltés bájtadatai a tömörített HTTP-választörzseket mérik. A
 | D | 251.18 | 291.26 | 10/10 | 37.35 | 35.94 | 41.40 | – |
 | E | 245.83 | 281.93 | 10/10 | 38.92 | 39.68 | 38.81 | – |
 
-![Kezdeti tömörített méret és buildidő-különbségek](comparison.svg)
+![Initial compressed payload and build time differences](comparison.svg)
 
-A hiányos párok és sikertelen csomagok alapján nem állapítható meg teljes trend.
-Az alternatívák közös szülőből indulnak. A sorok száma nem a szerkesztési munka mértéke.
-A [részletek](summary.json) tartalmazzák a függőségeket, a növekményeket, a páros mintákat és az érzékenységi vizsgálatot.
+Missing pairs or failed suites would prevent a full trend comparison.
+Alternatives share a parent. Line counts do not measure editing effort.
+The [detailed results](summary.json) include dependencies, increments, paired samples and sensitivity checks.

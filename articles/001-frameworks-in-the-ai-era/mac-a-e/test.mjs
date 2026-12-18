@@ -144,7 +144,7 @@ test('reject size mismatch, cache, missing document and wrong data delivery', ()
   assert.throws(() => reconcile('B', page.server, page.timing, dist))
 })
 test('line and byte counts exclude data and blank lines', () => {
-  const counts = inventory({ 'src/app.tsx': 'á\n  \n// x', 'src/catalog.json': '[]', 'tsconfig.json': '{}' })
+  const counts = inventory({ 'src/app.tsx': '¢\n  \n// x', 'src/catalog.json': '[]', 'tsconfig.json': '{}' })
   assert.equal(counts.lineCounts.app, 2)
   assert.equal(counts.lineCounts.total, 3)
   assert.equal(counts.byteCounts.app, 10)

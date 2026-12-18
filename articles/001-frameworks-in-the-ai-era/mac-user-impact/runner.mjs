@@ -1,3 +1,4 @@
+import { historicalHash } from '../archive-hashes.mjs'
 import assert from 'node:assert/strict'
 import { execFileSync } from 'node:child_process'
 import {
@@ -88,7 +89,8 @@ function loadInputs(preflight) {
     'evidence/mac-a-e-002/records.json',
     ...readdirSync(ae).filter((n) => n.endsWith('.mjs')),
   ]) {
-    assert.equal(cmd('git', 'show', pinned + name), readFileSync(join(ae, name), 'utf8').trim())
+    const pinnedHash = sha(execFileSync('git', ['show', pinned + name], { cwd: repo }))
+    assert.equal(pinnedHash, historicalHash('mac-a-e/' + name, sha(readFileSync(join(ae, name)))))
   }
   cmd(process.execPath, join(ae, 'verify-evidence.mjs'))
   cmd(process.execPath, join(ae, 'runner.mjs'), 'verify', base)

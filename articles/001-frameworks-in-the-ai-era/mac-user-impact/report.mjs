@@ -174,11 +174,11 @@ export function report(data, reference) {
 }
 export function render(result) {
   const lines = [
-    '# Field notes · Hideg és visszatérő látogatások',
+    '# Field notes · First-time and returning visitors',
     '',
-    'Idő a helyes keresési eredményig. A mediánok csak a közösen sikeres párokra vonatkoznak. H az első, T a visszatérő látogatás. Az eltérés R − V.',
+    'Time to the first correct search result. Medians include pairs where both tasks succeeded. H = first visit, T = return visit. Differences are R − V (React minus vanilla TypeScript).',
     '',
-    '| Cella | Látogatás | Mindkettő / csak V / csak R / egyik sem | V ms | R ms | Páros Δ ms | V bájt | R bájt |',
+    '| Cell | Visit | Both / V only / R only / neither | V ms | R ms | Paired Δ ms | V bytes | R bytes |',
     '|---|---|---|---|---|---|---|---|',
   ]
   const n = (x) => (x == null ? '–' : x.toFixed(2))
@@ -196,7 +196,7 @@ export function render(result) {
           ' |',
       )
     }
-  lines.push('', '## E K4 · Munkamenetenként újramintázott leíró intervallumok', '')
+  lines.push('', '## E K4 · Descriptive intervals from resampling sessions', '')
   for (const v of ['H', 'T', 'D']) {
     const x = result.cells.EK4[v].times ?? result.cells.EK4[v]
     lines.push(
@@ -205,16 +205,16 @@ export function render(result) {
         ' ' +
         n(x.summary.median) +
         ' ms, ' +
-        (x.ci ? x.ci.map(n).join(' … ') + ' ms' : 'hiányos párok') +
-        (x.consistent ? ' (következetes irány)' : ''),
+        (x.ci ? x.ci.map(n).join(' … ') + ' ms' : 'incomplete pairs') +
+        (x.consistent ? ' (consistent direction)' : ''),
     )
   }
   return [
     ...lines,
     '',
-    '![E páros idők](comparison.svg)',
+    '![Paired times for E](comparison.svg)',
     '',
-    'D a visszatérő és a hideg páros eltérés különbsége. Hat munkamenet és egyetlen alkalmazás alapján emberi észlelésre nem következtetünk. A részletes pontokat, kihagyásokat és az érzékenységi nézeteket a summary.json tartalmazza.',
+    'D is the return-visit gap minus the first-visit gap within each block. Six sessions on one app cannot establish what people perceive. See [detailed results](summary.json) for observations, omissions and sensitivity checks.',
     '',
   ].join('\n')
 }
@@ -229,8 +229,8 @@ export function chart(result) {
     '<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="370" viewBox="0 0 1040 370">',
     '<rect width="100%" height="100%" fill="white"/>',
     '<g font-family="system-ui" font-size="15" fill="#163a37">',
-    '<text x="20" y="32">E · Páros időeltérés az első helyes találatig (React − natív, ms)</text>',
-    '<text x="700" y="62">Siker V / R</text><text x="840" y="62">Törzsbájt V / R (medián)</text>',
+    '<text x="20" y="32">E · Time to first correct result (React − vanilla, ms)</text>',
+    '<text x="700" y="62">Success V / R</text><text x="840" y="62">Body bytes V / R</text>',
     '<path d="M390 70V330" stroke="#688"/>',
   ]
   rows.forEach(({ label, times, counts, metrics }, i) => {
@@ -266,5 +266,5 @@ export function chart(result) {
   })
   for (const d of [-max, 0, max])
     svg.push('<text text-anchor="middle" x="' + x(d) + '" y="350">' + d + '</text>')
-  return [...svg, '<text x="700" y="350">Narancs vonal a páros medián</text>', '</g></svg>', ''].join('\n')
+  return [...svg, '<text x="700" y="350">Orange line = paired median</text>', '</g></svg>', ''].join('\n')
 }

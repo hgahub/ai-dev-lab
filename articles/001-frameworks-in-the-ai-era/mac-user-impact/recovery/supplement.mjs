@@ -1,3 +1,4 @@
+import { historicalCode, historicalHash, checkReport } from '../../archive-hashes.mjs'
 import assert from 'node:assert/strict'
 import { execFileSync } from 'node:child_process'
 import {
@@ -139,7 +140,7 @@ const write = (n, x) =>
 const record = (x) => appendFileSync(join(dir, 'events.jsonl'), JSON.stringify(x) + '\n')
 function checkedSessions(d, start, count) {
   const lock = read(d, 'lock.json')
-  assert.deepEqual(lock.code, code())
+  assert.deepEqual(lock.code, historicalCode('mac-user-impact', code()))
   assert.deepEqual(lock.plan, schedule)
   assert.deepEqual(lock.settings, settings)
   assert.equal(lock.evidence, hash(ae, 'evidence/mac-a-e-002/records.json'))
@@ -188,7 +189,8 @@ function original() {
     '1865e484733b6ae599fed67a3e99653f4e387a6ac1fb80a296fa47640eabc64d',
   )
   assert.equal(hash(parent, 'lock.json'), '6c6137276367b8db476cd6e36e739f220cfd0f3c512d0808eebbdebaee97a703')
-  assert.equal(hash(import.meta.dirname, 'continue.mjs'), read(parent, 'recovery.json').script)
+  const runnerHash = hash(import.meta.dirname, 'continue.mjs')
+  assert.equal(historicalHash('mac-user-impact/recovery/continue.mjs', runnerHash), read(parent, 'recovery.json').script)
   return checkedSessions(parent, 0, 5)
 }
 function locks() {
@@ -204,14 +206,14 @@ function outputs() {
     locks: locks(),
     sessions,
     recovery: read(parent, 'recovery.json'),
-    script: sha(readFileSync(import.meta.filename)),
+    script: historicalHash('mac-user-impact/recovery/supplement.mjs', sha(readFileSync(import.meta.filename))),
   }
   const result = report(
     sessions.flatMap((s) => s.blocks.flatMap((b) => b.rows)),
     ref().projects,
   )
   const notice =
-    '**Kiegészítő elemzés.** Az első öt munkamenet Chrome 159.0.8154.59, a hatodik 159.0.8154.108 alatt futott. Az ötödik munkamenetet újraindítottuk. A teljes adatsor eltér a v0.1 egységes verzióra vonatkozó előírásától.\n\n'
+    '**Supplementary analysis.** Sessions 1–5 used Chrome 159.0.8154.59 and session 6 used 159.0.8154.108. We restarted session 5. The combined series departs from the single-version requirement in v0.1.\n\n'
   return {
     'combined.json': data,
     'summary.json': result,
@@ -228,14 +230,14 @@ async function main() {
   }
   if (process.argv[2] === 'verify') {
     for (const [name, value] of Object.entries(outputs()))
-      assert.deepEqual(
-        typeof value === 'string' ? readFileSync(join(dir, name), 'utf8') : read(dir, name),
-        value,
-      )
+      if (typeof value === 'string')
+        checkReport('mac-user-impact/evidence/mac-user-impact-003/' + name, readFileSync(join(dir, name), 'utf8'), value)
+      else assert.deepEqual(read(dir, name), value)
     console.log('Verified both version strata, 1152 observations and all combined reports')
     return
   }
   assert.equal(process.argv[2], '--supplement-003')
+  assert.deepEqual(read(parent, 'lock.json').code, code(), 'Live recovery requires the original measurement revision')
   original()
   const machine = host()
   assert.deepEqual(machine, locks()[1].host)

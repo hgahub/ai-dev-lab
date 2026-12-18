@@ -1,71 +1,68 @@
-# A–E technikai mérés a Macen
+# A–E technical benchmark on Mac
 
-A [v0.1 protokoll](protocol.md) futtatója a Gitben tárolt forrásokból dolgozik. Az alkalmazásokhoz és a tesztekhez a `5427a121340aac5f342798561ac55dff1b3a8ad6` commitot használja. A tíz fő projekt és tizenkét alternatíva mellett két szándékosan hibás állapot szolgál negatív kontrollként. Nincs modellhívás vagy Codex-bejelentkezés.
+The [v0.1 runner](protocol.md) builds ten main projects, twelve alternatives and two deliberately broken negative controls from commit 5427a121340aac5f342798561ac55dff1b3a8ad6. No model calls or Codex sign-in are required.
 
-## A mac-a-e-002 sorozat
+## Series mac-a-e-002
 
-[Értékelés az első cikkhez](evidence/mac-a-e-002/article-review.md) · [Mérési táblázatok](evidence/mac-a-e-002/SUMMARY.md) · [Ábra](evidence/mac-a-e-002/comparison.svg) · [Megfigyelések](evidence/mac-a-e-002/records.json) · [Összesítés](evidence/mac-a-e-002/summary.json)
+[Article notes](evidence/mac-a-e-002/article-review.md) · [Results](evidence/mac-a-e-002/SUMMARY.md) · [Chart](evidence/mac-a-e-002/comparison.svg) · [Observations](evidence/mac-a-e-002/records.json) · [Statistics](evidence/mac-a-e-002/summary.json)
 
-Mind a 11 pár értékelhető volt. A generált táblázatok végén a hiányos párokra vonatkozó figyelmeztetés általános. A két negatív kontroll külön szerepel. Az archívum a gép nyelvi beállítása és időzónája nélkül őrzi az előellenőrzés és a mérés környezeti adatait. A böngésző rögzített en-US és UTC beállításai megmaradtak. A munkakönyvtárak, telepített csomagok és helyi naplók kimaradtak.
+All 11 pairs qualified. The warning about incomplete pairs is general. Negative controls are separate. The archive omits host locale and time zone, working directories, installed packages and local logs. Chrome used en-US and UTC.
 
-A következő parancs a mac-a-e könyvtárból fut. Node 22.21.0, Git, tar és a fenti commit helyi elérhetősége szükséges.
+Run from this directory with Node 22.21.0, Git, tar and the reference commit available locally.
 
 ```sh
 node verify-evidence.mjs
 ```
 
-Az ellenőrző ideiglenes könyvtárban állítja össze a Gitből a bemeneteket. Egyezteti a források és a futtató lenyomatait, a sorleltárt és a Windows A/B JS-méreteket. A mentett megfigyelésekből újraszámítja az összesítést, a táblázatokat és az ábrát. Az értelmezés kézzel írt szöveg. A parancs nem telepít és nem mér. A tényleges buildfájlok és a telepített függőségek ellenőrzéséhez a teljes helyi sorozat szükséges a 3. lépés szerint.
+The verifier reconstructs inputs from Git in a temporary directory, checks source and runner hashes, source counts and Windows A/B JS sizes, then regenerates statistics, tables and chart from observations. The article notes are editorial. Checking actual build files and installed dependencies requires the private series in step 3.
 
-## Kockázatmentes áttekintés
-
-A parancsok munkakönyvtára a `mac-a-e` könyvtár. A terv és az egységtesztek csak a Node beépített moduljait használják. A teszt ideiglenes, szintetikus fájlokat hoz létre és töröl. Ezek a parancsok nem telepítenek, nem fordítanak, és nem indítanak böngészőt.
+## Offline inspection
 
 ```sh
 node runner.mjs plan
 node --test test.mjs
 ```
 
-A projektazonosító három része a fázis, a korábbi Windows-pár sorszáma és a technológia. Például D2R a második D pár React-változata. A és B esetén az 1 az egyetlen megvalósítást jelöli. X a hibás URL-kezelést tartalmazó kontroll. V a natív TypeScript, R a React + TypeScript.
+These commands use Node built-ins only. Tests create and remove synthetic temporary files. Neither command installs dependencies, builds projects or launches Chrome. IDs combine stage, historical Windows pair number and stack. D2R means the second React D candidate. A and B have only pair 1. X denotes the broken URL control. V means vanilla TypeScript and R means React + TypeScript.
 
-## Későbbi futtatás
+## Reproduction
 
-Ezek a lépések már projektkódot futtatnak. A referenciakörnyezet Apple Silicon macOS, Node 22.21.0, npm 11.17.0, helyi stable Chrome. Szükséges a Git-referencia, a macOS sandbox-exec és tar, az npm-regiszter vagy feltöltött gyorsítótár, valamint elegendő hely 24 projekthez. A futtató a PATH-on elérhető npm Node CLI-t használja. Minden munkapéldány a sorozat saját könyvtárában marad. Az előellenőrzés akkumulátorról is futhat. Az éles méréshez hálózati tápellátás és párhuzamos terheléstől mentes környezet szükséges. Az eredménykönyvtár szülője már létezzen, maga a könyvtár legyen új és a repón kívüli.
+The following steps execute project code. Use Apple Silicon macOS, Node 22.21.0, npm 11.17.0, stable Chrome, Git, sandbox-exec, tar, the standard Node npm CLI on PATH, registry access or a populated cache and space for 24 projects. Choose a new private directory outside the repo with an existing parent. Preflight can run on battery. Timed runs require AC power and no competing workload.
 
-### 1. Előellenőrzés
+### 1. Preflight
 
 ```sh
 SERIES="$HOME/ai-dev-lab-results/mac-a-e-003"
 node runner.mjs preflight "$SERIES" --allow-preflight
 ```
 
-A program archiválja a referenciát, egyezteti a Git-objektumokat és a történeti lenyomatokat, összeállítja a forrástérképeket és lefuttatja a szintetikus teszteket. Csak a lab és a két negatív kontroll függőségeit telepíti. A két kontrollon tényleges típusellenőrzés, build és Chrome URL-próba fut. A folytatás feltétele a konkrét `lost descending after reload` hiba mindkét változaton. A `ready.json` csak siker esetén készül el. Az előellenőrzés önmagában nem indítja el a sorozatot.
+The runner archives the reference, checks Git objects and historical hashes, assembles source maps and runs synthetic tests. It installs dependencies only for lab and the two controls. Both controls must pass type checking and build and fail the Chrome URL test with `lost descending after reload`. Only then does it write ready.json. It stops before the main run.
 
-### 2. Egységes mérés
+### 2. Measurement
 
 ```sh
 node runner.mjs run "$SERIES" --allow-measurement
 ```
 
-A futtató ellenőrzi az előellenőrzés lenyomatát, a forrásokat és a környezetet. A kontrollok és a mérés között csak a tápforrás és az energiaprofil változhat. Az éles indításkor a kontrollkörnyezet a `preflightEnv` mezőbe kerül, az `env` a hálózati tápon rögzített környezetet tartalmazza. A futtató minden időblokk előtt ellenőrzi ennek egyezését. Az indításjelző kizárja ugyanazon sorozat ismételt indítását. A fő projektek külön telepítését a típusellenőrzés, a bemelegítő build és a kumulatív funkcionális tesztek követik. A tíz időzített blokk alatt nincs megnyitott mérőböngésző. A 100 build után következik az első 30 betöltés, majd a 12 alternatíva külön buildje és tesztje, végül a fennmaradó 36 betöltés.
+The runner checks preflight hashes, sources and environment. Only power source and energy profile may change before launch. The control environment remains in preflightEnv. The runner compares env against the AC environment before each block. A start marker prevents reuse.
 
-A parancsokat ne futtasd párhuzamosan. Infrastruktúrahiba után a részleges sorozat megmarad. A program nem pótol automatikusan blokkot és nem folytat félbeszakadt sorozatot. Ha új sorozat szükséges, dokumentáld az okot és használj másik könyvtárat. A protokoll szerinti opcionális külön blokkpótlásra nincs CLI-parancs. A sikertelen időzített build vagy időtúllépés nem kap helyettesítő időt. A hibás funkcionális pár kimarad az összehasonlításból. Bizonytalan bájtegyezés vagy eltérő buildkimenet esetén a végleges összesítő nem készül el.
+Each main project gets its own installation, type check, warm-up build and cumulative tests. Measurement browsers close for all ten timed blocks. After 100 builds come 30 first loads, builds and checks for 12 alternatives and 36 more loads.
 
-### 3. Visszaellenőrzés
+Run sequentially. Infrastructure failures preserve partial data. There is no automatic resume or CLI for the optional separate block replacement. Record why a new series is needed. Never assign replacement durations to failures or timeouts. Omit failed functional pairs from comparisons. Byte mismatches and inconsistent builds prevent final reporting.
+
+### 3. Verify a private run
 
 ```sh
 node runner.mjs verify "$SERIES"
 ```
 
-A verify nem indít új buildet, telepítést vagy Chrome-ot. Az eredeti munkapéldányok, a teljes sorozatkönyvtár és a méréskor használt futtató szükségesek. Az azonos Node/zlib verzió ajánlott a gzip-méretek újraszámításához. Az ellenőrzés újraolvassa a Git-fát, a projektfájlokat, a függőségleltárat és a dist könyvtárakat, majd a mentett megfigyelésekből újra előállítja és egyezteti a jelentéseket.
+Use the complete series, workspaces and matching runner. Use matching Node and zlib for recompression. Verification checks the Git tree, project files, installed inventory and dist and reconstructs reports without installing, building or launching Chrome.
 
-## Kimenetek
+## Output
 
-| Fájl | Tartalom |
-|---|---|
-| `records.json` | Környezet, forráslenyomatok, sorrend, nyers minták, csomagok, ellenőrzések és kérések |
-| `summary.json` | Abszolút és relatív eltérések, növekmények, szóródás, sorrendhatás, érzékenység |
-| `SUMMARY.md` | Olvasható táblázatok és a történeti JS-kontroll |
-| `comparison.svg` | Közös nulláról induló bájtskála és a blokkon belüli buildidő-különbségek |
-| `private.log`, `failure-*.json`, `variants/` | Esetleges helyi diagnosztika és eltérő buildváltozatok |
+- records.json holds environment, source hashes, sequence, samples, packages, tests and requests.
+- summary.json holds absolute and relative differences, increments, spread, order effects and sensitivity.
+- SUMMARY.md and comparison.svg show historical JS checks, zero-based sizes and paired build differences.
+- private.log, failure-*.json and variants/ may hold local diagnostics and divergent artifacts.
 
-A teljes sorozatkönyvtár privát. A nyers diagnosztika tartalmazhat gépspecifikus adatot. Közzététel előtt a kivonatot külön ellenőrizni kell. Az offline tesztek nem igazolják a tényleges macOS-folyamatok, a Chrome vagy a történeti projektek együttműködését.
+Inspect any extract before publication. Synthetic tests alone cannot establish macOS, Chrome and project integration.
